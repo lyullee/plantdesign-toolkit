@@ -1,0 +1,17 @@
+{
+  "name": "plantdesign-toolkit",
+  "version": "0.11.0",
+  "license_expression": "GPL-3.0-only",
+  "files": [
+    {
+      "file": "plantdesign_toolkit-0.11.0-py3-none-any.whl",
+      "sha256": "b5ef01e087e6f19a7f53b1b0d6be34fd4347c2166821be693b3fa650acb152c3",
+      "size": 407652
+    },
+    {
+      "file": "plantdesign_toolkit-0.11.0.tar.gz",
+      "sha256": "69cf339180bfe486f0201ca076cc8642a28aa43e76a6259672417967f9ecaffa",
+      "size": 895384
+    }
+  ]
+}

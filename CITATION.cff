@@ -8,6 +8,7 @@ authors:
   - family-names: Lee
     given-names: Ugwiyeon
 repository-code: "https://github.com/lyullee/plantdesign-toolkit"
+doi: 10.5281/zenodo.23954849
 url: "https://github.com/lyullee/plantdesign-toolkit"
 license: GPL-3.0-only
 keywords:

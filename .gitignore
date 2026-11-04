@@ -15,5 +15,7 @@ external/
 .pypirc
 /analysis/*.txt
 /docs/history/
+/data/
+/LOCAL_HANDOFF.md
 *.whl
 *.tar.gz

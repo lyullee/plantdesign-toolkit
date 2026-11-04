@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "version": "0.11.0",
+  "methods": 67,
+  "isolated_import": true,
+  "source_tree_import": false,
+  "json_depth_limit": 128
+}

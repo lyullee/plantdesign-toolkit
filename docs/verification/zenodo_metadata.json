@@ -1,0 +1,13 @@
+{
+  "status": "published",
+  "doi": "10.5281/zenodo.23954849",
+  "title": "PlantDesign Toolkit: Composable Process Plant Design, Economic and Environmental Calculations",
+  "version": "0.11.0",
+  "files": [
+    "plantdesign-toolkit-0.11.0-source.zip",
+    "SOURCE_SHA256SUMS"
+  ],
+  "rights": {
+    "id": "gpl-3.0"
+  }
+}

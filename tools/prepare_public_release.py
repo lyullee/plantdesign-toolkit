@@ -15,7 +15,8 @@ def public_files(root=ROOT):
     files=[root/p for p in FILES]
     for directory,suffixes in SUFFIXES.items():
         files += [p for p in (root/directory).rglob('*') if p.is_file() and p.suffix in suffixes
-                  and '__pycache__' not in p.parts and 'history' not in p.relative_to(root).parts]
+                  and '__pycache__' not in p.parts and 'history' not in p.relative_to(root).parts
+                  and p.relative_to(root).as_posix()!='docs/public_source_manifest.json']
     return sorted(set(files))
 
 def main():
