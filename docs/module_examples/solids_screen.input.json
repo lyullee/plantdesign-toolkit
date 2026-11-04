@@ -1,0 +1,6 @@
+{
+  "coarse_recovery_to_oversize": 0.8,
+  "feed_fines_fraction": 0.4,
+  "feed_mass_flow": 100,
+  "fines_recovery_to_undersize": 0.9
+}

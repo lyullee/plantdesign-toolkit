@@ -1,0 +1,107 @@
+{
+  "values": {
+    "heating_duty": 840000.0,
+    "cooling_duty": 841000.0,
+    "pump_heat_to_loop": 1000.0,
+    "motor_heat_to_ambient": 200.0,
+    "cooler_inlet_temperature": 313.1738095238095,
+    "return_temperature": 293.15,
+    "hot_water_outlet_temperature": 343.15,
+    "cooling_water_mass_flow": 40.04761904761905,
+    "cooling_water_temperature_rise": 5.0,
+    "loop_energy_residual": 0.0,
+    "total_energy_residual": 0.0
+  },
+  "units": {
+    "heating_duty": "W",
+    "cooling_duty": "W",
+    "pump_heat_to_loop": "W",
+    "motor_heat_to_ambient": "W",
+    "cooler_inlet_temperature": "K",
+    "return_temperature": "K",
+    "hot_water_outlet_temperature": "K",
+    "cooling_water_mass_flow": "kg/s",
+    "cooling_water_temperature_rise": "delta_K",
+    "loop_energy_residual": "W",
+    "total_energy_residual": "W"
+  },
+  "normalized_inputs": {
+    "mass_flow": 10.0,
+    "heat_capacity": 4200.0,
+    "return_temperature": 293.15,
+    "heated_temperature": 313.15,
+    "pump_shaft_power": 1000.0,
+    "pump_electric_power": 1200.0,
+    "hot_water_mass_flow": 10.0,
+    "hot_water_heat_capacity": 4200.0,
+    "hot_water_inlet_temperature": 363.15,
+    "cooling_water_heat_capacity": 4200.0,
+    "cooling_water_inlet_temperature": 283.15,
+    "cooling_water_outlet_temperature": 288.15,
+    "steam_condensing_temperature": 393.15,
+    "assumption_source": "설명용 가정값; 실측 물성·업체 견적 아님"
+  },
+  "input_units": {
+    "mass_flow": "kg/s",
+    "heat_capacity": "J/(kg*K)",
+    "return_temperature": "K",
+    "heated_temperature": "K",
+    "pump_shaft_power": "W",
+    "pump_electric_power": "W",
+    "hot_water_mass_flow": "kg/s",
+    "hot_water_heat_capacity": "J/(kg*K)",
+    "hot_water_inlet_temperature": "K",
+    "cooling_water_heat_capacity": "J/(kg*K)",
+    "cooling_water_inlet_temperature": "K",
+    "cooling_water_outlet_temperature": "K",
+    "steam_condensing_temperature": "K"
+  },
+  "warnings": [],
+  "assumptions": [
+    "가정 출처: 설명용 가정값; 실측 물성·업체 견적 아님",
+    "일정 비열·정상상태·비압축성 액체; 순환 질량 유출입 없음",
+    "펌프 축동력 전부가 펌프 내부·배관·조절밸브에서 유체 열로 소산; 모터 손실은 외기로 방출",
+    "기계적 소산을 가열기 이후 냉각기 이전에 집중시킨 등가 모델; cooler_inlet_temperature는 혼합된 열적 등가 온도",
+    "배관 외부 열손실 0; 열교환기 압력손실은 사용자 입력 배관 등가 저항에 포함",
+    "스팀은 별도 2차 온수 공급기를 가열; 냉각수는 외부 공급, 공급원 냉동기·펌프 동력은 경계 밖"
+  ],
+  "checks": {
+    "loop_energy_closed": true
+  },
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "thermal.circulation",
+    "name": "폐회로 순환계 열수지",
+    "module_ids": [
+      "P02",
+      "P04"
+    ],
+    "required_inputs": [
+      "mass_flow",
+      "heat_capacity",
+      "return_temperature",
+      "heated_temperature",
+      "pump_shaft_power",
+      "hot_water_mass_flow",
+      "hot_water_heat_capacity",
+      "hot_water_inlet_temperature",
+      "cooling_water_heat_capacity",
+      "cooling_water_inlet_temperature",
+      "cooling_water_outlet_temperature",
+      "steam_condensing_temperature",
+      "assumption_source"
+    ],
+    "optional_inputs": [
+      "pump_electric_power"
+    ],
+    "scope": "일정 물성 액체 폐회로, 축동력 전량 소산·모터손실 외기 방출의 등가 모델",
+    "equations": [
+      "Qcool=Qheat+Pshaft",
+      "Tcool_in=Theated+Pshaft/(m*Cp)",
+      "Qheat+Pelectric=Qcool+Qmotor"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

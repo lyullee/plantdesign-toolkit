@@ -1,0 +1,6 @@
+{
+  "fresh_reactant_flow": 100,
+  "single_pass_conversion": 0.5,
+  "unreacted_recovery": 0.9,
+  "purge_fraction": 0.1
+}

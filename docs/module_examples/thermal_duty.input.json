@@ -1,0 +1,18 @@
+{
+  "heat_capacity": {
+    "unit": "kJ/(kg*K)",
+    "value": 4.2
+  },
+  "inlet_temperature": {
+    "unit": "degC",
+    "value": 20
+  },
+  "mass_flow": {
+    "unit": "kg/s",
+    "value": 5
+  },
+  "outlet_temperature": {
+    "unit": "degC",
+    "value": 40
+  }
+}

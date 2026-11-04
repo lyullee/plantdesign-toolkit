@@ -1,0 +1,18 @@
+{
+  "splits": [
+    {
+      "fraction": 0.3,
+      "name": "a"
+    },
+    {
+      "fraction": 0.7,
+      "name": "b"
+    }
+  ],
+  "stream": {
+    "composition": {
+      "A": 1
+    },
+    "mass_flow": 10
+  }
+}

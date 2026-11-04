@@ -1,0 +1,19 @@
+{
+  "annual_operating_cost": {
+    "unit": "USD/year",
+    "value": 180.0
+  },
+  "annual_revenue": 1000000,
+  "currency": "USD",
+  "discount_rate": 0.1,
+  "initial_capital": {
+    "unit": "USD",
+    "value": 97.08362459440853
+  },
+  "project_years": 5,
+  "tax_rate": 0.2,
+  "working_capital": {
+    "unit": "USD",
+    "value": 30.0
+  }
+}

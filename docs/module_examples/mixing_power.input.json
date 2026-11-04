@@ -1,0 +1,10 @@
+{
+  "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님",
+  "density": 1000,
+  "impeller_diameter": 1,
+  "power_number": 5,
+  "regime": "turbulent",
+  "rotation_frequency": 2,
+  "tank_diameter": 2,
+  "viscosity": 0.001
+}

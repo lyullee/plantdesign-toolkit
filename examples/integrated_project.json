@@ -1,0 +1,769 @@
+{
+  "project": {
+    "name": "통합 설계 예제",
+    "description": "가정값 기반 액체 순환계·설비비·사업성"
+  },
+  "case": {
+    "name": "기준 설계",
+    "basis": {
+      "design_flow": {
+        "value": 36,
+        "unit": "m3/h"
+      },
+      "annual_hours": 8000,
+      "scope": "순환계 설계와 별도로 제공한 제품 생산량·매출의 사업 가정",
+      "physical_assumptions": {
+        "source": "설명용 가정값; 실측 물성·업체 견적 아님",
+        "topology": "T-101 -> E-101 -> P-101 + 등가 저항/밸브 -> E-102 -> T-101",
+        "pressure_boundary": "같은 탱크 출발·복귀; 순 정수두 0. 배관 K에 열교환기·피팅 손실 포함 가정. 양정 여유는 조절밸브가 소산.",
+        "pump_heat": "축동력 전부 유체에 소산; 모터 손실 외기 방출",
+        "hot_water": "10 kg/s, cp=4200 J/(kg K), 공급 90°C, 복귀 온도 계산",
+        "steam": "120°C 등온 응축, 유효 엔탈피차 2100 kJ/kg의 가정; 2차 온수 가열기 공급, 별도 열손실 0",
+        "cooling_water": "외부 10→15°C, cp=4200 J/(kg K), 필요 유량 계산. 외부 공급원 펌프·냉동기 동력은 경계 밖",
+        "npsh": "흡입 플랜지 1 bar(abs), 40°C 등가 증기압 8 kPa, NPSHr 3m + 여유 1m 모두 가정; 실제 제조사 검증 아님",
+        "stream_states": "S-103 표의 40°C는 기준 상태. 축동력·압력 소산을 포함한 냉각기 입구 등가 온도는 loop 결과 사용"
+      }
+    }
+  },
+  "resources": {
+    "chemicals": [
+      {
+        "key": "fluid",
+        "name": "설명용 순환 유체",
+        "molecular_weight": {
+          "value": 18,
+          "unit": "g/mol"
+        }
+      }
+    ],
+    "properties": [
+      {
+        "key": "rho",
+        "chemical_key": "fluid",
+        "property_name": "density",
+        "value": {
+          "value": 1000,
+          "unit": "kg/m3"
+        },
+        "dataset_version": "assumed-1",
+        "provenance": {
+          "source": "설명용 가정값; 실측 물성·업체 견적 아님"
+        }
+      },
+      {
+        "key": "mu",
+        "chemical_key": "fluid",
+        "property_name": "viscosity",
+        "value": {
+          "value": 1,
+          "unit": "cP"
+        },
+        "dataset_version": "assumed-1",
+        "provenance": {
+          "source": "설명용 가정값; 실측 물성·업체 견적 아님"
+        }
+      },
+      {
+        "key": "cp",
+        "chemical_key": "fluid",
+        "property_name": "heat_capacity",
+        "value": {
+          "value": 4.2,
+          "unit": "kJ/(kg*K)"
+        },
+        "dataset_version": "assumed-1",
+        "provenance": {
+          "source": "설명용 가정값; 실측 물성·업체 견적 아님"
+        }
+      }
+    ],
+    "references": [
+      {
+        "key": "prices",
+        "name": "가상 유틸리티 단가",
+        "kind": "price",
+        "data": {
+          "steam": {
+            "value": 0.03,
+            "unit": "USD/kg"
+          },
+          "electricity": {
+            "value": 0.1,
+            "unit": "USD/kWh"
+          },
+          "cooling_water": {
+            "value": 5e-05,
+            "unit": "USD/kg"
+          }
+        },
+        "provenance": {
+          "source": "설명용 가정값; 실측 물성·업체 견적 아님"
+        }
+      }
+    ],
+    "equipment": [
+      {
+        "tag": "P-101",
+        "kind": "pump",
+        "specification": {
+          "source_pressure": {
+            "value": 1,
+            "unit": "bar"
+          },
+          "destination_pressure": {
+            "value": 1,
+            "unit": "bar"
+          },
+          "elevation_difference": 0,
+          "pump_efficiency": 0.72,
+          "motor_efficiency": 0.9,
+          "suction_absolute_pressure": {
+            "value": 1,
+            "unit": "bar"
+          },
+          "vapor_pressure": {
+            "value": 8,
+            "unit": "kPa"
+          },
+          "npsh_required": 3,
+          "npsh_margin": 1
+        }
+      },
+      {
+        "tag": "T-101",
+        "kind": "tank",
+        "specification": {
+          "storage_time": {
+            "value": 2,
+            "unit": "h"
+          },
+          "working_fraction": 0.8
+        }
+      },
+      {
+        "tag": "E-101",
+        "kind": "heat_exchanger",
+        "specification": {
+          "overall_coefficient": {
+            "value": 500,
+            "unit": "W/(m2*K)"
+          }
+        }
+      },
+      {
+        "tag": "E-102",
+        "kind": "heat_exchanger",
+        "specification": {
+          "overall_coefficient": {
+            "value": 500,
+            "unit": "W/(m2*K)"
+          }
+        }
+      }
+    ],
+    "streams": [
+      {
+        "tag": "S-101",
+        "phase": "liquid",
+        "mass_flow": 10,
+        "temperature": {
+          "value": 20,
+          "unit": "degC"
+        },
+        "pressure": {
+          "value": 1,
+          "unit": "bar"
+        },
+        "composition": {
+          "assumed_fluid": 1
+        },
+        "metadata": {
+          "source": "설명용 가정값; 실측 물성·업체 견적 아님",
+          "role": "설계 경계의 기준 상태; 계산된 동력·압력·온도는 실행 결과 사용"
+        }
+      },
+      {
+        "tag": "S-102",
+        "phase": "liquid",
+        "mass_flow": 10,
+        "temperature": {
+          "value": 40,
+          "unit": "degC"
+        },
+        "pressure": {
+          "value": 1,
+          "unit": "bar"
+        },
+        "composition": {
+          "assumed_fluid": 1
+        },
+        "metadata": {
+          "source": "설명용 가정값; 실측 물성·업체 견적 아님",
+          "role": "설계 경계의 기준 상태; 계산된 동력·압력·온도는 실행 결과 사용"
+        }
+      },
+      {
+        "tag": "S-103",
+        "phase": "liquid",
+        "mass_flow": 10,
+        "composition": {
+          "assumed_fluid": 1
+        },
+        "metadata": {
+          "source": "설명용 가정값; 실측 물성·업체 견적 아님",
+          "role": "설계 경계의 기준 상태; 계산된 동력·압력·온도는 실행 결과 사용",
+          "calculated_state": "loop.values.cooler_inlet_temperature; 압력은 pump 설계 양정과 배관/밸브 손실로 평가"
+        }
+      },
+      {
+        "tag": "S-104",
+        "phase": "liquid",
+        "mass_flow": 10,
+        "temperature": {
+          "value": 20,
+          "unit": "degC"
+        },
+        "pressure": {
+          "value": 1,
+          "unit": "bar"
+        },
+        "composition": {
+          "assumed_fluid": 1
+        },
+        "metadata": {
+          "source": "설명용 가정값; 실측 물성·업체 견적 아님",
+          "role": "설계 경계의 기준 상태; 계산된 동력·압력·온도는 실행 결과 사용"
+        }
+      }
+    ],
+    "connections": [
+      {
+        "stream_tag": "S-101",
+        "from_equipment_tag": "T-101",
+        "to_equipment_tag": "E-101"
+      },
+      {
+        "stream_tag": "S-102",
+        "from_equipment_tag": "E-101",
+        "to_equipment_tag": "P-101"
+      },
+      {
+        "stream_tag": "S-103",
+        "from_equipment_tag": "P-101",
+        "to_equipment_tag": "E-102"
+      },
+      {
+        "stream_tag": "S-104",
+        "from_equipment_tag": "E-102",
+        "to_equipment_tag": "T-101"
+      }
+    ]
+  },
+  "plan": {
+    "name": "순환계 통합 설계",
+    "parameters": {
+      "flow": {
+        "$case": "/basis/design_flow"
+      },
+      "feed_temperature": {
+        "$stream": "S-101",
+        "pointer": "/temperature"
+      },
+      "annual_hours": {
+        "$case": "/basis/annual_hours"
+      },
+      "head_margin": 0.1,
+      "steam_price": {
+        "$reference_alias": "prices",
+        "pointer": "/steam"
+      },
+      "electricity_price": {
+        "$reference_alias": "prices",
+        "pointer": "/electricity"
+      },
+      "annual_production": 10000,
+      "annual_revenue": {
+        "value": 1000000,
+        "unit": "USD/year"
+      },
+      "cooling_water_price": {
+        "$reference_alias": "prices",
+        "pointer": "/cooling_water"
+      }
+    },
+    "parameter_specs": {
+      "flow": {
+        "dimension": "volume_flow",
+        "minimum": 0,
+        "exclusive_minimum": true
+      },
+      "feed_temperature": {
+        "dimension": "temperature",
+        "minimum": 0,
+        "exclusive_minimum": true
+      },
+      "annual_hours": {
+        "dimension": "dimensionless",
+        "minimum": 1,
+        "maximum": 8784
+      },
+      "head_margin": {
+        "dimension": "dimensionless",
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    "steps": [
+      {
+        "id": "pipe",
+        "method": "hydraulics.pipe",
+        "inputs": {
+          "volume_flow": {
+            "$param": "flow"
+          },
+          "density": {
+            "$property_alias": "rho"
+          },
+          "viscosity": {
+            "$property_alias": "mu"
+          },
+          "internal_diameter": {
+            "value": 100,
+            "unit": "mm"
+          },
+          "length": 100,
+          "roughness": {
+            "value": 0.045,
+            "unit": "mm"
+          },
+          "minor_loss_coefficient": 4
+        }
+      },
+      {
+        "id": "pump",
+        "method": "pump.size",
+        "inputs": {
+          "volume_flow": {
+            "$ref": "pipe#/values/volume_flow"
+          },
+          "density": {
+            "$property_alias": "rho"
+          },
+          "pressure_losses": {
+            "$ref": "pipe#/values/total_pressure_drop"
+          },
+          "source_pressure": {
+            "$equipment": "P-101",
+            "pointer": "/source_pressure"
+          },
+          "destination_pressure": {
+            "$equipment": "P-101",
+            "pointer": "/destination_pressure"
+          },
+          "elevation_difference": {
+            "$equipment": "P-101",
+            "pointer": "/elevation_difference"
+          },
+          "pump_efficiency": {
+            "$equipment": "P-101",
+            "pointer": "/pump_efficiency"
+          },
+          "motor_efficiency": {
+            "$equipment": "P-101",
+            "pointer": "/motor_efficiency"
+          },
+          "head_margin_fraction": {
+            "$param": "head_margin"
+          },
+          "suction_absolute_pressure": {
+            "$equipment": "P-101",
+            "pointer": "/suction_absolute_pressure"
+          },
+          "vapor_pressure": {
+            "$equipment": "P-101",
+            "pointer": "/vapor_pressure"
+          },
+          "npsh_required": {
+            "$equipment": "P-101",
+            "pointer": "/npsh_required"
+          },
+          "npsh_margin": {
+            "$equipment": "P-101",
+            "pointer": "/npsh_margin"
+          }
+        }
+      },
+      {
+        "id": "tank",
+        "method": "tank.size",
+        "inputs": {
+          "volume_flow": {
+            "$param": "flow"
+          },
+          "storage_time": {
+            "$equipment": "T-101",
+            "pointer": "/storage_time"
+          },
+          "working_fraction": {
+            "$equipment": "T-101",
+            "pointer": "/working_fraction"
+          },
+          "height_to_diameter_ratio": 1.2
+        }
+      },
+      {
+        "id": "duty",
+        "method": "thermal.duty",
+        "inputs": {
+          "mass_flow": {
+            "$ref": "pipe#/values/mass_flow"
+          },
+          "heat_capacity": {
+            "$property_alias": "cp"
+          },
+          "inlet_temperature": {
+            "$param": "feed_temperature"
+          },
+          "outlet_temperature": {
+            "value": 40,
+            "unit": "degC"
+          }
+        }
+      },
+      {
+        "id": "exchanger",
+        "method": "thermal.exchanger",
+        "inputs": {
+          "heat_duty": {
+            "$ref": "duty#/values/heating_duty"
+          },
+          "hot_inlet_temperature": {
+            "value": 90,
+            "unit": "degC"
+          },
+          "hot_outlet_temperature": {
+            "$ref": "loop#/values/hot_water_outlet_temperature"
+          },
+          "cold_inlet_temperature": {
+            "$param": "feed_temperature"
+          },
+          "cold_outlet_temperature": {
+            "value": 40,
+            "unit": "degC"
+          },
+          "overall_coefficient": {
+            "$equipment": "E-101",
+            "pointer": "/overall_coefficient"
+          },
+          "correction_factor": 0.9,
+          "area_margin_fraction": 0.1
+        }
+      },
+      {
+        "id": "utility",
+        "method": "utilities.demand",
+        "inputs": {
+          "heating_duty": {
+            "$ref": "duty#/values/heating_duty"
+          },
+          "electric_power": {
+            "$ref": "pump#/values/electric_power"
+          },
+          "steam_specific_energy": {
+            "value": 2100,
+            "unit": "kJ/kg"
+          },
+          "annual_operating_hours": {
+            "$param": "annual_hours"
+          },
+          "cooling_duty": {
+            "$ref": "loop#/values/cooling_duty"
+          },
+          "cooling_water_heat_capacity": 4200,
+          "cooling_water_temperature_rise": {
+            "$ref": "loop#/values/cooling_water_temperature_rise"
+          }
+        }
+      },
+      {
+        "id": "exchanger_cost",
+        "method": "cost.equipment",
+        "inputs": {
+          "capacity_dimension": "area",
+          "capacity": {
+            "$ref": "exchanger#/values/design_area"
+          },
+          "reference_capacity": {
+            "value": 20,
+            "unit": "m2"
+          },
+          "base_cost": 25000,
+          "scaling_exponent": 0.65,
+          "base_currency": "USD",
+          "basis_date": "2026-11-04",
+          "target_date": "2026-11-04",
+          "basis_note": "설명용 가정값; 실측 물성·업체 견적 아님"
+        }
+      },
+      {
+        "id": "pump_cost",
+        "method": "cost.equipment",
+        "inputs": {
+          "capacity_dimension": "power",
+          "capacity": {
+            "$ref": "pump#/values/shaft_power"
+          },
+          "reference_capacity": {
+            "value": 20,
+            "unit": "kW"
+          },
+          "base_cost": 8000,
+          "scaling_exponent": 0.65,
+          "base_currency": "USD",
+          "basis_date": "2026-11-04",
+          "target_date": "2026-11-04",
+          "basis_note": "설명용 가정값; 실측 물성·업체 견적 아님"
+        }
+      },
+      {
+        "id": "capital",
+        "method": "cost.capex",
+        "inputs": {
+          "currency": "USD",
+          "basis_date": "2026-11-04",
+          "installation_factor": 2.5,
+          "indirect_fraction": 0.15,
+          "contingency_fraction": 0.1,
+          "working_capital": 10000,
+          "purchased_equipment": [
+            {
+              "name": "열교환기",
+              "cost": {
+                "$ref": "exchanger_cost#/values/total_purchase_cost"
+              }
+            },
+            {
+              "name": "펌프",
+              "cost": {
+                "$ref": "pump_cost#/values/total_purchase_cost"
+              }
+            },
+            {
+              "name": "냉각기",
+              "cost": {
+                "$ref": "cooler_cost#/values/total_purchase_cost"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "operating",
+        "method": "cost.opex",
+        "inputs": {
+          "currency": "USD",
+          "basis_date": "2026-11-04",
+          "annual_production": {
+            "$param": "annual_production"
+          },
+          "production_unit": "t",
+          "items": [
+            {
+              "name": "스팀",
+              "category": "utility",
+              "annual_quantity": {
+                "$ref": "utility#/values/annual_steam_mass",
+                "quantity": false
+              },
+              "quantity_unit": "kg",
+              "unit_price": {
+                "$param": "steam_price"
+              }
+            },
+            {
+              "name": "전력",
+              "category": "utility",
+              "annual_quantity": {
+                "$ref": "utility#/values/annual_electricity",
+                "quantity": false
+              },
+              "quantity_unit": "kWh",
+              "unit_price": {
+                "$param": "electricity_price"
+              }
+            },
+            {
+              "name": "외부 냉각수",
+              "category": "utility",
+              "annual_quantity": {
+                "$ref": "utility#/values/annual_cooling_water_mass",
+                "quantity": false
+              },
+              "quantity_unit": "kg",
+              "unit_price": {
+                "$param": "cooling_water_price"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "economics",
+        "method": "economics.project",
+        "inputs": {
+          "currency": "USD",
+          "project_years": 10,
+          "initial_capital": {
+            "$ref": "capital#/values/fixed_capital"
+          },
+          "working_capital": {
+            "$ref": "capital#/values/working_capital"
+          },
+          "annual_revenue": {
+            "$param": "annual_revenue"
+          },
+          "annual_operating_cost": {
+            "$ref": "operating#/values/annual_operating_cost"
+          },
+          "tax_rate": 0.2,
+          "discount_rate": 0.1
+        }
+      },
+      {
+        "id": "loop",
+        "method": "thermal.circulation",
+        "inputs": {
+          "mass_flow": {
+            "$ref": "pipe#/values/mass_flow"
+          },
+          "heat_capacity": {
+            "$property_alias": "cp"
+          },
+          "return_temperature": {
+            "$param": "feed_temperature"
+          },
+          "heated_temperature": {
+            "value": 40,
+            "unit": "degC"
+          },
+          "pump_shaft_power": {
+            "$ref": "pump#/values/shaft_power"
+          },
+          "pump_electric_power": {
+            "$ref": "pump#/values/electric_power"
+          },
+          "hot_water_mass_flow": 10,
+          "hot_water_heat_capacity": 4200,
+          "hot_water_inlet_temperature": {
+            "value": 90,
+            "unit": "degC"
+          },
+          "cooling_water_heat_capacity": 4200,
+          "cooling_water_inlet_temperature": {
+            "value": 10,
+            "unit": "degC"
+          },
+          "cooling_water_outlet_temperature": {
+            "value": 15,
+            "unit": "degC"
+          },
+          "steam_condensing_temperature": {
+            "value": 120,
+            "unit": "degC"
+          },
+          "assumption_source": "설명용 가정값; 실측 물성·업체 견적 아님"
+        }
+      },
+      {
+        "id": "cooler",
+        "method": "thermal.exchanger",
+        "inputs": {
+          "heat_duty": {
+            "$ref": "loop#/values/cooling_duty"
+          },
+          "hot_inlet_temperature": {
+            "$ref": "loop#/values/cooler_inlet_temperature"
+          },
+          "hot_outlet_temperature": {
+            "$param": "feed_temperature"
+          },
+          "cold_inlet_temperature": {
+            "value": 10,
+            "unit": "degC"
+          },
+          "cold_outlet_temperature": {
+            "value": 15,
+            "unit": "degC"
+          },
+          "overall_coefficient": {
+            "$equipment": "E-102",
+            "pointer": "/overall_coefficient"
+          },
+          "correction_factor": 0.9,
+          "area_margin_fraction": 0.1
+        }
+      },
+      {
+        "id": "cooler_cost",
+        "method": "cost.equipment",
+        "inputs": {
+          "capacity_dimension": "area",
+          "capacity": {
+            "$ref": "cooler#/values/design_area"
+          },
+          "reference_capacity": {
+            "value": 20,
+            "unit": "m2"
+          },
+          "base_cost": 25000,
+          "scaling_exponent": 0.65,
+          "base_currency": "USD",
+          "basis_date": "2026-11-04",
+          "target_date": "2026-11-04",
+          "basis_note": "설명용 가정값; 실측 물성·업체 견적 아님"
+        }
+      }
+    ],
+    "outputs": {
+      "pressure_drop": {
+        "$ref": "pipe#/values/total_pressure_drop"
+      },
+      "pump_power": {
+        "$ref": "pump#/values/electric_power"
+      },
+      "tank_volume": {
+        "$ref": "tank#/values/total_gross_volume"
+      },
+      "exchanger_area": {
+        "$ref": "exchanger#/values/design_area"
+      },
+      "capital": {
+        "$ref": "capital#/values/total_capital"
+      },
+      "annual_opex": {
+        "$ref": "operating#/values/annual_operating_cost"
+      },
+      "npv": {
+        "$ref": "economics#/values/npv"
+      },
+      "cooling_duty": {
+        "$ref": "loop#/values/cooling_duty"
+      },
+      "cooler_area": {
+        "$ref": "cooler#/values/design_area"
+      },
+      "cooling_water_flow": {
+        "$ref": "loop#/values/cooling_water_mass_flow"
+      },
+      "return_temperature": {
+        "$ref": "loop#/values/return_temperature"
+      },
+      "loop_energy_residual": {
+        "$ref": "loop#/values/loop_energy_residual"
+      },
+      "total_energy_residual": {
+        "$ref": "loop#/values/total_energy_residual"
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "annual_production": 200.0,
+  "basis_date": "2026-11-04",
+  "currency": "USD",
+  "items": [
+    {
+      "annual_quantity": 18000.0,
+      "category": "utility",
+      "name": "가상 유틸리티 단가",
+      "quantity_unit": "kg",
+      "unit_price": 0.01
+    }
+  ],
+  "production_unit": "kg"
+}

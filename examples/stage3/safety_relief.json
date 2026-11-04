@@ -1,0 +1,15 @@
+{
+  "fluid_model": "ideal_gas",
+  "relief_mass_flow": 1,
+  "relieving_absolute_pressure": 300000,
+  "back_absolute_pressure": 100000,
+  "discharge_coefficient": 0.8,
+  "combined_correction": 1,
+  "scenario": "사용자 지정 정상 단상 방출 부하",
+  "code_basis": "일반 단상 오리피스 식; 인증 아님",
+  "code_edition": "교재 2013 예비 모델",
+  "coefficient_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+  "heat_capacity_ratio": 1.4,
+  "molar_mass": 0.02897,
+  "temperature": 300
+}

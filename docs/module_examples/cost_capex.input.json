@@ -1,0 +1,18 @@
+{
+  "basis_date": "2026-11-04",
+  "contingency_fraction": 0.2,
+  "currency": "USD",
+  "indirect_fraction": 0.1,
+  "installation_factor": 2,
+  "offsite_cost": 50,
+  "purchased_equipment": [
+    {
+      "cost": {
+        "unit": "USD",
+        "value": 11.774100225154749
+      },
+      "name": "가상 응축기"
+    }
+  ],
+  "working_capital": 30
+}

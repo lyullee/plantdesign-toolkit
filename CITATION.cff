@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this research software, cite the version and report the model assumptions."
+title: "PlantDesign Toolkit: Composable Process Plant Design, Economic and Environmental Calculations"
+type: software
+version: 0.11.0
+date-released: 2026-11-05
+authors:
+  - family-names: Lee
+    given-names: Ugwiyeon
+repository-code: "https://github.com/lyullee/plantdesign-toolkit"
+url: "https://github.com/lyullee/plantdesign-toolkit"
+license: GPL-3.0-only
+keywords:
+  - chemical engineering
+  - process plant design
+  - techno-economic analysis
+  - environmental assessment
+  - reproducible research

@@ -1,0 +1,70 @@
+{
+  "values": {
+    "allowable_velocity": 2.233830790368868,
+    "cross_section_area": 0.04476614810358452,
+    "minimum_diameter": 0.23874260204445044,
+    "working_volume": 0.12,
+    "total_volume": 0.17142857142857143
+  },
+  "units": {
+    "allowable_velocity": "m/s",
+    "cross_section_area": "m2",
+    "minimum_diameter": "m",
+    "working_volume": "m3",
+    "total_volume": "m3"
+  },
+  "normalized_inputs": {
+    "mode": "vapor_liquid",
+    "continuous_volume_flow": 0.1,
+    "light_density": 2.0,
+    "heavy_density": 1000.0,
+    "residence_time": 120.0,
+    "working_fraction": 0.7,
+    "souders_brown_coefficient": 0.1,
+    "liquid_volume_flow": 0.001
+  },
+  "input_units": {
+    "continuous_volume_flow": "m3/s",
+    "light_density": "kg/m3",
+    "heavy_density": "kg/m3",
+    "residence_time": "s",
+    "working_fraction": "1",
+    "souders_brown_coefficient": "m/s",
+    "liquid_volume_flow": "m3/s"
+  },
+  "warnings": [],
+  "assumptions": [
+    "비포밍 중력 분리 예비 크기; 지정 액적/계수·체류시간",
+    "직경과 체류 용량 제약을 각각 만족하는 실제 형상은 별도 설계"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "separator.gravity",
+    "name": "기액·액액 중력 분리조",
+    "module_ids": [
+      "E11"
+    ],
+    "required_inputs": [
+      "mode",
+      "continuous_volume_flow",
+      "light_density",
+      "heavy_density",
+      "residence_time",
+      "working_fraction"
+    ],
+    "optional_inputs": [
+      "souders_brown_coefficient",
+      "liquid_volume_flow",
+      "droplet_diameter",
+      "continuous_viscosity"
+    ],
+    "scope": "지정 액적/계수·비포밍 예비 설계",
+    "equations": [
+      "u=K sqrt((rhoL-rhoV)/rhoV); Stokes; V=Q t"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

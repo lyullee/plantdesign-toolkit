@@ -1,0 +1,10 @@
+{
+  "reactor_type": "CSTR",
+  "inlet_concentration_mol_m3": 100,
+  "rate_constant_SI": 0.1,
+  "reaction_order": 1,
+  "conversion": 0.5,
+  "kinetics_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+  "volume_flow": 0.01,
+  "reaction_enthalpy_J_mol": -10000
+}

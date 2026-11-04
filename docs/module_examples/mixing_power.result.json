@@ -1,0 +1,74 @@
+{
+  "values": {
+    "impeller_reynolds": 2000000.0,
+    "power_number": 5.0,
+    "mixing_power": 40000.0,
+    "drive_power": 40000.0,
+    "torque": 3183.098861837907,
+    "tip_speed": 6.283185307179586
+  },
+  "units": {
+    "impeller_reynolds": "1",
+    "power_number": "1",
+    "mixing_power": "W",
+    "drive_power": "W",
+    "torque": "N*m",
+    "tip_speed": "m/s"
+  },
+  "normalized_inputs": {
+    "density": 1000.0,
+    "viscosity": 0.001,
+    "rotation_frequency": 2.0,
+    "impeller_diameter": 1.0,
+    "tank_diameter": 2.0,
+    "regime": "turbulent",
+    "drive_efficiency": 1.0,
+    "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님",
+    "power_number": 5.0
+  },
+  "input_units": {
+    "density": "kg/m3",
+    "viscosity": "Pa*s",
+    "rotation_frequency": "Hz",
+    "impeller_diameter": "m",
+    "tank_diameter": "m",
+    "drive_efficiency": "1"
+  },
+  "warnings": [],
+  "assumptions": [
+    "제공된 형상·매질의 Np 또는 층류 상수 사용",
+    "층류 Re<=10 / 난류 Re>=10000, 천이영역 제외",
+    "임펠러 1개·비기포 유체"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "mixing.power",
+    "name": "교반 동력·토크",
+    "module_ids": [
+      "E10"
+    ],
+    "required_inputs": [
+      "density",
+      "viscosity",
+      "rotation_frequency",
+      "impeller_diameter",
+      "tank_diameter",
+      "regime",
+      "coefficient_source"
+    ],
+    "optional_inputs": [
+      "drive_efficiency",
+      "power_number",
+      "laminar_constant"
+    ],
+    "scope": "단일 임펠러, Re<=10 또는 Re>=10000; 제공된 계수",
+    "equations": [
+      "Re=rho*N*D^2/mu",
+      "P=Np*rho*N^3*D^5"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

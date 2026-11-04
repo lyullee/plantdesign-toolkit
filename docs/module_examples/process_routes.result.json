@@ -1,0 +1,87 @@
+{
+  "values": {
+    "alternatives": [
+      {
+        "name": "A",
+        "metrics": {
+          "cost": 100.0,
+          "CO2": 150.0
+        },
+        "violations": [],
+        "feasible": true,
+        "score": 0.5,
+        "pareto": true
+      },
+      {
+        "name": "B",
+        "metrics": {
+          "cost": 120.0,
+          "CO2": 100.0
+        },
+        "violations": [],
+        "feasible": true,
+        "score": 0.5,
+        "pareto": true
+      }
+    ],
+    "recommended": "A"
+  },
+  "units": {},
+  "normalized_inputs": {
+    "weights": {
+      "cost": {
+        "weight": 0.5,
+        "direction": "min"
+      },
+      "CO2": {
+        "weight": 0.5,
+        "direction": "min",
+        "limit": 200
+      }
+    },
+    "alternatives": [
+      {
+        "name": "A",
+        "metrics": {
+          "cost": 100,
+          "CO2": 150
+        }
+      },
+      {
+        "name": "B",
+        "metrics": {
+          "cost": 120,
+          "CO2": 100
+        }
+      }
+    ]
+  },
+  "input_units": {},
+  "warnings": [],
+  "assumptions": [
+    "사전 정의 대안의 제약·min-max 정규화 가중 점수(낮을수록 우수)·Pareto 비교",
+    "지표 단위·경계는 대안 간 동일하게 준비; 범용 자동 공정 합성 제외"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "process.routes",
+    "name": "공정경로·입지 대안·Pareto 비교",
+    "module_ids": [
+      "P07",
+      "S06"
+    ],
+    "required_inputs": [
+      "weights",
+      "alternatives"
+    ],
+    "optional_inputs": [],
+    "scope": "지정 대안·제약·정규화 가중 점수",
+    "equations": [
+      "constraint screening; min-max score; Pareto"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

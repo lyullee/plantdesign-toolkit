@@ -1,0 +1,9 @@
+{
+  "mode": "absorption",
+  "feed_carrier_flow": 1,
+  "solvent_carrier_flow": 2,
+  "equilibrium_slope": 1,
+  "equilibrium_stages": 2,
+  "inlet_solute_fraction": 0.09,
+  "equilibrium_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+}

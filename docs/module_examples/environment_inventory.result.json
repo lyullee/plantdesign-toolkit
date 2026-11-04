@@ -1,0 +1,127 @@
+{
+  "values": {
+    "annual_disposition_kg": {
+      "product": 25920000.0,
+      "air": 0.0,
+      "wastewater": 2880000.0,
+      "solid": 0.0,
+      "recycle": 0.0
+    },
+    "annual_pollutants_kg": {
+      "air/methanol": 0.0,
+      "wastewater/methanol": 28800.0,
+      "solid/methanol": 0.0
+    },
+    "annual_scope_CO2e_kg": {
+      "scope1": 0.0,
+      "scope2": 400.0,
+      "scope3": 0.0
+    },
+    "annual_CO2e": 400.0,
+    "annual_water_withdrawal": 28800.0,
+    "annual_water_consumption": 14400.0,
+    "CO2e_per_kg_product": 1.54320987654321e-05,
+    "streams": [
+      {
+        "tag": "product",
+        "annual_mass_kg": 28800000.0,
+        "disposition": {
+          "product": 0.9,
+          "air": 0.0,
+          "wastewater": 0.1,
+          "solid": 0.0,
+          "recycle": 0.0
+        }
+      }
+    ],
+    "emission_activities": [
+      {
+        "name": "purchased electricity",
+        "scope": "scope2",
+        "quantity": 1000.0,
+        "activity_unit": "kWh",
+        "factor": 0.4,
+        "kg_CO2e": 400.0,
+        "source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+      }
+    ],
+    "boundary": "예시 지정 경계",
+    "inventory_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+  },
+  "units": {
+    "annual_CO2e": "kg CO2e/year",
+    "annual_water_withdrawal": "m3/year",
+    "annual_water_consumption": "m3/year",
+    "CO2e_per_kg_product": "kg CO2e/kg"
+  },
+  "normalized_inputs": {
+    "annual_operating_hours": 8000.0,
+    "boundary": "예시 지정 경계",
+    "inventory_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+    "streams": [
+      {
+        "tag": "product",
+        "mass_flow": 1,
+        "disposition": {
+          "product": 0.9,
+          "air": 0,
+          "wastewater": 0.1,
+          "solid": 0,
+          "recycle": 0
+        },
+        "pollutant_mass_fractions": {
+          "methanol": 0.01
+        }
+      }
+    ],
+    "activities": [
+      {
+        "name": "purchased electricity",
+        "scope": "scope2",
+        "annual_quantity": 1000,
+        "activity_unit": "kWh",
+        "kg_CO2e_per_unit": 0.4,
+        "factor_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+      }
+    ],
+    "water_withdrawal_flow": 0.001,
+    "water_consumption_fraction": 0.5
+  },
+  "input_units": {
+    "water_withdrawal_flow": "m3/s",
+    "water_consumption_fraction": "1"
+  },
+  "warnings": [],
+  "assumptions": [
+    "사용자 활동량×동일 단위 기준의 배출계수; 지정 경계만 포함",
+    "기체 제품은 자동 대기 배출로 간주하지 않음; 처분 비율로 구분",
+    "계수·GWP·연도·지역·공급원은 factor_source에 명시; 법적 배출 적합 판정이나 전과정 LCA 인증 아님",
+    "냉각수 순환량과 취수·소비량을 구분; 대기/폐수의 오염물질 부하는 처리 후 환경 유입 예측과 구분"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "environment.inventory",
+    "name": "온실가스·폐수·폐기물·용수 부하",
+    "module_ids": [
+      "S05"
+    ],
+    "required_inputs": [
+      "annual_operating_hours",
+      "boundary",
+      "inventory_source",
+      "streams",
+      "activities",
+      "water_withdrawal_flow",
+      "water_consumption_fraction"
+    ],
+    "optional_inputs": [],
+    "scope": "명시 경계·출처별 활동량; 전과정 LCA·허가 판정 별도",
+    "equations": [
+      "emission=activity*factor; waste=stream*disposition"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

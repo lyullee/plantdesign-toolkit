@@ -1,0 +1,59 @@
+{
+  "values": {
+    "crystal_mass_flow": 1.5999999999999999,
+    "mother_liquor_mass_flow": 8.4,
+    "vapor_mass_flow": 0.0,
+    "solute_recovery": 0.5333333333333333,
+    "mass_residual": 0.0,
+    "solubility_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+  },
+  "units": {
+    "crystal_mass_flow": "kg/s",
+    "mother_liquor_mass_flow": "kg/s",
+    "vapor_mass_flow": "kg/s",
+    "solute_recovery": "1",
+    "mass_residual": "kg/s"
+  },
+  "normalized_inputs": {
+    "feed_mass_flow": 10.0,
+    "feed_solute_fraction": 0.3,
+    "solubility_kg_per_kg_solvent": 0.2,
+    "solvent_evaporated_fraction": 0.0,
+    "solubility_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+  },
+  "input_units": {
+    "feed_mass_flow": "kg/s",
+    "feed_solute_fraction": "1",
+    "solvent_evaporated_fraction": "1"
+  },
+  "warnings": [],
+  "assumptions": [
+    "무수 순수 결정·용매만 증발·평형 용해도",
+    "수화물·입도 분포·핵생성·모액 동반은 별도"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "separation.crystallization",
+    "name": "결정화·침전 평형 수지",
+    "module_ids": [
+      "E19"
+    ],
+    "required_inputs": [
+      "feed_mass_flow",
+      "feed_solute_fraction",
+      "solubility_kg_per_kg_solvent",
+      "solubility_source"
+    ],
+    "optional_inputs": [
+      "solvent_evaporated_fraction"
+    ],
+    "scope": "무수 결정·용매 증발·평형 용해도",
+    "equations": [
+      "crystals=solute_in-solubility*remaining_solvent"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

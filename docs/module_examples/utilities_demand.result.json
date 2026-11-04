@@ -1,0 +1,62 @@
+{
+  "values": {
+    "steam_mass_flow": 5.0,
+    "cooling_water_mass_flow": 0.0,
+    "annual_steam_mass": 18000.0,
+    "annual_cooling_water_mass": 0.0,
+    "annual_electricity": 0.0
+  },
+  "units": {
+    "steam_mass_flow": "kg/s",
+    "cooling_water_mass_flow": "kg/s",
+    "annual_steam_mass": "kg",
+    "annual_cooling_water_mass": "kg",
+    "annual_electricity": "kWh"
+  },
+  "normalized_inputs": {
+    "heating_duty": 5000.0,
+    "cooling_duty": 0.0,
+    "electric_power": 0.0,
+    "annual_operating_hours": 1.0,
+    "steam_specific_energy": 1000.0
+  },
+  "input_units": {
+    "heating_duty": "W",
+    "cooling_duty": "W",
+    "electric_power": "W",
+    "steam_specific_energy": "J/kg"
+  },
+  "warnings": [],
+  "assumptions": [
+    "steam_specific_energy는 공급 스팀과 회수 응축수의 유효 엔탈피 차이",
+    "연간 사용량은 지정 부하가 운전시간 동안 일정하다고 가정"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "utilities.demand",
+    "name": "유틸리티 소요량",
+    "module_ids": [
+      "P04"
+    ],
+    "required_inputs": [
+      "annual_operating_hours"
+    ],
+    "optional_inputs": [
+      "heating_duty",
+      "cooling_duty",
+      "electric_power",
+      "steam_specific_energy",
+      "cooling_water_heat_capacity",
+      "cooling_water_temperature_rise"
+    ],
+    "scope": "가열부하가 있으면 스팀 엔탈피 차이, 냉각부하가 있으면 냉각수 비열·온도상승 필수",
+    "equations": [
+      "steam=Q/delta_h",
+      "cooling_water=Q/(Cp*deltaT)"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

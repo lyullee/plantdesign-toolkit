@@ -1,0 +1,1698 @@
+{
+  "scope": "기존 두 원본의 44개 개발 후보 초기 범위와 주요 장·절 재대조. 0.9에서 잠열 핀치·ε-NTU·비등온 반응·다변수 탐색·상관 불확실성 추가. 모든 상세식/도표의 구현·검증 전수조사는 아님.",
+  "families": 44,
+  "methods": 67,
+  "new_methods": 30,
+  "documents": {
+    "A": {
+      "title": "Chemical Engineering Design: Principles, Practice and Economics of Plant and Process Design",
+      "availability": "Bibliographic reference only; original document not distributed.",
+      "sha256": "aa2ed9ec224aec02cedbe41b4ad52fa5533c2e3a11edf4cc0195b0bbaf5ce706"
+    },
+    "B": {
+      "title": "Plant Design and Economics for Chemical Engineers",
+      "availability": "Bibliographic reference only; original document not distributed.",
+      "sha256": "516bb32c73fabc39418acb960f124632a1b42c66415a2d1be0d8556d7dd00f6e"
+    }
+  },
+  "reviewed_pages": {
+    "source_gap_pages.txt": [
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      573,
+      574,
+      575,
+      576,
+      580,
+      581,
+      582,
+      583,
+      584,
+      585,
+      643,
+      644,
+      645,
+      646,
+      647,
+      648,
+      649,
+      650,
+      777,
+      778,
+      779,
+      780,
+      781,
+      782,
+      789,
+      790,
+      791,
+      792,
+      793,
+      794,
+      795,
+      796,
+      797,
+      798,
+      799,
+      800,
+      801,
+      802,
+      803,
+      804,
+      805,
+      806,
+      807,
+      461,
+      462,
+      463,
+      464,
+      465,
+      466,
+      467,
+      492,
+      493,
+      494,
+      495,
+      496,
+      497,
+      498,
+      499,
+      500,
+      516,
+      517,
+      518,
+      519,
+      520,
+      521,
+      522,
+      523,
+      524,
+      525,
+      526,
+      527,
+      528,
+      529,
+      537,
+      538,
+      539,
+      540,
+      541,
+      542,
+      543,
+      544,
+      545,
+      546
+    ],
+    "source_gap_supplement.txt": [
+      762,
+      763,
+      764,
+      765,
+      766,
+      767,
+      768,
+      769,
+      770,
+      771,
+      772,
+      773,
+      774,
+      775,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      319,
+      320,
+      331,
+      332,
+      366,
+      367,
+      400,
+      401,
+      424,
+      425,
+      538,
+      539,
+      584,
+      585
+    ],
+    "source_B_contents.txt": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "source_B_gap_pages.txt": [
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      269,
+      270
+    ],
+    "stage4_source_notes.txt": [
+      683,
+      703,
+      1082
+    ]
+  },
+  "modules": [
+    {
+      "id": "F01",
+      "name": "설계기준·프로젝트·케이스 관리",
+      "initial_scope": "생산량, 운전시간, 제품규격, 설계여유 및 케이스의 버전 관리",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "1.2.2; 1.4",
+          "pdf_pages": {
+            "start": 16,
+            "end": 28
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "3"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [],
+      "code": [],
+      "foundation": [
+        "service.py: projects/cases, basis/revisions, audit; integration.py: case snapshots"
+      ],
+      "implemented_scope": [],
+      "limits": "제공 데이터와 등록된 계산 방법의 scope·가정·적용 한계 내 예비설계. 실측/업체 자료 검증·전체 상세설계는 별도."
+    },
+    {
+      "id": "F02",
+      "name": "단위변환·입력값 검증",
+      "initial_scope": "SI 기준 저장, 온도·압력 기준과 질량/몰/체적 기준 검증",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "1.7",
+          "pdf_pages": {
+            "start": 30,
+            "end": 32
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "Appendix A"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "units.convert"
+      ],
+      "code": [
+        "plantdesign\\calculations\\registry.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "같은 차원의 단위변환; 게이지압은 기준 대기압 필요"
+      ],
+      "limits": "제공 데이터와 등록된 계산 방법의 scope·가정·적용 한계 내 예비설계. 실측/업체 자료 검증·전체 상세설계는 별도."
+    },
+    {
+      "id": "F03",
+      "name": "물질·물성 데이터 관리",
+      "initial_scope": "검증된 사용자 입력 물성 및 제한된 상관식 조회부터 시작; 완전한 열역학 엔진은 별도",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "4.3; 4.4",
+          "pdf_pages": {
+            "start": 175,
+            "end": 194
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "5; Appendix D"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "properties.interpolate"
+      ],
+      "code": [
+        "plantdesign\\calculations\\advanced.py"
+      ],
+      "foundation": [
+        "service.py: chemicals/properties, dataset_version, provenance; properties.interpolate; DWSIM property packages"
+      ],
+      "implemented_scope": [
+        "구간 선형 보간·범위 외 거부"
+      ],
+      "limits": "자체 범용 EOS 개발·전체 물성 DB 검증은 아님. 사용자 물성/보간 및 선택한 DWSIM 패키지 연결."
+    },
+    {
+      "id": "F04",
+      "name": "계산식·상관식·설계규칙 등록",
+      "initial_scope": "식, 기호, 단위, 계수, 적용범위와 출처를 구조화하고 검증 상태를 관리",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "1.4.1; 13.2",
+          "pdf_pages": {
+            "start": 23,
+            "end": 23
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "Appendix E; 12–15"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [],
+      "code": [],
+      "foundation": [
+        "registry.py: method equations/units/scope/version; reference-data calculation_rule/cost_correlation; source provenance"
+      ],
+      "implemented_scope": [],
+      "limits": "제공 데이터와 등록된 계산 방법의 scope·가정·적용 한계 내 예비설계. 실측/업체 자료 검증·전체 상세설계는 별도."
+    },
+    {
+      "id": "F05",
+      "name": "장치·스트림·공정 연결정보 관리",
+      "initial_scope": "장치/스트림 태그와 노드·연결 정보를 관리; 도면 자동인식은 별도",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "1.4; 2.2",
+          "pdf_pages": {
+            "start": 22,
+            "end": 54
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "3–4"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [],
+      "code": [],
+      "foundation": [
+        "service.py: equipment/streams/connections; workflow.py DAG; dwsim_process.py native topology/ports"
+      ],
+      "implemented_scope": [],
+      "limits": "제공 데이터와 등록된 계산 방법의 scope·가정·적용 한계 내 예비설계. 실측/업체 자료 검증·전체 상세설계는 별도."
+    },
+    {
+      "id": "P01",
+      "name": "물질수지",
+      "initial_scope": "혼합·분할·전환율 기준 반응 수지부터 구현하고 재순환 수렴으로 확장",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "4.5; 4.7",
+          "pdf_pages": {
+            "start": 194,
+            "end": 245
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "4"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "balance.mix",
+        "balance.split",
+        "balance.reaction",
+        "balance.recycle"
+      ],
+      "code": [
+        "plantdesign\\calculations\\balance.py",
+        "plantdesign\\calculations\\balance.py",
+        "plantdesign\\calculations\\balance.py",
+        "plantdesign\\calculations\\advanced.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "비반응 정상 혼합; streams=[{name,mass_flow,composition}]",
+        "splits=[{name,fraction}]; 성분 선택성이 없는 분할",
+        "반응물 계수 음수·생성물 양수; 분자량 기준 질량수지 검사",
+        "단일 반응물 선형 정상 재순환 고정점"
+      ],
+      "limits": "단일 반응물 선형 재순환 해석해와 전환율 반응 수지. 범용 비선형 재순환망 자동 합성은 제외."
+    },
+    {
+      "id": "P02",
+      "name": "열수지·열부하",
+      "initial_scope": "현열·잠열·반응열 계산; 초기에는 제공된 물성 및 단순한 상태변화에 한정",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "3.6; 4.5",
+          "pdf_pages": {
+            "start": 159,
+            "end": 160
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "4"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "thermal.duty",
+        "thermal.circulation",
+        "reactor.ideal",
+        "reactor.nonisothermal"
+      ],
+      "code": [
+        "plantdesign\\calculations\\thermal.py",
+        "plantdesign\\calculations\\thermal.py",
+        "plantdesign\\calculations\\advanced.py",
+        "plantdesign\\calculations\\refinement.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "제공된 평균 비열·잠열 기반; 양의 부하는 열 투입",
+        "일정 물성 액체 폐회로, 축동력 전량 소산·모터손실 외기 방출의 등가 모델",
+        "일정 밀도·단일 power-law 반응",
+        "단일 power-law·Arrhenius·일정 밀도/CP·적응 RK4; 강성 다중반응 제외"
+      ],
+      "limits": "제공 데이터와 등록된 계산 방법의 scope·가정·적용 한계 내 예비설계. 실측/업체 자료 검증·전체 상세설계는 별도."
+    },
+    {
+      "id": "P03",
+      "name": "기액 평형·플래시",
+      "initial_scope": "제공된 K값을 이용한 플래시와 열역학 모델 선정 보조부터 구현; 자체 물성모델 연계·검증은 후속 고도화",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "4.4; 4.5",
+          "pdf_pages": {
+            "start": 179,
+            "end": 228
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "5"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "phase.flash"
+      ],
+      "code": [
+        "plantdesign\\calculations\\phase2.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "Rachford-Rice·2상/단일상 판정; K≈1에서는 기화율 미결정 반환"
+      ],
+      "limits": "제공 K값과 선택한 DWSIM 열역학 모델. 모든 유체계의 실험적 물성 검증은 제외."
+    },
+    {
+      "id": "P04",
+      "name": "유틸리티 소요량",
+      "initial_scope": "스팀·냉각수·냉수·전력·질소·공기 소요량 집계; 초기에는 지정된 공급조건 사용",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "3.2",
+          "pdf_pages": {
+            "start": 114,
+            "end": 126
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "2; 6; Appendix B"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "thermal.circulation",
+        "utilities.demand",
+        "utilities.inventory"
+      ],
+      "code": [
+        "plantdesign\\calculations\\thermal.py",
+        "plantdesign\\calculations\\thermal.py",
+        "plantdesign\\calculations\\advanced.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "일정 물성 액체 폐회로, 축동력 전량 소산·모터손실 외기 방출의 등가 모델",
+        "가열부하가 있으면 스팀 엔탈피 차이, 냉각부하가 있으면 냉각수 비열·온도상승 필수",
+        "유틸리티·차원별 소요량 합산"
+      ],
+      "limits": "제공 데이터와 등록된 계산 방법의 scope·가정·적용 한계 내 예비설계. 실측/업체 자료 검증·전체 상세설계는 별도."
+    },
+    {
+      "id": "P05",
+      "name": "핀치 분석·열회수",
+      "initial_scope": "복합곡선·열수지 캐스케이드·최소 유틸리티 목표부터 구현; 네트워크 최적화는 후속",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "3.5",
+          "pdf_pages": {
+            "start": 136,
+            "end": 158
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "9"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "thermal.pinch",
+        "thermal.pinch_segmented"
+      ],
+      "code": [
+        "plantdesign\\calculations\\advanced.py",
+        "plantdesign\\calculations\\refinement.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "일정 CP 현열 스트림 열 캐스케이드",
+        "구간별 CP·등온 잠열 이벤트 캐스케이드; 열교환망 상세 합성 별도"
+      ],
+      "limits": "일정 CP 및 구간별 CP·등온 잠열의 목표·복합곡선·캐스케이드 구현. 유틸리티 온도별 공급 제약과 열교환망 상세 합성/면적 최적화는 별도."
+    },
+    {
+      "id": "P06",
+      "name": "배치 생산능력·사이클",
+      "initial_scope": "충전·반응·가열·냉각·배출·세척 시간과 병렬 대수에 따른 생산량 산정",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "3.6; 15.10",
+          "pdf_pages": {
+            "start": 159,
+            "end": 163
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "3; 9"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "batch.capacity"
+      ],
+      "code": [
+        "plantdesign\\calculations\\phase2.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "독립 병렬 용기·순차 레시피·완성 배치 기준"
+      ],
+      "limits": "제공 데이터와 등록된 계산 방법의 scope·가정·적용 한계 내 예비설계. 실측/업체 자료 검증·전체 상세설계는 별도."
+    },
+    {
+      "id": "P07",
+      "name": "공정경로·분리순서 선정",
+      "initial_scope": "사전에 정의한 공정 대안을 규칙과 경제성으로 비교; 범용 공정 자동합성은 후속",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "2.6; 2.8",
+          "pdf_pages": {
+            "start": 88,
+            "end": 111
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "4"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "process.routes",
+        "assessment.process"
+      ],
+      "code": [
+        "plantdesign\\calculations\\advanced.py",
+        "plantdesign\\calculations\\assessment.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "지정 대안·제약·정규화 가중 점수",
+        "명시 견적·단가·처분·배출계수·경계; 가정 예비 평가"
+      ],
+      "limits": "사전 정의 대안의 제약·점수·Pareto 비교. 범용 공정 자동 합성 제외."
+    },
+    {
+      "id": "E01",
+      "name": "배관 관경·압력손실",
+      "initial_scope": "정상 단상 비압축성 유체부터 구현; 관·피팅 손실과 경제 관경 비교",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "20.4; 20.10",
+          "pdf_pages": {
+            "start": 1221,
+            "end": 1264
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "12"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "hydraulics.pipe",
+        "hydraulics.economic"
+      ],
+      "code": [
+        "plantdesign\\calculations\\hydraulics.py",
+        "plantdesign\\calculations\\advanced.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "volume_flow/mass_flow 중 하나 필수; 정상 단상 비압축성 Newtonian 유체; 천이영역 제외",
+        "동일 유량 후보 설치비+압손 전력비"
+      ],
+      "limits": "정상 단상 비압축성 압손과 제공 설치비 후보의 경제 관경. 압축성·2상 제외."
+    },
+    {
+      "id": "E02",
+      "name": "펌프 선정·양정·동력",
+      "initial_scope": "시스템 양정·동력·NPSH available 산정; 제조사 곡선과 NPSH required는 별도 입력",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "20.7",
+          "pdf_pages": {
+            "start": 1238,
+            "end": 1251
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "12"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "pump.size",
+        "pump.operating_point"
+      ],
+      "code": [
+        "plantdesign\\calculations\\hydraulics.py",
+        "plantdesign\\calculations\\advanced.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "지정 효율의 예비 선정; NPSH는 흡입 플랜지 정압 기준",
+        "단조 Q-H 곡선 구간 보간·범위 내 교점"
+      ],
+      "limits": "제공 단조 Q-H 곡선과 시스템 교점. 곡선 외삽·제조사 모델 자동 선정 제외."
+    },
+    {
+      "id": "E03",
+      "name": "압축기·송풍기",
+      "initial_scope": "지정한 압축모델과 효율에 따른 동력·토출온도·다단 압축 비교",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "20.6",
+          "pdf_pages": {
+            "start": 1229,
+            "end": 1237
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "12"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "gas.compressor",
+        "gas.blower"
+      ],
+      "code": [
+        "plantdesign\\calculations\\equipment2.py",
+        "plantdesign\\calculations\\equipment2.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "일정 cp·gamma, 동일 단별 압력비, 완전 중간냉각 선택",
+        "ΔP/P<=0.1, 입구 실제 체적유량"
+      ],
+      "limits": "제공 데이터와 등록된 계산 방법의 scope·가정·적용 한계 내 예비설계. 실측/업체 자료 검증·전체 상세설계는 별도."
+    },
+    {
+      "id": "E04",
+      "name": "조절밸브 용량",
+      "initial_scope": "초기 액상 Cv/Kv 계산과 운전범위 검토; 초크·기화 조건은 검증범위를 분리",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "20.11",
+          "pdf_pages": {
+            "start": 1264,
+            "end": 1267
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "12"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "valve.liquid"
+      ],
+      "code": [
+        "plantdesign\\calculations\\equipment2.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "난류·비초크·Fp=1; FL 제공, 플래싱/초크는 거부"
+      ],
+      "limits": "제공 데이터와 등록된 계산 방법의 scope·가정·적용 한계 내 예비설계. 실측/업체 자료 검증·전체 상세설계는 별도."
+    },
+    {
+      "id": "E05",
+      "name": "저장탱크·서지탱크 용량",
+      "initial_scope": "저장일수·체류시간·충전율 기반 용량과 기본 치수 산정",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "14.15; 20.2",
+          "pdf_pages": {
+            "start": 1215,
+            "end": 1216
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "12"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "tank.size"
+      ],
+      "code": [
+        "plantdesign\\calculations\\storage.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "직접 요구체적 또는 유량*저장시간 입력; 원통부 용량"
+      ],
+      "limits": "제공 데이터와 등록된 계산 방법의 scope·가정·적용 한계 내 예비설계. 실측/업체 자료 검증·전체 상세설계는 별도."
+    },
+    {
+      "id": "E06",
+      "name": "압력용기 예비 기계설계",
+      "initial_scope": "명시한 코드·판본과 적용조건에 따른 동체·헤드 두께 및 중량 예비 산정",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "14",
+          "pdf_pages": {
+            "start": 571,
+            "end": 637
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "12"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "vessel.preliminary"
+      ],
+      "code": [
+        "plantdesign\\calculations\\advanced.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "원통·2:1 타원 헤드; 코드 인증 아님"
+      ],
+      "limits": "문헌 박육 내압 원통/2:1 타원 헤드·중량 예비 계산. 입력 코드/판본은 근거 기록이며 최신 규격 전체의 구현·적합 판정·인증 아님. 외압/지지/노즐/피로/좌굴 등 별도."
+    },
+    {
+      "id": "E07",
+      "name": "열교환기 기본설계·성능평가",
+      "initial_scope": "지정 U값을 이용한 LMTD·보정계수·면적부터 시작; 상세 전열·압력손실 반복계산은 확장",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "19.2–19.9; 19.12; 19.16",
+          "pdf_pages": {
+            "start": 1055,
+            "end": 1114
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "14"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "thermal.exchanger",
+        "thermal.exchanger_rating"
+      ],
+      "code": [
+        "plantdesign\\calculations\\thermal.py",
+        "plantdesign\\calculations\\refinement.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "지정 열부하·온도·유효 U 사용; 단상 기본설계",
+        "향류/병류 일정 CP 두 유체; 출구 온도·부하·엔트로피"
+      ],
+      "limits": "지정 U·LMTD 면적 및 오염저항·향류/병류 ε-NTU 출구온도/부하/엔트로피, DWSIM UA 성능. 상변화 ε-NTU·쉘/튜브 상세 구조·압손 연성은 별도."
+    },
+    {
+      "id": "E08",
+      "name": "응축기·리보일러·증발기",
+      "initial_scope": "상변화 열부하와 면적·유틸리티량 예비 산정; 상세 2상 해석은 후속",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "16.5.1; 19.10; 19.11",
+          "pdf_pages": {
+            "start": 1115,
+            "end": 1154
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "14"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "thermal.phase_change"
+      ],
+      "code": [
+        "plantdesign\\calculations\\phase2.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "mass_flow 또는 molar_flow+molecular_weight; 상변화측 등온"
+      ],
+      "limits": "제공 데이터와 등록된 계산 방법의 scope·가정·적용 한계 내 예비설계. 실측/업체 자료 검증·전체 상세설계는 별도."
+    },
+    {
+      "id": "E09",
+      "name": "반응기",
+      "initial_scope": "사용자가 제공한 반응속도식·전환율·반응열에 따른 이상 CSTR/PFR/배치 계산",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "15.2–15.4; 15.11",
+          "pdf_pages": {
+            "start": 640,
+            "end": 667
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "13"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "reactor.ideal",
+        "reactor.nonisothermal"
+      ],
+      "code": [
+        "plantdesign\\calculations\\advanced.py",
+        "plantdesign\\calculations\\refinement.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "일정 밀도·단일 power-law 반응",
+        "단일 power-law·Arrhenius·일정 밀도/CP·적응 RK4; 강성 다중반응 제외"
+      ],
+      "limits": "등온 CSTR/PFR/배치 및 Arrhenius·반응열·냉각의 단일 반응 비등온 PFR/배치 적응 적분. 다중 반응/촉매/강성·안전 폭주 인증은 별도."
+    },
+    {
+      "id": "E10",
+      "name": "교반기·혼합조",
+      "initial_scope": "임펠러 형식·치수·회전수와 동력수 상관식을 이용한 예비 선정",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "15.5",
+          "pdf_pages": {
+            "start": 668,
+            "end": 676
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "12"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "mixing.power"
+      ],
+      "code": [
+        "plantdesign\\calculations\\equipment2.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "단일 임펠러, Re<=10 또는 Re>=10000; 제공된 계수"
+      ],
+      "limits": "제공 데이터와 등록된 계산 방법의 scope·가정·적용 한계 내 예비설계. 실측/업체 자료 검증·전체 상세설계는 별도."
+    },
+    {
+      "id": "E11",
+      "name": "기액·액액 분리조",
+      "initial_scope": "중력 침강과 지정 체류시간을 이용한 분리조 예비 크기; 초기 비포밍 조건",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "16.3; 16.4",
+          "pdf_pages": {
+            "start": 776,
+            "end": 787
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "15"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "separator.gravity"
+      ],
+      "code": [
+        "plantdesign\\calculations\\advanced.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "지정 액적/계수·비포밍 예비 설계"
+      ],
+      "limits": "비포밍·지정 Souders-Brown 계수 또는 Stokes 액적; 실제 내장물/형상/동반비 검증 별도."
+    },
+    {
+      "id": "E12",
+      "name": "증류탑 단수·환류비",
+      "initial_scope": "이상계·준이상계 단축설계부터 시작; 공비·고비이상계 엄밀해석은 별도",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "17.5–17.8",
+          "pdf_pages": {
+            "start": 825,
+            "end": 848
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "15"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "distillation.binary"
+      ],
+      "code": [
+        "plantdesign\\calculations\\separation2.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "이상계·일정 상대휘발도·포화액 feed(q=1), McCabe-Thiele 단수"
+      ],
+      "limits": "제공 데이터와 등록된 계산 방법의 scope·가정·적용 한계 내 예비설계. 실측/업체 자료 검증·전체 상세설계는 별도."
+    },
+    {
+      "id": "E13",
+      "name": "트레이·충전탑 수력학",
+      "initial_scope": "플러딩·압력손실·탑경·충전높이 예비 산정; 검증된 상관식과 내부구조 데이터 필요",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "17.11–17.14",
+          "pdf_pages": {
+            "start": 861,
+            "end": 923
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "15"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "column.hydraulics"
+      ],
+      "code": [
+        "plantdesign\\calculations\\separation2.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "제공된 용량계수·압력손실 성능자료; 상세 내부구조 검토는 별도"
+      ],
+      "limits": "제공 데이터와 등록된 계산 방법의 scope·가정·적용 한계 내 예비설계. 실측/업체 자료 검증·전체 상세설계는 별도."
+    },
+    {
+      "id": "E14",
+      "name": "흡수·스트리핑·용매추출",
+      "initial_scope": "평형선·분배계수·전달계수가 주어진 계의 용매량·단수·HTU/NTU 예비 계산",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "16.2.4; 17.14; 17.16",
+          "pdf_pages": {
+            "start": 894,
+            "end": 930
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "15"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "separation.stages",
+        "separation.packed_height"
+      ],
+      "code": [
+        "plantdesign\\calculations\\separation2.py",
+        "plantdesign\\calculations\\separation2.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "Kremser, 선형 평형·신선 상대상·희석 용질<=0.1",
+        "선형 구동력 변화·제공된 총괄 HTU"
+      ],
+      "limits": "제공 데이터와 등록된 계산 방법의 scope·가정·적용 한계 내 예비설계. 실측/업체 자료 검증·전체 상세설계는 별도."
+    },
+    {
+      "id": "E15",
+      "name": "흡착·막분리·이온교환",
+      "initial_scope": "장치군별 성능데이터를 입력받는 예비 용량 산정; 흡착등온선·막투과도·수지성능 확보 필요",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "16.2; 16.5",
+          "pdf_pages": {
+            "start": 762,
+            "end": 807
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "15"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "separation.adsorption",
+        "separation.membrane",
+        "separation.ion_exchange"
+      ],
+      "code": [
+        "plantdesign\\calculations\\advanced.py",
+        "plantdesign\\calculations\\advanced.py",
+        "plantdesign\\calculations\\advanced.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "단일 성분 Langmuir·지정 이용률",
+        "지정 투과도·배제율 일정",
+        "지정 등가 작업용량"
+      ],
+      "limits": "단일 용질 Langmuir, 지정 투과도/배제율 막, 지정 등가 작업용량 수지. 경쟁 흡착·오염·파과·재생 실험 별도."
+    },
+    {
+      "id": "E16",
+      "name": "분체 저장·이송·분급·분쇄",
+      "initial_scope": "분체 물성·처리량에 따른 장치 형식 선정 및 용량·동력 예비 산정",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "18.2–18.4; 18.9",
+          "pdf_pages": {
+            "start": 946,
+            "end": 982
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "12"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "solids.handling",
+        "solids.screen",
+        "solids.grind"
+      ],
+      "code": [
+        "plantdesign\\calculations\\solids2.py",
+        "plantdesign\\calculations\\solids2.py",
+        "plantdesign\\calculations\\solids2.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "벌크용량·수평/상향 벨트 예비 용량·동력",
+        "미립/조립 2성분군, 제공된 회수율",
+        "시험 일지수와 80% 통과입도, 원식 입도 um"
+      ],
+      "limits": "제공 데이터와 등록된 계산 방법의 scope·가정·적용 한계 내 예비설계. 실측/업체 자료 검증·전체 상세설계는 별도."
+    },
+    {
+      "id": "E17",
+      "name": "집진·여과·침강·원심분리",
+      "initial_scope": "장치별 분리입경·면적·압력손실·처리량 산정; 여과저항 등 실험계수 입력",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "18.5; 18.6",
+          "pdf_pages": {
+            "start": 983,
+            "end": 1015
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "15"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "solids.settling",
+        "solids.centrifuge",
+        "solids.filter",
+        "solids.cyclone"
+      ],
+      "code": [
+        "plantdesign\\calculations\\solids2.py",
+        "plantdesign\\calculations\\solids2.py",
+        "plantdesign\\calculations\\solids2.py",
+        "plantdesign\\calculations\\solids2.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "희석 구형 입자 Re_p<=0.1",
+        "제공된 등가 Sigma 면적·효율, Stokes 입자",
+        "비압축성 케이크, 초기 케이크 0; 면적 또는 시간 산정",
+        "제공된 유효 회전수·손실계수, 단일 입경 효율"
+      ],
+      "limits": "제공 데이터와 등록된 계산 방법의 scope·가정·적용 한계 내 예비설계. 실측/업체 자료 검증·전체 상세설계는 별도."
+    },
+    {
+      "id": "E18",
+      "name": "건조기",
+      "initial_scope": "수분수지·열부하·건조공기량부터 계산; 크기는 건조속도 실험자료 또는 상관식 필요",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "18.7",
+          "pdf_pages": {
+            "start": 1016,
+            "end": 1028
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "15"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "solids.dryer"
+      ],
+      "code": [
+        "plantdesign\\calculations\\solids2.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "습량기준 수분·수분수지 공기량; 제공 건조속도로 면적 산정"
+      ],
+      "limits": "제공 데이터와 등록된 계산 방법의 scope·가정·적용 한계 내 예비설계. 실측/업체 자료 검증·전체 상세설계는 별도."
+    },
+    {
+      "id": "E19",
+      "name": "결정화·침전",
+      "initial_scope": "용해도와 물질수지를 이용한 회수율 계산부터 구현; 입도예측에는 속도론 데이터 추가",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "16.5",
+          "pdf_pages": {
+            "start": 788,
+            "end": 807
+          }
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "separation.crystallization"
+      ],
+      "code": [
+        "plantdesign\\calculations\\advanced.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "무수 결정·용매 증발·평형 용해도"
+      ],
+      "limits": "무수 순수 결정·평형 용해도·용매만 증발. 수화물·입도 분포·결정화 동역학 제외."
+    },
+    {
+      "id": "C01",
+      "name": "장치 구매비 추정",
+      "initial_scope": "장치 종류·크기에 맞는 비용상관식·용량지수·재질조건을 명시하여 개략 추정",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "7.5",
+          "pdf_pages": {
+            "start": 330,
+            "end": 337
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "6; 12–15"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "cost.equipment",
+        "assessment.process"
+      ],
+      "code": [
+        "plantdesign\\calculations\\costs.py",
+        "plantdesign\\calculations\\assessment.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "사용자 제공 기준비용·지수; 통화 변경은 환율 필수, 날짜 변경은 비용지수 필수",
+        "명시 견적·단가·처분·배출계수·경계; 가정 예비 평가"
+      ],
+      "limits": "사용자 기준 견적·용량지수·적용 범위. 교재의 과거 가격을 현재 시장가로 사용하지 않음."
+    },
+    {
+      "id": "C02",
+      "name": "설치비·총투자비·시점 보정",
+      "initial_scope": "설치계수, ISBL/OSBL, 예비비·운전자본 집계와 지수·환율·지역 보정; 중복계상 검사",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "7.2; 7.6–7.9",
+          "pdf_pages": {
+            "start": 318,
+            "end": 350
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "6"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "cost.capex",
+        "assessment.process"
+      ],
+      "code": [
+        "plantdesign\\calculations\\costs.py",
+        "plantdesign\\calculations\\assessment.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "설치계수에 구매비 포함; 간접비·OSBL·예비비 별도 집계",
+        "명시 견적·단가·처분·배출계수·경계; 가정 예비 평가"
+      ],
+      "limits": "제공 데이터와 등록된 계산 방법의 scope·가정·적용 한계 내 예비설계. 실측/업체 자료 검증·전체 상세설계는 별도."
+    },
+    {
+      "id": "C03",
+      "name": "운영비·제조원가",
+      "initial_scope": "원료·유틸리티·인건비·보수비·폐기비와 연간 가동률을 반영",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "8",
+          "pdf_pages": {
+            "start": 365,
+            "end": 397
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "6"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "cost.opex",
+        "hydraulics.economic",
+        "assessment.process"
+      ],
+      "code": [
+        "plantdesign\\calculations\\costs.py",
+        "plantdesign\\calculations\\advanced.py",
+        "plantdesign\\calculations\\assessment.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "items=[{name,category,annual_quantity,quantity_unit,unit_price,currency?}]",
+        "동일 유량 후보 설치비+압손 전력비",
+        "명시 견적·단가·처분·배출계수·경계; 가정 예비 평가"
+      ],
+      "limits": "제공 데이터와 등록된 계산 방법의 scope·가정·적용 한계 내 예비설계. 실측/업체 자료 검증·전체 상세설계는 별도."
+    },
+    {
+      "id": "C04",
+      "name": "현금흐름·투자 경제성",
+      "initial_scope": "사용자 지정 세율·감가상각·금융조건을 적용한 NPV·IRR·회수기간; 특이 현금흐름 판정",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "9.2; 9.4–9.7",
+          "pdf_pages": {
+            "start": 399,
+            "end": 423
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "7–8"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "economics.project",
+        "assessment.process"
+      ],
+      "code": [
+        "plantdesign\\calculations\\economics2.py",
+        "plantdesign\\calculations\\assessment.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "연말 현금흐름·정액 감가상각·제공 세율·균등 원리금; 비전형 현금흐름 IRR 미선택",
+        "명시 견적·단가·처분·배출계수·경계; 가정 예비 평가"
+      ],
+      "limits": "제공 데이터와 등록된 계산 방법의 scope·가정·적용 한계 내 예비설계. 실측/업체 자료 검증·전체 상세설계는 별도."
+    },
+    {
+      "id": "C05",
+      "name": "시나리오·민감도·불확실성",
+      "initial_scope": "생산량·원료가·판매가·투자비 변화에 대한 비교; 분포·상관관계가 확보되면 확률분석 확장",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "9.8",
+          "pdf_pages": {
+            "start": 424,
+            "end": 430
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "8–9"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "economics.sensitivity",
+        "economics.uncertainty",
+        "assessment.process",
+        "assessment.risk"
+      ],
+      "code": [
+        "plantdesign\\calculations\\economics2.py",
+        "plantdesign\\calculations\\advanced.py",
+        "plantdesign\\calculations\\assessment.py",
+        "plantdesign\\calculations\\refinement.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "OAT 절대 시나리오, project NPV 기준 비교; 확률분석 별도",
+        "독립 일양·삼각 분포, 2000회 이하",
+        "명시 견적·단가·처분·배출계수·경계; 가정 예비 평가",
+        "고정 공정량·Gaussian copula·일양/삼각 분포; 20~500표본"
+      ],
+      "limits": "OAT·독립 분포 및 Gaussian copula 잠재 상관의 단가/배출계수 경제환경 연성 표본 분석. 고정 공정 스냅샷이며 시장 분포/상관 실측 검증·운전조건별 물리 재수렴은 별도."
+    },
+    {
+      "id": "C06",
+      "name": "설계 최적화",
+      "initial_scope": "검증된 계산모듈을 목적함수·제약조건으로 묶어 단일변수 탐색부터 구현",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "12",
+          "pdf_pages": {
+            "start": 535,
+            "end": 563
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "9"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "design.optimize",
+        "design.multivariable"
+      ],
+      "code": [
+        "plantdesign\\calculations\\advanced.py",
+        "plantdesign\\calculations\\refinement.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "2~200점 유계 격자 탐색; 연속 최적성 보장 없음",
+        "1~4변수·2500개 유한 조합 내 최선; 연속 전역 최적성 보장 없음"
+      ],
+      "limits": "단일변수 및 1~4변수·2500개 유한 조합의 제약 탐색. 연속/다변수 전역 최적성 증명은 제외."
+    },
+    {
+      "id": "S01",
+      "name": "재질·부식 검토",
+      "initial_scope": "매질·농도·온도에 따른 후보 재질과 선택 근거 관리; 실제 부식시험·업체자료로 보완",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "6",
+          "pdf_pages": {
+            "start": 289,
+            "end": 316
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "10"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "materials.select"
+      ],
+      "code": [
+        "plantdesign\\calculations\\design_support2.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "제공된 매질·온도·농도·부식률 데이터 범위 내 선별"
+      ],
+      "limits": "제공 데이터와 등록된 계산 방법의 scope·가정·적용 한계 내 예비설계. 실측/업체 자료 검증·전체 상세설계는 별도."
+    },
+    {
+      "id": "S02",
+      "name": "계장·제어 루프·알람",
+      "initial_scope": "장치별 기본 제어구조·계기목록·알람·인터록 초안 관리",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "5",
+          "pdf_pages": {
+            "start": 261,
+            "end": 287
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "2–3"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "controls.review"
+      ],
+      "code": [
+        "plantdesign\\calculations\\design_support2.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "제공된 태그·범위·설정값·동작의 일관성 검토, 독립 단순 루프"
+      ],
+      "limits": "제공 데이터와 등록된 계산 방법의 scope·가정·적용 한계 내 예비설계. 실측/업체 자료 검증·전체 상세설계는 별도."
+    },
+    {
+      "id": "S03",
+      "name": "HAZOP·FMEA 검토 지원",
+      "initial_scope": "노드·편차·원인·결과·보호조치·권고사항 작성 및 검토 이력 관리; 결과는 전문 검토 대상",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "10.4–10.8",
+          "pdf_pages": {
+            "start": 460,
+            "end": 490
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "2"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "safety.hazop_fmea"
+      ],
+      "code": [
+        "plantdesign\\calculations\\advanced.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "사용자 위험 기록·담당·종결 근거; 자동 안전 승인 아님"
+      ],
+      "limits": "사용자 HAZOP/FMEA 기록·조치·담당·종결 근거·RPN. 자동 위험 발견·SIL·허용 위험 판정 제외."
+    },
+    {
+      "id": "S04",
+      "name": "압력방출장치 예비 용량",
+      "initial_scope": "명시한 시나리오·유체모델·코드 판본의 방출량·면적 예비 계산; 최종 선정·인증과 구분",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "10.9",
+          "pdf_pages": {
+            "start": 491,
+            "end": 505
+          }
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "safety.relief"
+      ],
+      "code": [
+        "plantdesign\\calculations\\advanced.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "기체/비압축성 액체; 인증 용량·규격 적합 판정 아님"
+      ],
+      "limits": "사용자 부하·계수의 단상 오리피스 면적. 코드별 인증 용량/최종 선정, 2상/반응폭주 제외."
+    },
+    {
+      "id": "S05",
+      "name": "환경부하·폐기물",
+      "initial_scope": "공정 수지 기반 대기·폐수·고형폐기물 부하와 처리 대안 비교",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "11.5",
+          "pdf_pages": {
+            "start": 523,
+            "end": 529
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "2"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "environment.inventory",
+        "assessment.process",
+        "environment.treatment",
+        "environment.receiving_water",
+        "environment.noise",
+        "environment.impacts",
+        "assessment.risk"
+      ],
+      "code": [
+        "plantdesign\\calculations\\assessment.py",
+        "plantdesign\\calculations\\assessment.py",
+        "plantdesign\\calculations\\assessment.py",
+        "plantdesign\\calculations\\assessment.py",
+        "plantdesign\\calculations\\assessment.py",
+        "plantdesign\\calculations\\assessment.py",
+        "plantdesign\\calculations\\refinement.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "명시 경계·출처별 활동량; 전과정 LCA·허가 판정 별도",
+        "명시 견적·단가·처분·배출계수·경계; 가정 예비 평가",
+        "제공 물질별 제거율·직렬 처리 단계; 제거=소멸 아님",
+        "단순 완전혼합·열부하; 방류 허가 모델 아님",
+        "독립 점음원 자유음장·지정 감쇠; 법적 적합 판정 별도",
+        "사용자 방법/연도별 특성화계수·범주별 합산; LCA 인증 아님",
+        "고정 공정량·Gaussian copula·일양/삼각 분포; 20~500표본"
+      ],
+      "limits": "처분별 질량·오염부하·활동량 배출계수·용수·처리단계·완전혼합 수질/열·점음원 소음·지정 영향계수. 전과정 데이터 완비·확산/생태·법적 허가·ISO LCA 인증 별도."
+    },
+    {
+      "id": "S06",
+      "name": "입지·배치 검토",
+      "initial_scope": "입지 비교표와 장치 배치·접근성·배관거리·이격조건 검토부터 구현; 3D CAD·구조설계는 별도",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "11.2–11.4",
+          "pdf_pages": {
+            "start": 515,
+            "end": 522
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "2"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [
+        "process.routes",
+        "layout.review"
+      ],
+      "code": [
+        "plantdesign\\calculations\\advanced.py",
+        "plantdesign\\calculations\\advanced.py"
+      ],
+      "foundation": [],
+      "implemented_scope": [
+        "지정 대안·제약·정규화 가중 점수",
+        "제공 설치 경계·이격 근거; 3D·법규 자동 판단 아님"
+      ],
+      "limits": "지정 기준의 입지 점수·2D 이격/배관거리. 3D CAD·구조/소방/법정 배치 승인 제외."
+    },
+    {
+      "id": "S07",
+      "name": "사양서·계산서·보고서 자동작성",
+      "initial_scope": "계산 입력·방법·출처·검증결과·리비전을 포함한 장치 사양서와 기본설계 보고서 생성",
+      "sources": [
+        {
+          "document_id": "A",
+          "section": "1.4; 13",
+          "pdf_pages": {
+            "start": 22,
+            "end": 28
+          }
+        },
+        {
+          "document_id": "B",
+          "section": "11"
+        }
+      ],
+      "status": "initial_scope_implemented",
+      "methods": [],
+      "code": [],
+      "foundation": [
+        "reports.py: HTML calculation reports; design_packages.py: input/result/source manifests; document revisions"
+      ],
+      "implemented_scope": [],
+      "limits": "제공 데이터와 등록된 계산 방법의 scope·가정·적용 한계 내 예비설계. 실측/업체 자료 검증·전체 상세설계는 별도."
+    }
+  ],
+  "supplemental_primary_sources": [
+    "https://www.epa.gov/climateleadership/ghg-emission-factors-hub",
+    "https://natural-resources.canada.ca/energy-efficiency/pinch-analysis",
+    "https://www.asme.org/certification-accreditation/boiler-and-pressure-vessel-certification",
+    "https://www.cantera.org/stable/reference/reactors/pfr.html",
+    "https://idaes-pse.readthedocs.io/en/stable/reference_guides/model_libraries/generic/unit_models/heat_exchanger_ntu.html"
+  ]
+}

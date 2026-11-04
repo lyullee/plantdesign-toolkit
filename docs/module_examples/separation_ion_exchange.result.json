@@ -1,0 +1,57 @@
+{
+  "values": {
+    "resin_volume": 0.009,
+    "cycle_load_eq": 7.2,
+    "regenerant_mass": 0.7200000000000001,
+    "performance_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+  },
+  "units": {
+    "resin_volume": "m3",
+    "cycle_load_eq": "eq",
+    "regenerant_mass": "kg"
+  },
+  "normalized_inputs": {
+    "volume_flow": 0.001,
+    "ionic_load_eq_m3": 2.0,
+    "service_time": 3600.0,
+    "resin_capacity_eq_m3": 1000.0,
+    "capacity_utilization": 0.8,
+    "regenerant_kg_per_eq": 0.1,
+    "performance_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+  },
+  "input_units": {
+    "volume_flow": "m3/s",
+    "service_time": "s",
+    "capacity_utilization": "1"
+  },
+  "warnings": [],
+  "assumptions": [
+    "수지 제조사 작업용량·재생 소비계수 입력; 경쟁 이온·파과 해석 별도"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "separation.ion_exchange",
+    "name": "이온교환 수지·재생량",
+    "module_ids": [
+      "E15"
+    ],
+    "required_inputs": [
+      "volume_flow",
+      "ionic_load_eq_m3",
+      "service_time",
+      "resin_capacity_eq_m3",
+      "capacity_utilization",
+      "regenerant_kg_per_eq",
+      "performance_source"
+    ],
+    "optional_inputs": [],
+    "scope": "지정 등가 작업용량",
+    "equations": [
+      "V=Q C t/(capacity utilization)"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

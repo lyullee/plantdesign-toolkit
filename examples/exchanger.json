@@ -1,0 +1,11 @@
+{
+  "heat_duty": {"value": 420, "unit": "kW"},
+  "hot_inlet_temperature": {"value": 90, "unit": "degC"},
+  "hot_outlet_temperature": {"value": 60, "unit": "degC"},
+  "cold_inlet_temperature": {"value": 20, "unit": "degC"},
+  "cold_outlet_temperature": {"value": 40, "unit": "degC"},
+  "overall_coefficient": {"value": 500, "unit": "W/(m2*K)"},
+  "flow_arrangement": "countercurrent",
+  "correction_factor": 0.9,
+  "area_margin_fraction": 0.1
+}

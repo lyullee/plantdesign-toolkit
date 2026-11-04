@@ -1,0 +1,54 @@
+{
+  "values": {
+    "property_value": 990.0,
+    "source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+  },
+  "units": {
+    "property_value": "kg/m3"
+  },
+  "normalized_inputs": {
+    "temperature": 310.0,
+    "property_unit": "kg/m3",
+    "source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+    "points": [
+      {
+        "temperature": 300,
+        "value": 1000
+      },
+      {
+        "temperature": 320,
+        "value": 980
+      }
+    ]
+  },
+  "input_units": {
+    "temperature": "K"
+  },
+  "warnings": [],
+  "assumptions": [
+    "사용자 검증 물성의 온도별 구간 선형 보간; 압력·조성 기준은 입력 출처에서 관리"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "properties.interpolate",
+    "name": "온도별 사용자 물성 보간",
+    "module_ids": [
+      "F03"
+    ],
+    "required_inputs": [
+      "temperature",
+      "property_unit",
+      "source",
+      "points"
+    ],
+    "optional_inputs": [],
+    "scope": "구간 선형 보간·범위 외 거부",
+    "equations": [
+      "piecewise linear interpolation"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "kind": "packed",
+  "gas_volume_flow": 1,
+  "gas_density": 1,
+  "liquid_density": 101,
+  "capacity_factor": 0.1,
+  "fraction_of_flooding": 0.5,
+  "packed_height": 2,
+  "pressure_drop_per_height": 100,
+  "additional_height": 1,
+  "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+}

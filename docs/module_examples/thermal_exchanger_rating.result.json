@@ -1,0 +1,85 @@
+{
+  "values": {
+    "heat_duty": 47619.047619047626,
+    "hot_outlet_temperature": 352.38095238095235,
+    "cold_outlet_temperature": 347.61904761904765,
+    "effectiveness": 0.4761904761904763,
+    "NTU": 0.9090909090909093,
+    "dirty_overall_coefficient": 90.90909090909092,
+    "minimum_terminal_approach": 52.38095238095235,
+    "entropy_generation": 20.573009117714633,
+    "energy_residual": 0.0
+  },
+  "units": {
+    "heat_duty": "W",
+    "hot_outlet_temperature": "K",
+    "cold_outlet_temperature": "K",
+    "effectiveness": "1",
+    "NTU": "1",
+    "dirty_overall_coefficient": "W/(m2*K)",
+    "minimum_terminal_approach": "delta_K",
+    "entropy_generation": "W/K",
+    "energy_residual": "W"
+  },
+  "normalized_inputs": {
+    "arrangement": "countercurrent",
+    "hot_inlet_temperature": 400.0,
+    "cold_inlet_temperature": 300.0,
+    "hot_mass_flow": 1.0,
+    "cold_mass_flow": 1.0,
+    "hot_heat_capacity": 1000.0,
+    "cold_heat_capacity": 1000.0,
+    "clean_overall_coefficient": 100.0,
+    "total_fouling_resistance_m2_K_W": 0.001,
+    "area": 10.0,
+    "coefficient_source": "고도화 검증용 가정값. 실측 속도상수·열전달·시장 분포·상관 자료 아님."
+  },
+  "input_units": {
+    "hot_inlet_temperature": "K",
+    "cold_inlet_temperature": "K",
+    "hot_mass_flow": "kg/s",
+    "cold_mass_flow": "kg/s",
+    "hot_heat_capacity": "J/(kg*K)",
+    "cold_heat_capacity": "J/(kg*K)",
+    "clean_overall_coefficient": "W/(m2*K)",
+    "area": "m2"
+  },
+  "warnings": [],
+  "assumptions": [
+    "향류/병류 두 유체 ε-NTU; 일정 CP·무상변화·무외부 열손실",
+    "1/Udirty=1/Uclean+Rf; Rf는 동일 면적 기준의 총 오염저항",
+    "압력손실·관/쉘 상세 구조·2상·비등온 물성 변화는 별도"
+  ],
+  "checks": {
+    "nonnegative_entropy": true
+  },
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "thermal.exchanger_rating",
+    "name": "오염저항·ε-NTU 출구온도 성능평가",
+    "module_ids": [
+      "E07"
+    ],
+    "required_inputs": [
+      "arrangement",
+      "hot_inlet_temperature",
+      "cold_inlet_temperature",
+      "hot_mass_flow",
+      "cold_mass_flow",
+      "hot_heat_capacity",
+      "cold_heat_capacity",
+      "clean_overall_coefficient",
+      "total_fouling_resistance_m2_K_W",
+      "area",
+      "coefficient_source"
+    ],
+    "optional_inputs": [],
+    "scope": "향류/병류 일정 CP 두 유체; 출구 온도·부하·엔트로피",
+    "equations": [
+      "1/Udirty=1/Uclean+Rf; Q=epsilon*Cmin*(Th-Tc)"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

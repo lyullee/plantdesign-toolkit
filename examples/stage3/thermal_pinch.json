@@ -1,0 +1,17 @@
+{
+  "minimum_approach": 10,
+  "streams": [
+    {
+      "name": "hot",
+      "inlet_temperature": 400,
+      "outlet_temperature": 300,
+      "heat_capacity_flow_W_K": 100
+    },
+    {
+      "name": "cold",
+      "inlet_temperature": 290,
+      "outlet_temperature": 390,
+      "heat_capacity_flow_W_K": 100
+    }
+  ]
+}

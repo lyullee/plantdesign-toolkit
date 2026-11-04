@@ -1,0 +1,77 @@
+{
+  "values": {
+    "heat_duty": 420000.0,
+    "terminal_temperature_difference_1": 50.0,
+    "terminal_temperature_difference_2": 40.0,
+    "lmtd": 44.814201177245494,
+    "corrected_lmtd": 40.33278105952095,
+    "required_area": 20.82673145599291,
+    "design_area": 22.909404601592204
+  },
+  "units": {
+    "heat_duty": "W",
+    "terminal_temperature_difference_1": "delta_K",
+    "terminal_temperature_difference_2": "delta_K",
+    "lmtd": "delta_K",
+    "corrected_lmtd": "delta_K",
+    "required_area": "m2",
+    "design_area": "m2"
+  },
+  "normalized_inputs": {
+    "heat_duty": 420000.0,
+    "hot_inlet_temperature": 363.15,
+    "hot_outlet_temperature": 333.15,
+    "cold_inlet_temperature": 293.15,
+    "cold_outlet_temperature": 313.15,
+    "overall_coefficient": 500.0,
+    "flow_arrangement": "countercurrent",
+    "correction_factor": 0.9,
+    "area_margin_fraction": 0.1
+  },
+  "input_units": {
+    "heat_duty": "W",
+    "hot_inlet_temperature": "K",
+    "hot_outlet_temperature": "K",
+    "cold_inlet_temperature": "K",
+    "cold_outlet_temperature": "K",
+    "overall_coefficient": "W/(m2*K)",
+    "correction_factor": "1"
+  },
+  "warnings": [],
+  "assumptions": [
+    "지정된 유효 총괄전열계수 U 사용",
+    "입출구 온도 및 열부하는 외부 물질·열수지에서 결정",
+    "기하구조·진동·튜브/쉘 압력손실은 현재 계산범위에 포함하지 않음",
+    "installed_area 평가는 지정 온도조건에서 수행"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "thermal.exchanger",
+    "name": "열교환기 LMTD 기본설계",
+    "module_ids": [
+      "E07"
+    ],
+    "required_inputs": [
+      "heat_duty",
+      "hot_inlet_temperature",
+      "hot_outlet_temperature",
+      "cold_inlet_temperature",
+      "cold_outlet_temperature",
+      "overall_coefficient"
+    ],
+    "optional_inputs": [
+      "flow_arrangement",
+      "correction_factor",
+      "area_margin_fraction",
+      "installed_area"
+    ],
+    "scope": "지정 열부하·온도·유효 U 사용; 단상 기본설계",
+    "equations": [
+      "Q=U*A*F*LMTD"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

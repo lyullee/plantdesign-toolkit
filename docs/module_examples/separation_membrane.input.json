@@ -1,0 +1,10 @@
+{
+  "feed_volume_flow": 0.01,
+  "water_recovery": 0.5,
+  "solute_rejection": 0.9,
+  "feed_concentration_kg_m3": 1,
+  "hydraulic_permeability_m_Pa_s": 1e-10,
+  "pressure_difference": 200000.0,
+  "osmotic_pressure_difference": 100000.0,
+  "performance_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+}

@@ -1,0 +1,81 @@
+{
+  "values": {
+    "flooding_velocity": 1.0,
+    "design_velocity": 0.5,
+    "cross_sectional_area": 2.0,
+    "internal_diameter": 1.5957691216057308,
+    "active_height": 1.3862943611198906,
+    "total_height": 2.386294361119891,
+    "pressure_drop": 138.62943611198907
+  },
+  "units": {
+    "flooding_velocity": "m/s",
+    "design_velocity": "m/s",
+    "cross_sectional_area": "m2",
+    "internal_diameter": "m",
+    "active_height": "m",
+    "total_height": "m",
+    "pressure_drop": "Pa"
+  },
+  "normalized_inputs": {
+    "kind": "packed",
+    "gas_volume_flow": 1.0,
+    "gas_density": 1.0,
+    "liquid_density": 101.0,
+    "capacity_factor": 0.1,
+    "fraction_of_flooding": 0.5,
+    "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님",
+    "packed_height": 1.3862943611198906,
+    "pressure_drop_per_height": 100.0,
+    "additional_height": 1.0
+  },
+  "input_units": {
+    "gas_volume_flow": "m3/s",
+    "gas_density": "kg/m3",
+    "liquid_density": "kg/m3",
+    "capacity_factor": "m/s",
+    "fraction_of_flooding": "1",
+    "packed_height": "m",
+    "pressure_drop_per_height": "Pa/m",
+    "additional_height": "m"
+  },
+  "warnings": [],
+  "assumptions": [
+    "업체/실험 기반 Souders-Brown 용량계수와 압력손실 계수 사용",
+    "유효 단면적 기준, 상세 다운커머·위핑·분배기 설계는 별도"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "column.hydraulics",
+    "name": "트레이·충전탑 예비 수력학",
+    "module_ids": [
+      "E13"
+    ],
+    "required_inputs": [
+      "kind",
+      "gas_volume_flow",
+      "gas_density",
+      "liquid_density",
+      "capacity_factor",
+      "fraction_of_flooding",
+      "coefficient_source"
+    ],
+    "optional_inputs": [
+      "actual_trays",
+      "tray_spacing",
+      "pressure_drop_per_tray",
+      "packed_height",
+      "pressure_drop_per_height",
+      "additional_height"
+    ],
+    "scope": "제공된 용량계수·압력손실 성능자료; 상세 내부구조 검토는 별도",
+    "equations": [
+      "u_flood=C*sqrt((rhoL-rhoV)/rhoV)",
+      "A=Q/u_design"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

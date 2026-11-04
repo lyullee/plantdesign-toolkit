@@ -1,0 +1,9 @@
+{
+  "feed_molar_flow": 100,
+  "feed_light_fraction": 0.5,
+  "distillate_light_fraction": 0.8,
+  "bottoms_light_fraction": 0.2,
+  "relative_volatility": 2,
+  "reflux_ratio": 3,
+  "equilibrium_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+}

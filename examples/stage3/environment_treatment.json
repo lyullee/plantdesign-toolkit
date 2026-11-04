@@ -1,0 +1,28 @@
+{
+  "annual_operating_hours": 8000,
+  "inlet_pollutant_mass_flows": {
+    "VOC": {
+      "value": 0.1,
+      "unit": "kg/s"
+    }
+  },
+  "performance_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+  "stages": [
+    {
+      "name": "capture",
+      "removal_fractions": {
+        "VOC": 0.9
+      },
+      "electric_power": 1000,
+      "coefficient_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+    },
+    {
+      "name": "polish",
+      "removal_fractions": {
+        "VOC": 0.5
+      },
+      "electric_power": 500,
+      "coefficient_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+    }
+  ]
+}

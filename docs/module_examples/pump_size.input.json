@@ -1,0 +1,32 @@
+{
+  "density": {
+    "unit": "kg/m3",
+    "value": 1000
+  },
+  "destination_pressure": {
+    "unit": "bar",
+    "value": 3
+  },
+  "elevation_difference": {
+    "unit": "m",
+    "value": 8
+  },
+  "head_margin_fraction": 0.1,
+  "motor_efficiency": 0.9,
+  "pressure_losses": {
+    "unit": "kPa",
+    "value": 30
+  },
+  "pump_efficiency": {
+    "unit": "%",
+    "value": 72
+  },
+  "source_pressure": {
+    "unit": "bar",
+    "value": 1
+  },
+  "volume_flow": {
+    "unit": "m3/h",
+    "value": 36
+  }
+}

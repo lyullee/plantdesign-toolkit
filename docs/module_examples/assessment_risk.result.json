@@ -1,0 +1,1004 @@
+{
+  "values": {
+    "npv_mean": 12356632.783746291,
+    "npv_p05": 8814102.454179151,
+    "npv_p50": 12219990.071830384,
+    "npv_p95": 15891894.628397498,
+    "probability_positive_npv": 1.0,
+    "annual_CO2e_mean": 5935774.022612898,
+    "annual_CO2e_p05": 4905559.920818329,
+    "annual_CO2e_p95": 6913840.711017744,
+    "operating_cost_statistics": {
+      "mean": 9894724.37881789,
+      "p05": 9236151.547419578,
+      "p50": 9920179.120681651,
+      "p95": 10554651.233454479
+    },
+    "samples": 40,
+    "seed": 42,
+    "latent_correlation": [
+      [
+        1.0,
+        0.5,
+        0.0
+      ],
+      [
+        0.5,
+        1.0,
+        0.3
+      ],
+      [
+        0.0,
+        0.3,
+        1.0
+      ]
+    ],
+    "distribution_order": [
+      "feed_price_per_kg.value",
+      "steam_price_per_kg.value",
+      "emission_factors.steam.value"
+    ],
+    "input_samples": [
+      {
+        "feed_price_per_kg.value": 0.19770858281825857,
+        "steam_price_per_kg.value": 0.02454004949586537,
+        "emission_factors.steam.value": 0.1460843984307626
+      },
+      {
+        "feed_price_per_kg.value": 0.21034621373860546,
+        "steam_price_per_kg.value": 0.02550015317262423,
+        "emission_factors.steam.value": 0.1244214690419464
+      },
+      {
+        "feed_price_per_kg.value": 0.20520702220618714,
+        "steam_price_per_kg.value": 0.024867971543424315,
+        "emission_factors.steam.value": 0.14301383923724595
+      },
+      {
+        "feed_price_per_kg.value": 0.20184512294179283,
+        "steam_price_per_kg.value": 0.025540336074831742,
+        "emission_factors.steam.value": 0.17276390881100198
+      },
+      {
+        "feed_price_per_kg.value": 0.20977170661482894,
+        "steam_price_per_kg.value": 0.02590258915308849,
+        "emission_factors.steam.value": 0.13538704918772818
+      },
+      {
+        "feed_price_per_kg.value": 0.18620533597434585,
+        "steam_price_per_kg.value": 0.02438395817071056,
+        "emission_factors.steam.value": 0.17434710493341082
+      },
+      {
+        "feed_price_per_kg.value": 0.20066455516584364,
+        "steam_price_per_kg.value": 0.024855920602931146,
+        "emission_factors.steam.value": 0.16067796577806004
+      },
+      {
+        "feed_price_per_kg.value": 0.18292144824542725,
+        "steam_price_per_kg.value": 0.022822504468429913,
+        "emission_factors.steam.value": 0.15825091011778833
+      },
+      {
+        "feed_price_per_kg.value": 0.212351145968968,
+        "steam_price_per_kg.value": 0.025473951386447764,
+        "emission_factors.steam.value": 0.15638347105602474
+      },
+      {
+        "feed_price_per_kg.value": 0.20392061478298654,
+        "steam_price_per_kg.value": 0.026748954512891325,
+        "emission_factors.steam.value": 0.13318054008718608
+      },
+      {
+        "feed_price_per_kg.value": 0.20860270484110233,
+        "steam_price_per_kg.value": 0.022757674889964538,
+        "emission_factors.steam.value": 0.120085807291472
+      },
+      {
+        "feed_price_per_kg.value": 0.19087846863306887,
+        "steam_price_per_kg.value": 0.02261167438973593,
+        "emission_factors.steam.value": 0.1615832549661801
+      },
+      {
+        "feed_price_per_kg.value": 0.20986959715535108,
+        "steam_price_per_kg.value": 0.02342527757312282,
+        "emission_factors.steam.value": 0.15871651648629814
+      },
+      {
+        "feed_price_per_kg.value": 0.18632491288106542,
+        "steam_price_per_kg.value": 0.02375751450543765,
+        "emission_factors.steam.value": 0.14279777520152703
+      },
+      {
+        "feed_price_per_kg.value": 0.20182190053215898,
+        "steam_price_per_kg.value": 0.026669927581347286,
+        "emission_factors.steam.value": 0.16867430546463047
+      },
+      {
+        "feed_price_per_kg.value": 0.20547150143577342,
+        "steam_price_per_kg.value": 0.02660652311457619,
+        "emission_factors.steam.value": 0.1649909265484623
+      },
+      {
+        "feed_price_per_kg.value": 0.1906133752552167,
+        "steam_price_per_kg.value": 0.022957680357354477,
+        "emission_factors.steam.value": 0.13471763904663234
+      },
+      {
+        "feed_price_per_kg.value": 0.20764901081260045,
+        "steam_price_per_kg.value": 0.025066367152603096,
+        "emission_factors.steam.value": 0.17893992588748808
+      },
+      {
+        "feed_price_per_kg.value": 0.18825239053078907,
+        "steam_price_per_kg.value": 0.02208218054249713,
+        "emission_factors.steam.value": 0.15798951666186262
+      },
+      {
+        "feed_price_per_kg.value": 0.21689860387377843,
+        "steam_price_per_kg.value": 0.027496949185764653,
+        "emission_factors.steam.value": 0.1698769135974276
+      },
+      {
+        "feed_price_per_kg.value": 0.21692462424581277,
+        "steam_price_per_kg.value": 0.026368349965882137,
+        "emission_factors.steam.value": 0.12514475570401903
+      },
+      {
+        "feed_price_per_kg.value": 0.19189345958511042,
+        "steam_price_per_kg.value": 0.02620516943609391,
+        "emission_factors.steam.value": 0.12917225833146176
+      },
+      {
+        "feed_price_per_kg.value": 0.20053498221015054,
+        "steam_price_per_kg.value": 0.025490637597863075,
+        "emission_factors.steam.value": 0.14504919318185847
+      },
+      {
+        "feed_price_per_kg.value": 0.21061416602698058,
+        "steam_price_per_kg.value": 0.026888905920732984,
+        "emission_factors.steam.value": 0.17947901503484598
+      },
+      {
+        "feed_price_per_kg.value": 0.20929441984371583,
+        "steam_price_per_kg.value": 0.024548638340384125,
+        "emission_factors.steam.value": 0.1338133114378166
+      },
+      {
+        "feed_price_per_kg.value": 0.18811290866283034,
+        "steam_price_per_kg.value": 0.025868985650152672,
+        "emission_factors.steam.value": 0.14520080644397038
+      },
+      {
+        "feed_price_per_kg.value": 0.19887972206734167,
+        "steam_price_per_kg.value": 0.02632795153223487,
+        "emission_factors.steam.value": 0.14025423887628097
+      },
+      {
+        "feed_price_per_kg.value": 0.195380385577168,
+        "steam_price_per_kg.value": 0.02142835825651602,
+        "emission_factors.steam.value": 0.12294812381429522
+      },
+      {
+        "feed_price_per_kg.value": 0.19140427925937462,
+        "steam_price_per_kg.value": 0.025154210985314826,
+        "emission_factors.steam.value": 0.17380900389012544
+      },
+      {
+        "feed_price_per_kg.value": 0.19970532904615543,
+        "steam_price_per_kg.value": 0.02544994791471107,
+        "emission_factors.steam.value": 0.1558784856880695
+      },
+      {
+        "feed_price_per_kg.value": 0.2144392733385304,
+        "steam_price_per_kg.value": 0.02783112354963951,
+        "emission_factors.steam.value": 0.16286255887327158
+      },
+      {
+        "feed_price_per_kg.value": 0.18624086175866536,
+        "steam_price_per_kg.value": 0.025578828362662776,
+        "emission_factors.steam.value": 0.16492183357968923
+      },
+      {
+        "feed_price_per_kg.value": 0.215603108790991,
+        "steam_price_per_kg.value": 0.026268980218901956,
+        "emission_factors.steam.value": 0.17794549052011138
+      },
+      {
+        "feed_price_per_kg.value": 0.19439375199816755,
+        "steam_price_per_kg.value": 0.02760174781615785,
+        "emission_factors.steam.value": 0.16471937174649437
+      },
+      {
+        "feed_price_per_kg.value": 0.1921133307590302,
+        "steam_price_per_kg.value": 0.02232745587439533,
+        "emission_factors.steam.value": 0.13782962610173538
+      },
+      {
+        "feed_price_per_kg.value": 0.21690713771149278,
+        "steam_price_per_kg.value": 0.02802517274569683,
+        "emission_factors.steam.value": 0.16941380576117593
+      },
+      {
+        "feed_price_per_kg.value": 0.1803501501542296,
+        "steam_price_per_kg.value": 0.023765536998885624,
+        "emission_factors.steam.value": 0.16672041139983812
+      },
+      {
+        "feed_price_per_kg.value": 0.19164739870444078,
+        "steam_price_per_kg.value": 0.023213990373604686,
+        "emission_factors.steam.value": 0.1447878240428545
+      },
+      {
+        "feed_price_per_kg.value": 0.21830900451697344,
+        "steam_price_per_kg.value": 0.02489663605081778,
+        "emission_factors.steam.value": 0.1332957580039574
+      },
+      {
+        "feed_price_per_kg.value": 0.2165346834884523,
+        "steam_price_per_kg.value": 0.02561717892192865,
+        "emission_factors.steam.value": 0.13859155504920515
+      }
+    ],
+    "outcomes": [
+      {
+        "npv": 13238161.98456763,
+        "annual_CO2e": 5719265.355686719,
+        "annual_operating_cost": 9730507.071230458
+      },
+      {
+        "npv": 10472018.332042206,
+        "annual_CO2e": 4908317.640986003,
+        "annual_operating_cost": 10245803.288978612
+      },
+      {
+        "npv": 11586494.784004869,
+        "annual_CO2e": 5604319.54590528,
+        "annual_operating_cost": 10038190.969227456
+      },
+      {
+        "npv": 11991304.958960803,
+        "annual_CO2e": 6718007.84262659,
+        "annual_operating_cost": 9962780.152486132
+      },
+      {
+        "npv": 10447956.048449047,
+        "annual_CO2e": 5318812.085203698,
+        "annual_operating_cost": 10250285.77625458
+      },
+      {
+        "npv": 15560250.053216599,
+        "annual_CO2e": 6777274.49370349,
+        "annual_operating_cost": 9297932.574255038
+      },
+      {
+        "npv": 12454281.957820218,
+        "annual_CO2e": 6265572.823029137,
+        "annual_operating_cost": 9876533.620712979
+      },
+      {
+        "npv": 16673648.815425796,
+        "annual_CO2e": 6174716.447798329,
+        "annual_operating_cost": 9090521.013945049
+      },
+      {
+        "npv": 9855645.61412968,
+        "annual_CO2e": 6104809.215387654,
+        "annual_operating_cost": 10360625.427725276
+      },
+      {
+        "npv": 11543012.538218716,
+        "annual_CO2e": 5236211.829234866,
+        "annual_operating_cost": 10046291.140298594
+      },
+      {
+        "npv": 11422285.60767442,
+        "annual_CO2e": 4746012.953325539,
+        "annual_operating_cost": 10068780.981212324
+      },
+      {
+        "npv": 14993531.99975746,
+        "annual_CO2e": 6299462.154664417,
+        "annual_operating_cost": 9403504.701433059
+      },
+      {
+        "npv": 10784191.030657712,
+        "annual_CO2e": 6192146.335221037,
+        "annual_operating_cost": 10187649.616903793
+      },
+      {
+        "npv": 15850749.671185484,
+        "annual_CO2e": 5596231.229092239,
+        "annual_operating_cost": 9243816.31233929
+      },
+      {
+        "npv": 11793933.592147384,
+        "annual_CO2e": 6564914.305356209,
+        "annual_operating_cost": 9999547.844835693
+      },
+      {
+        "npv": 11048052.950878102,
+        "annual_CO2e": 6427027.7037414955,
+        "annual_operating_cost": 10138495.608082453
+      },
+      {
+        "npv": 15142679.012796216,
+        "annual_CO2e": 5293752.841627923,
+        "annual_operating_cost": 9375720.57256573
+      },
+      {
+        "npv": 10807583.21742702,
+        "annual_CO2e": 6949205.888109519,
+        "annual_operating_cost": 10183291.959861623
+      },
+      {
+        "npv": 15683446.301292866,
+        "annual_CO2e": 6164931.232608084,
+        "annual_operating_cost": 9274982.73192978
+      },
+      {
+        "npv": 8394850.066668095,
+        "annual_CO2e": 6609933.716141705,
+        "annual_operating_cost": 10632752.44463673
+      },
+      {
+        "npv": 8885749.081588667,
+        "annual_CO2e": 4935393.742059578,
+        "annual_operating_cost": 10541304.408142343
+      },
+      {
+        "npv": 14249646.25249678,
+        "annual_CO2e": 5086162.550518234,
+        "annual_operating_cost": 9542080.842137188
+      },
+      {
+        "npv": 12448675.184699966,
+        "annual_CO2e": 5680512.640586313,
+        "annual_operating_cost": 9877578.088877168
+      },
+      {
+        "npv": 9803698.35463651,
+        "annual_CO2e": 6969386.589630688,
+        "annual_operating_cost": 10370302.519627128
+      },
+      {
+        "npv": 10831638.16167624,
+        "annual_CO2e": 5259899.5065342635,
+        "annual_operating_cost": 10178810.839809
+      },
+      {
+        "npv": 15029417.963553188,
+        "annual_CO2e": 5686188.254729775,
+        "annual_operating_cost": 9396819.617888212
+      },
+      {
+        "npv": 12663462.38287654,
+        "annual_CO2e": 5501014.421928504,
+        "annual_operating_cost": 9837566.055973504
+      },
+      {
+        "npv": 14501057.770472035,
+        "annual_CO2e": 4853163.237632514,
+        "annual_operating_cost": 9495246.179666677
+      },
+      {
+        "npv": 14296402.514368767,
+        "annual_CO2e": 6757130.781673683,
+        "annual_operating_cost": 9533370.764886975
+      },
+      {
+        "npv": 12569069.907653123,
+        "annual_CO2e": 6085905.182477312,
+        "annual_operating_cost": 9855150.13387275
+      },
+      {
+        "npv": 8896154.084127352,
+        "annual_CO2e": 6347352.657432668,
+        "annual_operating_cost": 10539366.092882054
+      },
+      {
+        "npv": 15369358.146410704,
+        "annual_CO2e": 6424441.221363109,
+        "annual_operating_cost": 9333493.228339653
+      },
+      {
+        "npv": 8870141.013809988,
+        "annual_CO2e": 6911979.38590765,
+        "annual_operating_cost": 10544211.9860931
+      },
+      {
+        "npv": 13219767.488513766,
+        "annual_CO2e": 6416862.100460455,
+        "annual_operating_cost": 9733933.724157643
+      },
+      {
+        "npv": 14929649.792920163,
+        "annual_CO2e": 5410249.495668484,
+        "annual_operating_cost": 9415405.117210316
+      },
+      {
+        "npv": 8289668.290713413,
+        "annual_CO2e": 6592597.360807317,
+        "annual_operating_cost": 10652346.427500203
+      },
+      {
+        "npv": 16983210.974663366,
+        "annual_CO2e": 6491770.646058281,
+        "annual_operating_cost": 9032853.651056126
+      },
+      {
+        "npv": 14809236.002993966,
+        "annual_CO2e": 5670728.33569549,
+        "annual_operating_cost": 9437836.624141289
+      },
+      {
+        "npv": 8836168.369311312,
+        "annual_CO2e": 5240524.990424715,
+        "annual_operating_cost": 10550540.643392256
+      },
+      {
+        "npv": 9039061.075045476,
+        "annual_CO2e": 5438772.163476925,
+        "annual_operating_cost": 10512744.398147346
+      }
+    ],
+    "process_source": "가정 공정량; 실제 스냅샷 평가는 별도 DB 연결",
+    "uncertainty_source": "고도화 검증용 가정값. 실측 속도상수·열전달·시장 분포·상관 자료 아님."
+  },
+  "units": {
+    "npv_mean": "USD",
+    "npv_p05": "USD",
+    "npv_p50": "USD",
+    "npv_p95": "USD",
+    "annual_CO2e_mean": "kg CO2e/year",
+    "annual_CO2e_p05": "kg CO2e/year",
+    "annual_CO2e_p95": "kg CO2e/year",
+    "probability_positive_npv": "1"
+  },
+  "normalized_inputs": {
+    "process_metrics": {
+      "feed_mass": {
+        "value": 1.3838832,
+        "unit": "kg/s"
+      },
+      "feed_temperature": {
+        "value": 293.15,
+        "unit": "K"
+      },
+      "feed_pressure": {
+        "value": 101325.0,
+        "unit": "Pa"
+      },
+      "feed_enthalpy": {
+        "value": -1829.7033412351411,
+        "unit": "kJ/kg"
+      },
+      "feed_methanol_mass_fraction": {
+        "value": 0.5001196632779414,
+        "unit": "1"
+      },
+      "feed_water_mass_fraction": {
+        "value": 0.4998803367220586,
+        "unit": "1"
+      },
+      "pumped_mass": {
+        "value": 1.3838832,
+        "unit": "kg/s"
+      },
+      "pumped_temperature": {
+        "value": 293.1699670003287,
+        "unit": "K"
+      },
+      "pumped_pressure": {
+        "value": 301325.0,
+        "unit": "Pa"
+      },
+      "pumped_enthalpy": {
+        "value": -1829.4112559390717,
+        "unit": "kJ/kg"
+      },
+      "pumped_methanol_mass_fraction": {
+        "value": 0.5001196632779414,
+        "unit": "1"
+      },
+      "pumped_water_mass_fraction": {
+        "value": 0.4998803367220586,
+        "unit": "1"
+      },
+      "heated_mass": {
+        "value": 1.3838832,
+        "unit": "kg/s"
+      },
+      "heated_temperature": {
+        "value": 319.42640660747713,
+        "unit": "K"
+      },
+      "heated_pressure": {
+        "value": 281325.0,
+        "unit": "Pa"
+      },
+      "heated_enthalpy": {
+        "value": -1731.8989766316238,
+        "unit": "kJ/kg"
+      },
+      "heated_methanol_mass_fraction": {
+        "value": 0.5001196632779414,
+        "unit": "1"
+      },
+      "heated_water_mass_fraction": {
+        "value": 0.4998803367220586,
+        "unit": "1"
+      },
+      "column_feed_mass": {
+        "value": 1.3838832,
+        "unit": "kg/s"
+      },
+      "column_feed_temperature": {
+        "value": 319.4795128904956,
+        "unit": "K"
+      },
+      "column_feed_pressure": {
+        "value": 101325.0,
+        "unit": "Pa"
+      },
+      "column_feed_enthalpy": {
+        "value": -1731.8989394475432,
+        "unit": "kJ/kg"
+      },
+      "column_feed_methanol_mass_fraction": {
+        "value": 0.5001196632779414,
+        "unit": "1"
+      },
+      "column_feed_water_mass_fraction": {
+        "value": 0.4998803367220586,
+        "unit": "1"
+      },
+      "distillate_mass": {
+        "value": 0.7106573503632283,
+        "unit": "kg/s"
+      },
+      "distillate_temperature": {
+        "value": 339.8738838298527,
+        "unit": "K"
+      },
+      "distillate_pressure": {
+        "value": 101325.0,
+        "unit": "Pa"
+      },
+      "distillate_enthalpy": {
+        "value": -1117.2827787155925,
+        "unit": "kJ/kg"
+      },
+      "distillate_methanol_mass_fraction": {
+        "value": 0.9378332377048909,
+        "unit": "1"
+      },
+      "distillate_water_mass_fraction": {
+        "value": 0.06216676229510909,
+        "unit": "1"
+      },
+      "flash_feed_mass": {
+        "value": 0.7106573503632283,
+        "unit": "kg/s"
+      },
+      "flash_feed_temperature": {
+        "value": 330.710626368568,
+        "unit": "K"
+      },
+      "flash_feed_pressure": {
+        "value": 70000.0,
+        "unit": "Pa"
+      },
+      "flash_feed_enthalpy": {
+        "value": -1117.2827785628429,
+        "unit": "kJ/kg"
+      },
+      "flash_feed_methanol_mass_fraction": {
+        "value": 0.9378332377048909,
+        "unit": "1"
+      },
+      "flash_feed_water_mass_fraction": {
+        "value": 0.06216676229510909,
+        "unit": "1"
+      },
+      "gas_mass": {
+        "value": 0.020426691452446737,
+        "unit": "kg/s"
+      },
+      "gas_temperature": {
+        "value": 330.710626368568,
+        "unit": "K"
+      },
+      "gas_pressure": {
+        "value": 70000.0,
+        "unit": "Pa"
+      },
+      "gas_enthalpy": {
+        "value": 46.671510831617,
+        "unit": "kJ/kg"
+      },
+      "gas_methanol_mass_fraction": {
+        "value": 0.9843964489437684,
+        "unit": "1"
+      },
+      "gas_water_mass_fraction": {
+        "value": 0.01560355105623159,
+        "unit": "1"
+      },
+      "liquid_mass": {
+        "value": 0.6902306588994397,
+        "unit": "kg/s"
+      },
+      "liquid_temperature": {
+        "value": 330.710626368568,
+        "unit": "K"
+      },
+      "liquid_pressure": {
+        "value": 70000.0,
+        "unit": "Pa"
+      },
+      "liquid_enthalpy": {
+        "value": -1151.7288507963228,
+        "unit": "kJ/kg"
+      },
+      "liquid_methanol_mass_fraction": {
+        "value": 0.9364552456495976,
+        "unit": "1"
+      },
+      "liquid_water_mass_fraction": {
+        "value": 0.06354475435040237,
+        "unit": "1"
+      },
+      "bottoms_mass": {
+        "value": 0.6732268957428085,
+        "unit": "kg/s"
+      },
+      "bottoms_temperature": {
+        "value": 371.65525532191174,
+        "unit": "K"
+      },
+      "bottoms_pressure": {
+        "value": 101325.0,
+        "unit": "Pa"
+      },
+      "bottoms_enthalpy": {
+        "value": -2081.499268318897,
+        "unit": "kJ/kg"
+      },
+      "bottoms_methanol_mass_fraction": {
+        "value": 0.03807261118878612,
+        "unit": "1"
+      },
+      "bottoms_water_mass_fraction": {
+        "value": 0.9619273888112139,
+        "unit": "1"
+      },
+      "hot_in_mass": {
+        "value": 2.0,
+        "unit": "kg/s"
+      },
+      "hot_in_temperature": {
+        "value": 368.15,
+        "unit": "K"
+      },
+      "hot_in_pressure": {
+        "value": 300000.0,
+        "unit": "Pa"
+      },
+      "hot_in_enthalpy": {
+        "value": -2142.823991983974,
+        "unit": "kJ/kg"
+      },
+      "hot_out_mass": {
+        "value": 2.0,
+        "unit": "kg/s"
+      },
+      "hot_out_temperature": {
+        "value": 352.7677340571156,
+        "unit": "K"
+      },
+      "hot_out_pressure": {
+        "value": 290000.0,
+        "unit": "Pa"
+      },
+      "hot_out_enthalpy": {
+        "value": -2210.296802705594,
+        "unit": "kJ/kg"
+      },
+      "shaft_power": {
+        "value": 0.4042109395812837,
+        "unit": "kW"
+      },
+      "heat_duty": {
+        "value": 134.9456214428584,
+        "unit": "kW"
+      },
+      "engine_area": {
+        "value": 5.0,
+        "unit": "m2"
+      },
+      "reboiler_raw": {
+        "value": -2729.6217947077225,
+        "unit": "kW"
+      },
+      "condenser_raw": {
+        "value": 2528.205228978433,
+        "unit": "kW"
+      },
+      "stage_count": {
+        "value": 8.0,
+        "unit": "1"
+      },
+      "methanol_purity": {
+        "value": 0.8945334882210616,
+        "unit": "1"
+      },
+      "gas_methanol_purity": {
+        "value": 0.9725802062188924,
+        "unit": "1"
+      },
+      "liquid_methanol_purity": {
+        "value": 0.8923059262391173,
+        "unit": "1"
+      },
+      "reboiler_duty": {
+        "value": 2729.6217947077225,
+        "unit": "kW"
+      },
+      "condenser_duty": {
+        "value": 2528.205228978433,
+        "unit": "kW"
+      },
+      "electric_power": {
+        "value": 0.4491232662014263,
+        "unit": "kW"
+      },
+      "hot_water_duty": {
+        "value": 134945.6,
+        "unit": "W"
+      }
+    },
+    "basis": {
+      "currency": "USD",
+      "annual_operating_hours": 8000,
+      "project_years": 10,
+      "discount_rate": 0.08,
+      "tax_rate": 0.2,
+      "cost_and_factor_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+      "basis_date": "2026-11-04",
+      "steam_specific_energy": {
+        "value": 2100,
+        "unit": "kJ/kg"
+      },
+      "cooling_water_heat_capacity": 4200,
+      "cooling_water_temperature_rise": 10,
+      "auxiliary_electric_power": {
+        "value": 5,
+        "unit": "kW"
+      },
+      "cooling_water_makeup_fraction": 0.02,
+      "water_density": 1000,
+      "water_consumption_fraction": 0.5,
+      "steam_price_per_kg": {
+        "value": 0.025,
+        "unit": "USD/kg"
+      },
+      "electricity_price_per_kWh": {
+        "value": 0.12,
+        "unit": "USD/kWh"
+      },
+      "hot_water_price_per_GJ": {
+        "value": 10,
+        "unit": "USD/GJ"
+      },
+      "makeup_water_price_per_m3": {
+        "value": 1,
+        "unit": "USD/m3"
+      },
+      "feed_price_per_kg": {
+        "value": 0.2,
+        "unit": "USD/kg"
+      },
+      "waste_treatment_price_per_kg": {
+        "value": 0.03,
+        "unit": "USD/kg"
+      },
+      "annual_fixed_operating_cost": {
+        "value": 100000,
+        "unit": "USD/year"
+      },
+      "working_capital": 100000,
+      "installed_cost_factor": 3,
+      "contingency_fraction": 0.15,
+      "carbon_price_per_tonne": {
+        "value": 30,
+        "unit": "USD/tCO2e"
+      },
+      "equipment_costs": [
+        {
+          "tag": "P-101",
+          "capacity_metric": "shaft_power",
+          "capacity_dimension": "power",
+          "reference_capacity": {
+            "value": 1000,
+            "unit": "W"
+          },
+          "reference_cost": 5000,
+          "scaling_exponent": 0.6,
+          "quote_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+        },
+        {
+          "tag": "E-101",
+          "capacity_metric": "engine_area",
+          "capacity_dimension": "area",
+          "reference_capacity": {
+            "value": 5,
+            "unit": "m2"
+          },
+          "reference_cost": 15000,
+          "scaling_exponent": 0.6,
+          "quote_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+        },
+        {
+          "tag": "T-101",
+          "capacity_metric": "feed_mass",
+          "capacity_dimension": "mass_flow",
+          "reference_capacity": {
+            "value": 1.3838832,
+            "unit": "kg/s"
+          },
+          "reference_cost": 200000,
+          "scaling_exponent": 0.6,
+          "quote_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+        },
+        {
+          "tag": "S-101",
+          "capacity_metric": "distillate_mass",
+          "capacity_dimension": "mass_flow",
+          "reference_capacity": {
+            "value": 0.71,
+            "unit": "kg/s"
+          },
+          "reference_cost": 20000,
+          "scaling_exponent": 0.6,
+          "quote_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+        }
+      ],
+      "stream_disposition": {
+        "GAS": {
+          "product": 1,
+          "air": 0,
+          "wastewater": 0,
+          "solid": 0,
+          "recycle": 0
+        },
+        "LIQUID": {
+          "product": 1,
+          "air": 0,
+          "wastewater": 0,
+          "solid": 0,
+          "recycle": 0
+        },
+        "BOTTOMS": {
+          "product": 0,
+          "air": 0,
+          "wastewater": 1,
+          "solid": 0,
+          "recycle": 0
+        }
+      },
+      "product_price_per_kg": {
+        "GAS": {
+          "value": 0.7,
+          "unit": "USD/kg"
+        },
+        "LIQUID": {
+          "value": 0.6,
+          "unit": "USD/kg"
+        },
+        "BOTTOMS": {
+          "value": 0,
+          "unit": "USD/kg"
+        }
+      },
+      "minimum_methanol_mass_fraction": {
+        "GAS": 0,
+        "LIQUID": 0,
+        "BOTTOMS": 0
+      },
+      "emission_factors": {
+        "electricity": {
+          "value": 0.4,
+          "unit": "kgCO2e/kWh",
+          "source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+        },
+        "steam": {
+          "value": 0.15,
+          "unit": "kgCO2e/kg",
+          "source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+        },
+        "hot_water": {
+          "value": 60,
+          "unit": "kgCO2e/GJ",
+          "source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+        }
+      },
+      "additional_emission_activities": []
+    },
+    "process_source": "가정 공정량; 실제 스냅샷 평가는 별도 DB 연결",
+    "distributions": {
+      "feed_price_per_kg.value": {
+        "distribution": "uniform",
+        "minimum": 0.18,
+        "maximum": 0.22
+      },
+      "steam_price_per_kg.value": {
+        "distribution": "triangular",
+        "minimum": 0.02,
+        "mode": 0.025,
+        "maximum": 0.03
+      },
+      "emission_factors.steam.value": {
+        "distribution": "uniform",
+        "minimum": 0.12,
+        "maximum": 0.18
+      }
+    },
+    "latent_correlation": [
+      [
+        1,
+        0.5,
+        0
+      ],
+      [
+        0.5,
+        1,
+        0.3
+      ],
+      [
+        0,
+        0.3,
+        1
+      ]
+    ],
+    "samples": 40,
+    "seed": 42,
+    "uncertainty_source": "고도화 검증용 가정값. 실측 속도상수·열전달·시장 분포·상관 자료 아님."
+  },
+  "input_units": {},
+  "warnings": [],
+  "assumptions": [
+    "고정한 공정 스냅샷에서 평가 단가/배출계수만 확률화; 운전조건 변화에 대한 DWSIM 재수렴은 수행하지 않음",
+    "상관행렬은 Gaussian copula의 잠재 정규 상관이며 변환한 단가의 Pearson 상관과 동일하지 않을 수 있음",
+    "준정부호 Cholesky·일양/삼각 주변분포·고정 seed; 동일 seed는 공정 대안에 공통 난수 사용",
+    "분포·상관·표본 분위수는 사용자 가정; 실제 시장/배출 예측이나 수익 보장 아님"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "assessment.risk",
+    "name": "상관 단가·배출계수 경제환경 불확실성",
+    "module_ids": [
+      "C05",
+      "S05"
+    ],
+    "required_inputs": [
+      "process_metrics",
+      "basis",
+      "process_source",
+      "distributions",
+      "latent_correlation",
+      "samples",
+      "seed",
+      "uncertainty_source"
+    ],
+    "optional_inputs": [],
+    "scope": "고정 공정량·Gaussian copula·일양/삼각 분포; 20~500표본",
+    "equations": [
+      "PSD Cholesky; inverse marginal CDF; coupled NPV/CO2e quantiles"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "mass_flow": 1,
+  "bulk_density": 100,
+  "storage_time": 10,
+  "working_fraction": 0.5,
+  "belt_speed": 2,
+  "belt_loading_area": 0.01,
+  "conveyor_length": 10,
+  "effective_resistance": 0.1,
+  "drive_efficiency": 0.5,
+  "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+}

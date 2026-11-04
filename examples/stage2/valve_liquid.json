@@ -1,0 +1,12 @@
+{
+  "volume_flow": {
+    "value": 1,
+    "unit": "m3/h"
+  },
+  "density": 1000,
+  "inlet_pressure": 300000,
+  "outlet_pressure": 200000,
+  "vapor_pressure": 1000,
+  "critical_pressure": 10000000,
+  "liquid_recovery_factor": 1
+}

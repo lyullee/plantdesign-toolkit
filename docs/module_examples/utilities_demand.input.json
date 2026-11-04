@@ -1,0 +1,8 @@
+{
+  "annual_operating_hours": 1,
+  "heating_duty": {
+    "unit": "W",
+    "value": 5000.0
+  },
+  "steam_specific_energy": 1000
+}

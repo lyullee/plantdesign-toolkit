@@ -1,0 +1,31 @@
+{
+  "assumption_source": "설명용 가정값; 실측 물성·업체 견적 아님",
+  "cooling_water_heat_capacity": 4200,
+  "cooling_water_inlet_temperature": {
+    "unit": "degC",
+    "value": 10
+  },
+  "cooling_water_outlet_temperature": {
+    "unit": "degC",
+    "value": 15
+  },
+  "heat_capacity": 4200,
+  "heated_temperature": {
+    "unit": "degC",
+    "value": 40
+  },
+  "hot_water_heat_capacity": 4200,
+  "hot_water_inlet_temperature": {
+    "unit": "degC",
+    "value": 90
+  },
+  "hot_water_mass_flow": 10,
+  "mass_flow": 10,
+  "pump_electric_power": 1200,
+  "pump_shaft_power": 1000,
+  "return_temperature": 293.15,
+  "steam_condensing_temperature": {
+    "unit": "degC",
+    "value": 120
+  }
+}

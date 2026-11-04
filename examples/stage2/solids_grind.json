@@ -1,0 +1,17 @@
+{
+  "mass_flow": 1,
+  "feed_p80": {
+    "value": 100,
+    "unit": "um"
+  },
+  "product_p80": {
+    "value": 25,
+    "unit": "um"
+  },
+  "bond_work_index": {
+    "value": 10,
+    "unit": "kWh/t"
+  },
+  "drive_efficiency": 0.9,
+  "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+}

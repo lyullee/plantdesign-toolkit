@@ -1,0 +1,71 @@
+{
+  "values": {
+    "outlets": [
+      {
+        "name": "a",
+        "mass_flow": 3.0,
+        "composition": {
+          "A": 1.0
+        }
+      },
+      {
+        "name": "b",
+        "mass_flow": 7.0,
+        "composition": {
+          "A": 1.0
+        }
+      }
+    ],
+    "mass_balance_residual": 0.0
+  },
+  "units": {
+    "outlets.mass_flow": "kg/s",
+    "outlets.composition": "mass_fraction",
+    "mass_balance_residual": "kg/s"
+  },
+  "normalized_inputs": {
+    "stream": {
+      "name": "stream",
+      "mass_flow": 10.0,
+      "composition": {
+        "A": 1.0
+      }
+    },
+    "splits": [
+      {
+        "name": "a",
+        "fraction": 0.3
+      },
+      {
+        "name": "b",
+        "fraction": 0.7
+      }
+    ]
+  },
+  "input_units": {},
+  "warnings": [],
+  "assumptions": [
+    "성분별 선택성이 없는 단순 분할"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "balance.split",
+    "name": "질량기준 분할",
+    "module_ids": [
+      "P01"
+    ],
+    "required_inputs": [
+      "stream",
+      "splits"
+    ],
+    "optional_inputs": [],
+    "scope": "splits=[{name,fraction}]; 성분 선택성이 없는 분할",
+    "equations": [
+      "분할비 합=1"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

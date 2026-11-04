@@ -1,0 +1,105 @@
+{
+  "values": {
+    "best": {
+      "variable": 0.4,
+      "objective": 0.06666666666666667,
+      "feasible": true
+    },
+    "evaluations": [
+      {
+        "variable": 0.2,
+        "objective": 0.024999999999999998,
+        "feasible": false
+      },
+      {
+        "variable": 0.30000000000000004,
+        "objective": 0.042857142857142864,
+        "feasible": false
+      },
+      {
+        "variable": 0.4,
+        "objective": 0.06666666666666667,
+        "feasible": true
+      },
+      {
+        "variable": 0.5,
+        "objective": 0.09999999999999999,
+        "feasible": true
+      },
+      {
+        "variable": 0.6000000000000001,
+        "objective": 0.15000000000000005,
+        "feasible": true
+      },
+      {
+        "variable": 0.7000000000000002,
+        "objective": 0.23333333333333353,
+        "feasible": true
+      },
+      {
+        "variable": 0.8,
+        "objective": 0.4,
+        "feasible": true
+      }
+    ],
+    "feasible_count": 5
+  },
+  "units": {},
+  "normalized_inputs": {
+    "method": "reactor.ideal",
+    "base_inputs": {
+      "reactor_type": "CSTR",
+      "inlet_concentration_mol_m3": 100,
+      "rate_constant_SI": 0.1,
+      "reaction_order": 1,
+      "kinetics_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+      "volume_flow": 0.01
+    },
+    "variable": "conversion",
+    "objective": "active_volume",
+    "direction": "min",
+    "lower": 0.2,
+    "upper": 0.8,
+    "grid_points": 7,
+    "constraints": {
+      "exit_concentration_mol_m3": {
+        "maximum": 60
+      }
+    }
+  },
+  "input_units": {},
+  "warnings": [],
+  "assumptions": [
+    "단일 변수 유계 전수 격자 탐색; 격자 내 최선이며 연속/전역 최적성 증명 아님",
+    "변수는 해당 계산의 숫자 단독 SI 규약을 사용"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "design.optimize",
+    "name": "제약조건 단일변수 설계 탐색",
+    "module_ids": [
+      "C06"
+    ],
+    "required_inputs": [
+      "method",
+      "base_inputs",
+      "variable",
+      "objective",
+      "direction",
+      "lower",
+      "upper",
+      "grid_points"
+    ],
+    "optional_inputs": [
+      "constraints"
+    ],
+    "scope": "2~200점 유계 격자 탐색; 연속 최적성 보장 없음",
+    "equations": [
+      "feasible grid argmin/argmax"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

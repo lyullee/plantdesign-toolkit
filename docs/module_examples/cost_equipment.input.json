@@ -1,0 +1,14 @@
+{
+  "base_cost": 100,
+  "base_currency": "USD",
+  "basis_date": "2026-11-04",
+  "basis_note": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님",
+  "capacity": {
+    "unit": "m2",
+    "value": 0.13862943611198905
+  },
+  "capacity_dimension": "area",
+  "reference_capacity": 10,
+  "scaling_exponent": 0.5,
+  "target_date": "2026-11-04"
+}

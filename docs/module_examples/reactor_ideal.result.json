@@ -1,0 +1,67 @@
+{
+  "values": {
+    "exit_concentration_mol_m3": 50.0,
+    "reaction_time": 6.931471805599452,
+    "kinetics_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+    "active_volume": 0.09999999999999999,
+    "residence_time": 9.999999999999998,
+    "heat_duty": -5000.0
+  },
+  "units": {
+    "exit_concentration_mol_m3": "mol/m3",
+    "reaction_time": "s",
+    "active_volume": "m3",
+    "residence_time": "s",
+    "heat_duty": "W"
+  },
+  "normalized_inputs": {
+    "reactor_type": "CSTR",
+    "inlet_concentration_mol_m3": 100.0,
+    "rate_constant_SI": 0.1,
+    "reaction_order": 1.0,
+    "conversion": 0.5,
+    "kinetics_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+    "reaction_enthalpy_J_mol": -10000.0,
+    "volume_flow": 0.01
+  },
+  "input_units": {
+    "conversion": "1",
+    "volume_flow": "m3/s"
+  },
+  "warnings": [],
+  "assumptions": [
+    "등온·일정 밀도·단일 비가역 power-law 반응 -rA=k CA^n",
+    "k 단위=(mol/m3)^(1-n)/s; 사용자 속도식 자료의 온도에서만 유효",
+    "활성 부피, 공간여유·전열·촉매·폭주 검토 별도; 양의 열부하는 흡열"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "reactor.ideal",
+    "name": "등온 CSTR·PFR·배치 반응기",
+    "module_ids": [
+      "E09",
+      "P02"
+    ],
+    "required_inputs": [
+      "reactor_type",
+      "inlet_concentration_mol_m3",
+      "rate_constant_SI",
+      "reaction_order",
+      "conversion",
+      "kinetics_source"
+    ],
+    "optional_inputs": [
+      "reaction_enthalpy_J_mol",
+      "volume_flow",
+      "charge_volume"
+    ],
+    "scope": "일정 밀도·단일 power-law 반응",
+    "equations": [
+      "V_CSTR=FA0 X/rA; V_PFR=FA0 integral(dX/rA)"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "values": {
+    "mass_flow": 1.0,
+    "heat_duty": 1000.0,
+    "lmtd": 72.13475204444818,
+    "required_area": 0.13862943611198905,
+    "design_area": 0.13862943611198905
+  },
+  "units": {
+    "mass_flow": "kg/s",
+    "heat_duty": "W",
+    "lmtd": "delta_K",
+    "required_area": "m2",
+    "design_area": "m2"
+  },
+  "normalized_inputs": {
+    "mode": "condenser",
+    "molar_flow": 50.0,
+    "molecular_weight": 0.02,
+    "latent_heat": 1000.0,
+    "phase_change_fraction": 1.0,
+    "saturation_temperature": 400.0,
+    "utility_inlet_temperature": 300.0,
+    "utility_outlet_temperature": 350.0,
+    "overall_coefficient": 100.0,
+    "correction_factor": 1.0,
+    "area_margin_fraction": 0.0,
+    "additional_heat_duty": 0.0
+  },
+  "input_units": {
+    "molar_flow": "mol/s",
+    "molecular_weight": "kg/mol",
+    "latent_heat": "J/kg",
+    "phase_change_fraction": "1",
+    "saturation_temperature": "K",
+    "utility_inlet_temperature": "K",
+    "utility_outlet_temperature": "K",
+    "overall_coefficient": "W/(m2*K)",
+    "correction_factor": "1",
+    "additional_heat_duty": "W"
+  },
+  "warnings": [],
+  "assumptions": [
+    "상변화 유체는 지정 포화온도에서 등온",
+    "제공된 잠열·유효 U 사용; 상세 2상 압력손실·혼합물 온도활주는 별도"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "thermal.phase_change",
+    "name": "응축기·리보일러·증발기",
+    "module_ids": [
+      "E08"
+    ],
+    "required_inputs": [
+      "mode",
+      "latent_heat",
+      "saturation_temperature",
+      "utility_inlet_temperature",
+      "utility_outlet_temperature",
+      "overall_coefficient"
+    ],
+    "optional_inputs": [
+      "mass_flow",
+      "molar_flow",
+      "molecular_weight",
+      "phase_change_fraction",
+      "correction_factor",
+      "area_margin_fraction",
+      "additional_heat_duty",
+      "utility_specific_energy"
+    ],
+    "scope": "mass_flow 또는 molar_flow+molecular_weight; 상변화측 등온",
+    "equations": [
+      "Q=m*latent*fraction+sensible",
+      "A=Q/(U*F*LMTD)"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "values": {
+    "items": [
+      {
+        "name": "가상 유틸리티 단가",
+        "category": "utility",
+        "annual_quantity": 18000.0,
+        "quantity_unit": "kg",
+        "unit_price": 0.01,
+        "annual_cost": 180.0,
+        "currency": "USD"
+      }
+    ],
+    "cost_by_category": {
+      "utility": 180.0
+    },
+    "annual_operating_cost": 180.0,
+    "unit_production_cost": 0.9,
+    "currency": "USD",
+    "basis_date": "2026-11-04"
+  },
+  "units": {
+    "items.annual_cost": "USD/year",
+    "cost_by_category": "USD/year",
+    "annual_operating_cost": "USD/year",
+    "unit_production_cost": "USD/kg"
+  },
+  "normalized_inputs": {
+    "currency": "USD",
+    "basis_date": "2026-11-04",
+    "annual_production": 200.0,
+    "production_unit": "kg",
+    "items": [
+      {
+        "name": "가상 유틸리티 단가",
+        "category": "utility",
+        "annual_quantity": 18000.0,
+        "quantity_unit": "kg",
+        "unit_price": 0.01,
+        "annual_cost": 180.0,
+        "currency": "USD"
+      }
+    ]
+  },
+  "input_units": {},
+  "warnings": [],
+  "assumptions": [
+    "annual_quantity와 unit_price는 동일 quantity_unit 기준",
+    "고정 연간 비용은 annual_quantity=1, quantity_unit=year로 입력",
+    "감가상각·금융비용·세금은 현재 OPEX 집계에 자동 포함하지 않음"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "cost.opex",
+    "name": "운영비·단위 제조원가",
+    "module_ids": [
+      "C03"
+    ],
+    "required_inputs": [
+      "currency",
+      "basis_date",
+      "annual_production",
+      "production_unit",
+      "items"
+    ],
+    "optional_inputs": [],
+    "scope": "items=[{name,category,annual_quantity,quantity_unit,unit_price,currency?}]",
+    "equations": [
+      "annual_cost=sum(quantity*unit_price)"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

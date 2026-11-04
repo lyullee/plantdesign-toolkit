@@ -1,0 +1,136 @@
+{
+  "name": "설명용 배관·펌프·열교환기·비용 연결",
+  "steps": [
+    {
+      "id": "pipe",
+      "method": "hydraulics.pipe",
+      "inputs": {
+        "volume_flow": {"value": 36, "unit": "m3/h"},
+        "density": {"value": 1000, "unit": "kg/m3"},
+        "viscosity": {"value": 1, "unit": "cP"},
+        "internal_diameter": {"value": 100, "unit": "mm"},
+        "length": {"value": 100, "unit": "m"},
+        "roughness": {"value": 0.045, "unit": "mm"},
+        "minor_loss_coefficient": 4
+      }
+    },
+    {
+      "id": "pump",
+      "method": "pump.size",
+      "inputs": {
+        "volume_flow": {"$ref": "pipe#/values/volume_flow"},
+        "density": {"value": 1000, "unit": "kg/m3"},
+        "source_pressure": {"value": 1, "unit": "bar"},
+        "destination_pressure": {"value": 3, "unit": "bar"},
+        "elevation_difference": {"value": 8, "unit": "m"},
+        "pressure_losses": {"$ref": "pipe#/values/total_pressure_drop"},
+        "pump_efficiency": 0.72,
+        "motor_efficiency": 0.9
+      }
+    },
+    {
+      "id": "tank",
+      "method": "tank.size",
+      "inputs": {
+        "volume_flow": {"$ref": "pipe#/values/volume_flow"},
+        "storage_time": {"value": 2, "unit": "h"},
+        "working_fraction": 0.8,
+        "height_to_diameter_ratio": 1.2
+      }
+    },
+    {
+      "id": "duty",
+      "method": "thermal.duty",
+      "inputs": {
+        "mass_flow": {"value": 5, "unit": "kg/s"},
+        "heat_capacity": {"value": 4.2, "unit": "kJ/(kg*K)"},
+        "inlet_temperature": {"value": 20, "unit": "degC"},
+        "outlet_temperature": {"value": 40, "unit": "degC"}
+      }
+    },
+    {
+      "id": "exchanger",
+      "method": "thermal.exchanger",
+      "inputs": {
+        "heat_duty": {"$ref": "duty#/values/heating_duty"},
+        "hot_inlet_temperature": {"value": 90, "unit": "degC"},
+        "hot_outlet_temperature": {"value": 60, "unit": "degC"},
+        "cold_inlet_temperature": {"value": 20, "unit": "degC"},
+        "cold_outlet_temperature": {"value": 40, "unit": "degC"},
+        "overall_coefficient": {"value": 500, "unit": "W/(m2*K)"},
+        "correction_factor": 0.9,
+        "area_margin_fraction": 0.1
+      }
+    },
+    {
+      "id": "utility",
+      "method": "utilities.demand",
+      "inputs": {
+        "heating_duty": {"$ref": "duty#/values/heating_duty"},
+        "electric_power": {"$ref": "pump#/values/electric_power"},
+        "steam_specific_energy": {"value": 2100, "unit": "kJ/kg"},
+        "annual_operating_hours": 8000
+      }
+    },
+    {
+      "id": "exchanger_cost",
+      "method": "cost.equipment",
+      "inputs": {
+        "capacity_dimension": "area",
+        "capacity": {"$ref": "exchanger#/values/design_area"},
+        "reference_capacity": {"value": 20, "unit": "m2"},
+        "base_cost": 25000,
+        "scaling_exponent": 0.65,
+        "base_currency": "USD",
+        "basis_date": "2026-11-04",
+        "target_date": "2026-11-04",
+        "basis_note": "입력 형식 설명용 가상 비용·용량지수이며 실제 견적이나 교재 비용표가 아닙니다."
+      }
+    },
+    {
+      "id": "pump_cost",
+      "method": "cost.equipment",
+      "inputs": {
+        "capacity_dimension": "power",
+        "capacity": {"$ref": "pump#/values/shaft_power"},
+        "reference_capacity": {"value": 20, "unit": "kW"},
+        "base_cost": 8000,
+        "scaling_exponent": 0.7,
+        "base_currency": "USD",
+        "basis_date": "2026-11-04",
+        "target_date": "2026-11-04",
+        "basis_note": "입력 형식 설명용 가상 비용·용량지수이며 실제 견적이나 교재 비용표가 아닙니다."
+      }
+    },
+    {
+      "id": "capex",
+      "method": "cost.capex",
+      "inputs": {
+        "currency": "USD",
+        "basis_date": "2026-11-04",
+        "purchased_equipment": [
+          {"name": "열교환기", "cost": {"$ref": "exchanger_cost#/values/total_purchase_cost"}},
+          {"name": "펌프", "cost": {"$ref": "pump_cost#/values/total_purchase_cost"}}
+        ],
+        "installation_factor": 2.5,
+        "indirect_fraction": 0.15,
+        "contingency_fraction": 0.1,
+        "working_capital": 10000
+      }
+    },
+    {
+      "id": "opex",
+      "method": "cost.opex",
+      "inputs": {
+        "currency": "USD",
+        "basis_date": "2026-11-04",
+        "annual_production": 10000,
+        "production_unit": "t",
+        "items": [
+          {"name": "가상 스팀 단가", "category": "utility", "annual_quantity": {"$ref": "utility#/values/annual_steam_mass", "quantity": false}, "quantity_unit": "kg", "unit_price": 0.03},
+          {"name": "가상 전력 단가", "category": "utility", "annual_quantity": {"$ref": "utility#/values/annual_electricity", "quantity": false}, "quantity_unit": "kWh", "unit_price": 0.1}
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "snapshot": {
+    "schema": "plantdesign.dwsim/1",
+    "status": "succeeded",
+    "engine": {
+      "name": "DWSIM",
+      "version": "fixture-not-engine",
+      "mode": "illustrative"
+    },
+    "model": {
+      "name": "assumed-handoff-example",
+      "sha256": "bcef28bb6a6296c7557bfc2f3f74551cdbd19416c6e7ad588a0538a292cecdbf"
+    },
+    "created_at": "2026-11-04T00:00:00+00:00",
+    "values": {
+      "mass_flow": {
+        "value": 5,
+        "unit": "kg/s"
+      },
+      "heat_capacity": {
+        "value": 4.2,
+        "unit": "kJ/(kg*K)"
+      },
+      "inlet_temperature": {
+        "value": 20,
+        "unit": "degC"
+      },
+      "outlet_temperature": {
+        "value": 40,
+        "unit": "degC"
+      }
+    },
+    "warnings": [
+      "가정값 전달 예제입니다. DWSIM 엔진 계산 결과가 아닙니다."
+    ]
+  },
+  "mapping": {
+    "method": "thermal.duty",
+    "inputs": {},
+    "bindings": {
+      "mass_flow": "mass_flow",
+      "heat_capacity": "heat_capacity",
+      "inlet_temperature": "inlet_temperature",
+      "outlet_temperature": "outlet_temperature"
+    }
+  },
+  "job": {
+    "model_path": "D:/your-model.dwxmz",
+    "inputs": [],
+    "outputs": [
+      {
+        "key": "mass_flow",
+        "tag": "FEED",
+        "property": "PROP_MS_2"
+      },
+      {
+        "key": "heat_capacity",
+        "tag": "FEED",
+        "property": "PROP_MS_39"
+      },
+      {
+        "key": "inlet_temperature",
+        "tag": "FEED",
+        "property": "PROP_MS_0"
+      },
+      {
+        "key": "outlet_temperature",
+        "tag": "PRODUCT",
+        "property": "PROP_MS_0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "inventory": {
+    "CO2": {
+      "value": 100,
+      "unit": "kg/year"
+    },
+    "CH4": {
+      "value": 2,
+      "unit": "kg/year"
+    }
+  },
+  "characterization_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+  "characterization_factors": [
+    {
+      "flow": "CO2",
+      "category": "GWP_example",
+      "inventory_unit": "kg/year",
+      "impact_unit": "kgCO2e/year",
+      "factor": 1
+    },
+    {
+      "flow": "CH4",
+      "category": "GWP_example",
+      "inventory_unit": "kg/year",
+      "impact_unit": "kgCO2e/year",
+      "factor": 25
+    }
+  ]
+}

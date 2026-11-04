@@ -1,0 +1,33 @@
+{
+  "annual_operating_hours": 8000,
+  "boundary": "예시 지정 경계",
+  "inventory_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+  "streams": [
+    {
+      "tag": "product",
+      "mass_flow": 1,
+      "disposition": {
+        "product": 0.9,
+        "air": 0,
+        "wastewater": 0.1,
+        "solid": 0,
+        "recycle": 0
+      },
+      "pollutant_mass_fractions": {
+        "methanol": 0.01
+      }
+    }
+  ],
+  "activities": [
+    {
+      "name": "purchased electricity",
+      "scope": "scope2",
+      "annual_quantity": 1000,
+      "activity_unit": "kWh",
+      "kg_CO2e_per_unit": 0.4,
+      "factor_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+    }
+  ],
+  "water_withdrawal_flow": 0.001,
+  "water_consumption_fraction": 0.5
+}

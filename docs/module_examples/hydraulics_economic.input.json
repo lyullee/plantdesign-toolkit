@@ -1,0 +1,30 @@
+{
+  "hydraulic_inputs": {
+    "volume_flow": 0.001,
+    "density": 1000,
+    "viscosity": 0.001,
+    "length": 100,
+    "roughness": 1e-05
+  },
+  "currency": "USD",
+  "pump_efficiency": 0.8,
+  "electricity_price_per_kWh": {
+    "value": 0.1,
+    "unit": "USD/kWh"
+  },
+  "annual_operating_hours": 8000,
+  "annual_capital_charge_fraction": 0.1,
+  "cost_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+  "candidates": [
+    {
+      "name": "50 mm",
+      "diameter": 0.05,
+      "installed_cost": 10000
+    },
+    {
+      "name": "80 mm",
+      "diameter": 0.08,
+      "installed_cost": 15000
+    }
+  ]
+}

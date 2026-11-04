@@ -1,0 +1,15 @@
+{
+  "receiving_volume_flow": 9,
+  "effluent_volume_flow": 1,
+  "receiving_temperature": 293.15,
+  "effluent_temperature": 313.15,
+  "density": 1000,
+  "heat_capacity": 4200,
+  "mixing_basis": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+  "receiving_concentrations_kg_m3": {
+    "A": 0.001
+  },
+  "effluent_concentrations_kg_m3": {
+    "A": 0.011
+  }
+}

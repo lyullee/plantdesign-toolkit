@@ -1,0 +1,49 @@
+{
+  "values": {
+    "fluid_power": 10000.0,
+    "shaft_power": 20000.0
+  },
+  "units": {
+    "fluid_power": "W",
+    "shaft_power": "W"
+  },
+  "normalized_inputs": {
+    "volume_flow": 1.0,
+    "inlet_pressure": 100000.0,
+    "pressure_rise": 10000.0,
+    "efficiency": 0.5
+  },
+  "input_units": {
+    "volume_flow": "m3/s",
+    "inlet_pressure": "Pa",
+    "pressure_rise": "Pa",
+    "efficiency": "1"
+  },
+  "warnings": [],
+  "assumptions": [
+    "입구 실제 체적유량; 압축성 효과를 무시하는 저압 근사"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "gas.blower",
+    "name": "저압 송풍기",
+    "module_ids": [
+      "E03"
+    ],
+    "required_inputs": [
+      "volume_flow",
+      "inlet_pressure",
+      "pressure_rise",
+      "efficiency"
+    ],
+    "optional_inputs": [],
+    "scope": "ΔP/P<=0.1, 입구 실제 체적유량",
+    "equations": [
+      "P=Q*dP/eta"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

@@ -1,0 +1,1705 @@
+{
+  "label": "public_physics_release",
+  "generated_at": "2026-11-05T00:09:10.320268+09:00",
+  "status": "checks_passed_with_open_physical_requirements",
+  "checks": [
+    {
+      "group": "질량 보존",
+      "name": "mix A scale=0.01",
+      "actual": 0.02,
+      "expected": 0.02,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량 보존",
+      "name": "mix B scale=0.01",
+      "actual": 0.03,
+      "expected": 0.03,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량 보존",
+      "name": "reaction mass scale=0.01",
+      "actual": 0.036,
+      "expected": 0.036,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량 보존",
+      "name": "mix A scale=0.1",
+      "actual": 0.2,
+      "expected": 0.2,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량 보존",
+      "name": "mix B scale=0.1",
+      "actual": 0.30000000000000004,
+      "expected": 0.30000000000000004,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량 보존",
+      "name": "reaction mass scale=0.1",
+      "actual": 0.036000000000000004,
+      "expected": 0.036,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량 보존",
+      "name": "mix A scale=1",
+      "actual": 2.0,
+      "expected": 2,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량 보존",
+      "name": "mix B scale=1",
+      "actual": 3.0,
+      "expected": 3,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량 보존",
+      "name": "reaction mass scale=1",
+      "actual": 0.036,
+      "expected": 0.036,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량 보존",
+      "name": "mix A scale=10",
+      "actual": 20.0,
+      "expected": 20,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량 보존",
+      "name": "mix B scale=10",
+      "actual": 30.0,
+      "expected": 30,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량 보존",
+      "name": "reaction mass scale=10",
+      "actual": 0.036000000000000004,
+      "expected": 0.036,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량 보존",
+      "name": "mix A scale=100",
+      "actual": 200.0,
+      "expected": 200,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량 보존",
+      "name": "mix B scale=100",
+      "actual": 300.0,
+      "expected": 300,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량 보존",
+      "name": "reaction mass scale=100",
+      "actual": 0.036,
+      "expected": 0.036,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "상평형·보존",
+      "name": "flash total z=0.1",
+      "actual": 100.0,
+      "expected": 100,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "상평형·보존",
+      "name": "phase fraction bounded z=0.1",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "상평형·보존",
+      "name": "flash component A z=0.1",
+      "actual": 10.0,
+      "expected": 10.0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "상평형·보존",
+      "name": "flash component B z=0.1",
+      "actual": 90.0,
+      "expected": 90.0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "상평형·보존",
+      "name": "flash total z=0.3",
+      "actual": 100.0,
+      "expected": 100,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "상평형·보존",
+      "name": "phase fraction bounded z=0.3",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "상평형·보존",
+      "name": "flash component A z=0.3",
+      "actual": 30.0,
+      "expected": 30.0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "상평형·보존",
+      "name": "flash component B z=0.3",
+      "actual": 70.0,
+      "expected": 70.0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "상평형·보존",
+      "name": "flash total z=0.5",
+      "actual": 100.0,
+      "expected": 100,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "상평형·보존",
+      "name": "phase fraction bounded z=0.5",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "상평형·보존",
+      "name": "flash component A z=0.5",
+      "actual": 49.99999999999999,
+      "expected": 50.0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "상평형·보존",
+      "name": "y=Kx A z=0.5",
+      "actual": 0.6666666666666666,
+      "expected": 0.6666666666666666,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "상평형·보존",
+      "name": "flash component B z=0.5",
+      "actual": 49.99999999999999,
+      "expected": 50.0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "상평형·보존",
+      "name": "y=Kx B z=0.5",
+      "actual": 0.3333333333333333,
+      "expected": 0.3333333333333333,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "상평형·보존",
+      "name": "flash total z=0.7",
+      "actual": 100.0,
+      "expected": 100,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "상평형·보존",
+      "name": "phase fraction bounded z=0.7",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "상평형·보존",
+      "name": "flash component A z=0.7",
+      "actual": 70.0,
+      "expected": 70.0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "상평형·보존",
+      "name": "flash component B z=0.7",
+      "actual": 30.000000000000004,
+      "expected": 30.000000000000004,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "상평형·보존",
+      "name": "flash total z=0.9",
+      "actual": 100.0,
+      "expected": 100,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "상평형·보존",
+      "name": "phase fraction bounded z=0.9",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "상평형·보존",
+      "name": "flash component A z=0.9",
+      "actual": 90.0,
+      "expected": 90.0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "상평형·보존",
+      "name": "flash component B z=0.9",
+      "actual": 9.999999999999998,
+      "expected": 9.999999999999998,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량·열 보존",
+      "name": "dryer total w=0.1",
+      "actual": 10.000000000000002,
+      "expected": 10,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량·열 보존",
+      "name": "dryer solids w=0.1",
+      "actual": 9.0,
+      "expected": 9.0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량·열 보존",
+      "name": "dryer air water w=0.1",
+      "actual": 0.5263157894736842,
+      "expected": 0.5263157894736842,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량·열 보존",
+      "name": "dryer total w=0.3",
+      "actual": 10.0,
+      "expected": 10,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량·열 보존",
+      "name": "dryer solids w=0.3",
+      "actual": 7.0,
+      "expected": 7.0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량·열 보존",
+      "name": "dryer air water w=0.3",
+      "actual": 2.6315789473684212,
+      "expected": 2.6315789473684212,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량·열 보존",
+      "name": "dryer total w=0.5",
+      "actual": 10.0,
+      "expected": 10,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량·열 보존",
+      "name": "dryer solids w=0.5",
+      "actual": 5.0,
+      "expected": 5.0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량·열 보존",
+      "name": "dryer air water w=0.5",
+      "actual": 4.736842105263158,
+      "expected": 4.736842105263158,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량·열 보존",
+      "name": "dryer total w=0.8",
+      "actual": 10.0,
+      "expected": 10,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량·열 보존",
+      "name": "dryer solids w=0.8",
+      "actual": 1.9999999999999993,
+      "expected": 1.9999999999999996,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량·열 보존",
+      "name": "dryer air water w=0.8",
+      "actual": 7.894736842105264,
+      "expected": 7.894736842105264,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량 보존",
+      "name": "screen total x=0.01",
+      "actual": 100.0,
+      "expected": 100,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량 보존",
+      "name": "screen fines x=0.01",
+      "actual": 1.0,
+      "expected": 1.0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량 보존",
+      "name": "screen total x=0.2",
+      "actual": 100.0,
+      "expected": 100,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량 보존",
+      "name": "screen fines x=0.2",
+      "actual": 20.0,
+      "expected": 20.0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량 보존",
+      "name": "screen total x=0.5",
+      "actual": 100.0,
+      "expected": 100,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량 보존",
+      "name": "screen fines x=0.5",
+      "actual": 50.0,
+      "expected": 50.0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량 보존",
+      "name": "screen total x=0.9",
+      "actual": 100.0,
+      "expected": 100,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "질량 보존",
+      "name": "screen fines x=0.9",
+      "actual": 90.0,
+      "expected": 90.0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "유체역학",
+      "name": "laminar Poiseuille Q factor=0.25",
+      "actual": 7999.999999999997,
+      "expected": 7999.999999999999,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "유체역학",
+      "name": "laminar D^-4 factor=0.25",
+      "actual": 8191999.999999997,
+      "expected": 8191999.999999997,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "유체역학",
+      "name": "laminar Poiseuille Q factor=0.5",
+      "actual": 15999.999999999995,
+      "expected": 15999.999999999998,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "유체역학",
+      "name": "laminar D^-4 factor=0.5",
+      "actual": 511999.9999999998,
+      "expected": 511999.9999999998,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "유체역학",
+      "name": "laminar Poiseuille Q factor=1",
+      "actual": 31999.99999999999,
+      "expected": 31999.999999999996,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "유체역학",
+      "name": "laminar D^-4 factor=1",
+      "actual": 31999.99999999999,
+      "expected": 31999.99999999999,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "유체역학",
+      "name": "laminar Poiseuille Q factor=2",
+      "actual": 63999.99999999998,
+      "expected": 63999.99999999999,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "유체역학",
+      "name": "laminar D^-4 factor=2",
+      "actual": 1999.9999999999993,
+      "expected": 1999.9999999999993,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "유체역학",
+      "name": "laminar Poiseuille Q factor=4",
+      "actual": 127999.99999999996,
+      "expected": 127999.99999999999,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "유체역학",
+      "name": "laminar D^-4 factor=4",
+      "actual": 124.99999999999996,
+      "expected": 124.99999999999996,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "유체역학",
+      "name": "rougher turbulent pipe increases dissipation",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "에너지 보존",
+      "name": "pump fluid work eta=0.3",
+      "actual": 980.6650000000002,
+      "expected": 980.665,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "에너지 보존",
+      "name": "pump efficiency eta=0.3",
+      "actual": 980.6650000000002,
+      "expected": 980.6650000000002,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "물리 한계",
+      "name": "pump loss nonnegative eta=0.3",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "에너지 보존",
+      "name": "pump fluid work eta=0.5",
+      "actual": 980.6650000000002,
+      "expected": 980.665,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "에너지 보존",
+      "name": "pump efficiency eta=0.5",
+      "actual": 980.6650000000002,
+      "expected": 980.6650000000002,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "물리 한계",
+      "name": "pump loss nonnegative eta=0.5",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "에너지 보존",
+      "name": "pump fluid work eta=0.8",
+      "actual": 980.6650000000002,
+      "expected": 980.665,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "에너지 보존",
+      "name": "pump efficiency eta=0.8",
+      "actual": 980.6650000000002,
+      "expected": 980.6650000000002,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "물리 한계",
+      "name": "pump loss nonnegative eta=0.8",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "에너지 보존",
+      "name": "pump fluid work eta=1",
+      "actual": 980.6650000000002,
+      "expected": 980.665,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "에너지 보존",
+      "name": "pump efficiency eta=1",
+      "actual": 980.6650000000002,
+      "expected": 980.6650000000002,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "물리 한계",
+      "name": "pump loss nonnegative eta=1",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "에너지 보존",
+      "name": "adiabatic compressor enthalpy r=1.01",
+      "actual": 1067.6237594234917,
+      "expected": 1067.6237594234976,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "열역학 제2법칙",
+      "name": "compressor >= isentropic work r=1.01",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "열역학 제2법칙",
+      "name": "adiabatic entropy generation r=1.01",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "에너지 보존",
+      "name": "adiabatic compressor enthalpy r=1.5",
+      "actual": 46059.09824758145,
+      "expected": 46059.09824758146,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "열역학 제2법칙",
+      "name": "compressor >= isentropic work r=1.5",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "열역학 제2법칙",
+      "name": "adiabatic entropy generation r=1.5",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "에너지 보존",
+      "name": "adiabatic compressor enthalpy r=2",
+      "actual": 82130.12032667828,
+      "expected": 82130.12032667825,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "열역학 제2법칙",
+      "name": "compressor >= isentropic work r=2",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "열역학 제2법칙",
+      "name": "adiabatic entropy generation r=2",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "에너지 보존",
+      "name": "adiabatic compressor enthalpy r=4",
+      "actual": 182247.8584263556,
+      "expected": 182247.8584263556,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "열역학 제2법칙",
+      "name": "compressor >= isentropic work r=4",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "열역학 제2법칙",
+      "name": "adiabatic entropy generation r=4",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "열 보존",
+      "name": "hot enthalpy = cold enthalpy",
+      "actual": 10000.0,
+      "expected": 10000.0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "열역학 제2법칙",
+      "name": "exchanger total entropy nonnegative",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "열전달",
+      "name": "equal approach independent limit area",
+      "actual": 1.6666666666666667,
+      "expected": 1.6666666666666667,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "열전달",
+      "name": "area inversely proportional U=50",
+      "actual": 166.66666666666669,
+      "expected": 166.66666666666666,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "열전달",
+      "name": "area inversely proportional U=100",
+      "actual": 166.66666666666669,
+      "expected": 166.66666666666666,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "열전달",
+      "name": "area inversely proportional U=200",
+      "actual": 166.66666666666669,
+      "expected": 166.66666666666666,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "열전달",
+      "name": "area inversely proportional U=1000",
+      "actual": 166.66666666666666,
+      "expected": 166.66666666666666,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "물리 한계",
+      "name": "reject nonpositive terminal approach",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "통합 물리 연결",
+      "name": "pipe mass = rho Q",
+      "actual": 10.0,
+      "expected": 10.0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "통합 물리 연결",
+      "name": "pipe losses transmitted to pump",
+      "actual": 19049.940678008516,
+      "expected": 19049.940678008516,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "통합 물리 연결",
+      "name": "cold-side enthalpy demand",
+      "actual": 840000.0,
+      "expected": 840000.0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "통합 물리 연결",
+      "name": "heat duty transmitted to exchanger",
+      "actual": 840000.0,
+      "expected": 840000.0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "통합 물리 연결",
+      "name": "steam effective enthalpy balance",
+      "actual": 840000.0,
+      "expected": 840000.0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "통합 물리 연결",
+      "name": "electricity integration kWh",
+      "actual": 2587.0289809641195,
+      "expected": 2587.0289809641195,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "통합 물리 연결",
+      "name": "conditional two-fluid exchanger entropy nonnegative",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "baseline execution succeeded",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "baseline hot vs process enthalpy",
+      "actual": 840000.0,
+      "expected": 840000.0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "baseline cooler process vs water enthalpy",
+      "actual": 840291.0407603577,
+      "expected": 840291.0407603584,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "baseline heater + shaft - cooling",
+      "actual": 0.0,
+      "expected": 0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-07,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "baseline heater + electricity - cooling - motor loss",
+      "actual": -1.4836132322670892e-11,
+      "expected": 0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-07,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "baseline return temperature restored",
+      "actual": 293.15,
+      "expected": 293.15,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "baseline cooler uses actual duty",
+      "actual": 840291.0407603584,
+      "expected": 840291.0407603584,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "baseline cooler hot inlet linked",
+      "actual": 313.15692954191326,
+      "expected": 313.15692954191326,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "baseline closed loop net static head",
+      "actual": 0.0,
+      "expected": 0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "baseline margin dissipated in control valve",
+      "actual": 1904.9940678008497,
+      "expected": 1904.9940678008516,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "baseline assumed NPSH margin",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "baseline cooler entropy nonnegative",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "baseline heater entropy nonnegative",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "baseline secondary steam heater entropy nonnegative",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "flow_minus_20 execution succeeded",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "flow_minus_20 hot vs process enthalpy",
+      "actual": 672000.0,
+      "expected": 672000.0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "flow_minus_20 cooler process vs water enthalpy",
+      "actual": 672152.615495241,
+      "expected": 672152.6154952416,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "flow_minus_20 heater + shaft - cooling",
+      "actual": -1.1641532182693481e-10,
+      "expected": 0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-07,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "flow_minus_20 heater + electricity - cooling - motor loss",
+      "actual": -2.0298784875194542e-10,
+      "expected": 0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-07,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "flow_minus_20 return temperature restored",
+      "actual": 293.15,
+      "expected": 293.15,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "flow_minus_20 cooler uses actual duty",
+      "actual": 672152.6154952415,
+      "expected": 672152.6154952416,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "flow_minus_20 cooler hot inlet linked",
+      "actual": 313.15454212783453,
+      "expected": 313.15454212783453,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "flow_minus_20 closed loop net static head",
+      "actual": 0.0,
+      "expected": 0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "flow_minus_20 margin dissipated in control valve",
+      "actual": 1248.6722337936353,
+      "expected": 1248.672233793634,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "flow_minus_20 assumed NPSH margin",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "flow_minus_20 cooler entropy nonnegative",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "flow_minus_20 heater entropy nonnegative",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "flow_minus_20 secondary steam heater entropy nonnegative",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "flow_plus_20 execution succeeded",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "flow_plus_20 hot vs process enthalpy",
+      "actual": 1008000.0,
+      "expected": 1008000.0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "flow_plus_20 cooler process vs water enthalpy",
+      "actual": 1008494.098023929,
+      "expected": 1008494.0980239304,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "flow_plus_20 heater + shaft - cooling",
+      "actual": -1.1641532182693481e-10,
+      "expected": 0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-07,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "flow_plus_20 heater + electricity - cooling - motor loss",
+      "actual": -5.445599526865408e-11,
+      "expected": 0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-07,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "flow_plus_20 return temperature restored",
+      "actual": 293.15,
+      "expected": 293.15,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "flow_plus_20 cooler uses actual duty",
+      "actual": 1008494.0980239303,
+      "expected": 1008494.0980239304,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "flow_plus_20 cooler hot inlet linked",
+      "actual": 313.1598035322208,
+      "expected": 313.1598035322208,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "flow_plus_20 closed loop net static head",
+      "actual": 0.0,
+      "expected": 0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "flow_plus_20 margin dissipated in control valve",
+      "actual": 2695.080130529219,
+      "expected": 2695.080130529215,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "flow_plus_20 assumed NPSH margin",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "flow_plus_20 cooler entropy nonnegative",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "flow_plus_20 heater entropy nonnegative",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "flow_plus_20 secondary steam heater entropy nonnegative",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "head_margin_20 execution succeeded",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "head_margin_20 hot vs process enthalpy",
+      "actual": 840000.0,
+      "expected": 840000.0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "head_margin_20 cooler process vs water enthalpy",
+      "actual": 840317.4990113003,
+      "expected": 840317.4990113,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "head_margin_20 heater + shaft - cooling",
+      "actual": 1.1641532182693481e-10,
+      "expected": 0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-07,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "head_margin_20 heater + electricity - cooling - motor loss",
+      "actual": 7.906919563538395e-11,
+      "expected": 0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-07,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "head_margin_20 return temperature restored",
+      "actual": 293.15,
+      "expected": 293.15,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "head_margin_20 cooler uses actual duty",
+      "actual": 840317.4990113002,
+      "expected": 840317.4990113,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "head_margin_20 cooler hot inlet linked",
+      "actual": 313.15755950026903,
+      "expected": 313.15755950026903,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "head_margin_20 closed loop net static head",
+      "actual": 0.0,
+      "expected": 0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "head_margin_20 margin dissipated in control valve",
+      "actual": 3809.9881356016995,
+      "expected": 3809.988135601703,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "head_margin_20 assumed NPSH margin",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "head_margin_20 cooler entropy nonnegative",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "head_margin_20 heater entropy nonnegative",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "head_margin_20 secondary steam heater entropy nonnegative",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "return_25C execution succeeded",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "return_25C hot vs process enthalpy",
+      "actual": 630000.0,
+      "expected": 630000.0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "return_25C cooler process vs water enthalpy",
+      "actual": 630291.0407603577,
+      "expected": 630291.0407603586,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "return_25C heater + shaft - cooling",
+      "actual": -1.1641532182693481e-10,
+      "expected": 0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-07,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "return_25C heater + electricity - cooling - motor loss",
+      "actual": -1.312514541496057e-10,
+      "expected": 0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-07,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "return_25C return temperature restored",
+      "actual": 298.15,
+      "expected": 298.15,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "return_25C cooler uses actual duty",
+      "actual": 630291.0407603584,
+      "expected": 630291.0407603586,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "return_25C cooler hot inlet linked",
+      "actual": 313.15692954191326,
+      "expected": 313.15692954191326,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "return_25C closed loop net static head",
+      "actual": 0.0,
+      "expected": 0,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "return_25C margin dissipated in control valve",
+      "actual": 1904.9940678008497,
+      "expected": 1904.9940678008516,
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "return_25C assumed NPSH margin",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "return_25C cooler entropy nonnegative",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "return_25C heater entropy nonnegative",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    },
+    {
+      "group": "폐회로 열수지",
+      "name": "return_25C secondary steam heater entropy nonnegative",
+      "actual": 1,
+      "expected": 1,
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "status": "passed"
+    }
+  ],
+  "findings": [
+    {
+      "status": "closed_under_assumptions",
+      "item": "순환계 전체 정상상태 열수지",
+      "detail": "가열기·펌프/배관/밸브 소산·냉각기·복귀 및 모터 외기 손실까지 명시. 기준 및 4개 변형의 독립 엔탈피·열수지·제2법칙 검사.",
+      "baseline": {
+        "name": "baseline",
+        "run_id": "ccdc384b-1da1-40d8-8b4c-3fefb1b33881",
+        "heating_W": 840000.0,
+        "shaft_W": 291.04076035846344,
+        "cooling_W": 840291.0407603584,
+        "motor_loss_W": 32.33786226205149,
+        "return_K": 293.15,
+        "energy_residual_W": 0.0,
+        "cooling_water_kg_s": 40.013859083826596,
+        "hot_water_return_K": 343.15,
+        "cooler_area_m2": 125.4534741194557
+      }
+    },
+    {
+      "status": "assumed",
+      "item": "고온측·유틸리티",
+      "detail": "온수 10 kg/s, cp 4200 J/kgK, 공급 90°C의 복귀 온도 계산. 120°C 응축 스팀의 유효 엔탈피 2100 kJ/kg 가정. 외부 냉각수 10→15°C; 공급원 냉동기·펌프 동력은 경계 밖."
+    },
+    {
+      "status": "assumed_not_vendor_verified",
+      "item": "펌프 운전·캐비테이션",
+      "detail": "흡입 플랜지 1 bar(abs), 증기압 8 kPa, NPSHr 3m + 여유 1m 가정으로 검사. 실제 제조사 곡선·유체 물성 검증은 수행하지 않음."
+    },
+    {
+      "status": "not_verified",
+      "item": "실제 유체·장치 성능",
+      "detail": "K값·점도·밀도·비열·U·입자/여과 계수는 가정값. 실제 온도·압력별 물성, 업체/실험 데이터, 상세 기계·안전 검토 필요."
+    },
+    {
+      "status": "not_verified",
+      "item": "전체 방법의 물리 검증 범위",
+      "detail": "이번 검사는 보존식·상관식 한계·14단계 순환계 예제에 한정. 모든 방법·운전영역의 물리 타당성 인증이 아님."
+    }
+  ],
+  "assumptions": [
+    "정상상태 국부 제어체적, 일정 물성, 명시한 단상·평형 가정",
+    "물리 상관식의 구조 검증이며 실험과의 정량 일치 검증은 아님",
+    "열교환 엔트로피는 열손실·압력손실이 없는 조건부 모델"
+  ],
+  "sources": [
+    {
+      "title": "DOE Improving Pumping System Performance",
+      "url": "https://www.energy.gov/sites/default/files/2014/05/f16/pump.pdf"
+    },
+    {
+      "title": "NASA Compressor Thermodynamics",
+      "url": "https://www.grc.nasa.gov/www/k-12/airplane/compth.html"
+    },
+    {
+      "title": "NASA Second Law — Entropy",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/second-law-entropy/"
+    }
+  ],
+  "source_sha256": {
+    "plantdesign\\__init__.py": "25839a219c2c6548dcb8135bf61c42c577171834a7312b226c4c0a4a5c257e25",
+    "plantdesign\\__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "plantdesign\\api.py": "276f3ff23ee03f45220ee58754d0572583fb3bb610a272f4f01b34697fca2b01",
+    "plantdesign\\api_resources.py": "85f2d0e90a888958db6040abf7fe556bad2beb2853b580c22114864315305485",
+    "plantdesign\\bindings.py": "97368213fa5729379940abd140d57ca9a05ae5a03f8f434f80bd63ebf8664e4a",
+    "plantdesign\\blueprints.py": "23edd6b61cf44c19334f9a29484478f5ccfe71ea6a45e0b23bec0d54d402cedc",
+    "plantdesign\\calculations\\__init__.py": "49abba3f8fe314b7cdf3c3d3e12638ed204f68c48b824dcf1959be2fe3b016d1",
+    "plantdesign\\calculations\\advanced.py": "3bacc869c1c8fd89bce2297f047f17aa657e97ff71180fad76557795b842832a",
+    "plantdesign\\calculations\\assessment.py": "8a4ee14c984ce041f85c94d11447d832700d19763bc9c5512897461671726fc1",
+    "plantdesign\\calculations\\balance.py": "8777e6ae9c11558bdc203abe883f3830922565ef51416bc8835e8b5f6dd028e4",
+    "plantdesign\\calculations\\costs.py": "0761e41d3f21e09005f02a7713b1592eb52db01f03834a501d561981a8c691da",
+    "plantdesign\\calculations\\design_support2.py": "2668e932a3204b4821825c796e9d863f0406d1997110cad359e546bb8414cbcd",
+    "plantdesign\\calculations\\economics2.py": "285e1e6ac794bc97a8da64820e89149ecb7f87e1fced2f09c9fb42013ce500b1",
+    "plantdesign\\calculations\\equipment2.py": "42f0a59c6c9c93bdeaf41eca9302cb059b47f1acc22e485251f4de52cc75b38e",
+    "plantdesign\\calculations\\hydraulics.py": "02f3843e41eb9a54f8cb21b72b977e440d572196024536716c5e5a79da1f9b59",
+    "plantdesign\\calculations\\phase2.py": "d92a49b9dc5d99617b8e8f734e295f751c883429822bc1ee02f4ac3ff34d8dcf",
+    "plantdesign\\calculations\\refinement.py": "c5cabc1ac50ae20ca0b3d73deb835fbf9ece6e2aee0383be7ff36399fb1752fe",
+    "plantdesign\\calculations\\separation2.py": "385ae5e66bd7a08f37dcc74becedda7316cbfd93fbdee6af869bff0377178c3f",
+    "plantdesign\\calculations\\solids2.py": "0ec5ea68c145f2f9c49b3d6b30901fbdde57e9983641121279066ce7ca22c03e",
+    "plantdesign\\calculations\\stage2_common.py": "478d32ad478c8303ad3c4fe2806b2c6ea2b574f280dae04abed885617337017c",
+    "plantdesign\\calculations\\storage.py": "15cc287a09e258c2fd91842c92e261800f723d89efd4f02b0b6ea4807993041d",
+    "plantdesign\\calculations\\thermal.py": "752f2c5425fbc8751621ec0fa137a9b8a168fef4869d08f169f297fe677f7e66",
+    "plantdesign\\cli.py": "c8d767ded09e863c795842fe06efa0700d363c16472949951852ba89d451f398",
+    "plantdesign\\database.py": "d9ab14577025ff854bff029cf6f8ff8c8d7546a563d99f8c642040c6d2ca6cf1",
+    "plantdesign\\design_packages.py": "4f295152507086d6e773a1c5ac3c7231ed0e3e95f6fb446d5a93da20174cca3b",
+    "plantdesign\\dwsim.py": "a62b8eb22b0523a939fe8465199329969ce520d1c85a275278db3a6b892d48e7",
+    "plantdesign\\dwsim_process.py": "0230b094ad9d6e4db8c402de07053e7d073c04b1a812d5b24dede3cb761ddfc4",
+    "plantdesign\\dwsim_workbench.py": "e6c8421f463a4dd315cc2a9410defb5b71ab9cd955bd61c13b08d93de05f8f30",
+    "plantdesign\\dwsim_worker.py": "2fb8ad47222b2566356d3b0350ef8549ae948e7944bb3dcdfead774af0dbfafa",
+    "plantdesign\\errors.py": "e2818e0729f76087ded555c9b408ff8e84837216af8d37fb5ea4a5c362aa15c9",
+    "plantdesign\\inputs.py": "6f5b8bd6eacf686dcf0d4eabe5bf111c98da469ab5ddc6c16a92ed95e62f8108",
+    "plantdesign\\integration.py": "c388294bcef2b3ac4a97cbd1eaa95d7d2b630c546aaf6d80d790db5bf98dff62",
+    "plantdesign\\jsonio.py": "a5c6611efd92a6761b94d034dd67f832460bd4ff04007b994d5ce8b567a19a3d",
+    "plantdesign\\numeric.py": "997881a69d2097e0775a6da9ced75884053f27ed87ea8f51759a81c6f790e0e5",
+    "plantdesign\\process_assessment.py": "16f8a54b1139d49809ee83e715be67f1d2170db57b9c46c65878dc3134c951a1",
+    "plantdesign\\registry.py": "966489aa4b8aefc40310abb587e45b247a6d941c392bccef71ede7da670a6557",
+    "plantdesign\\reports.py": "8038a36f97484e385b49116218900148aac9dc4d6a35343711acd34a4604e6a7",
+    "plantdesign\\sdk.py": "049bf548c039bd937e0cb63dc73c261de0e6d10772a66026f3f0912a5e254f33",
+    "plantdesign\\service.py": "3dfc451b8eb04c9bfb34a7d7ba36da557d3bef43388c7a6ec3c9f363d8b6e6da",
+    "plantdesign\\units.py": "3117d519a18d207ef962635ca87d142cff340dac73539f3636d0605a576ec264",
+    "plantdesign\\workflow.py": "0eaad40fa82f28bfe64e2d8a9333b8729bf6d876cde1ff22f59e7e3dc7acdae3",
+    "tools\\verify_physics.py": "4c584b2e8f5da7f31429c0e60661f57e18ce3885157901c01d94b57f2e8ec7b9",
+    "tools\\build_integration_examples.py": "b42c50b88770f8b056fd60e36512e83c5cdfa117be2e19db7bd605808107b75f",
+    "examples\\integrated_project.json": "1bf50a3c1a8011ec16fd8398243a41a3069f03437eda0c97c4d502d38a4770ac"
+  }
+}

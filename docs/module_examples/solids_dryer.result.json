@@ -1,0 +1,77 @@
+{
+  "values": {
+    "dry_solids_mass_flow": 5.0,
+    "product_mass_flow": 5.0,
+    "evaporation_mass_flow": 5.0,
+    "heat_duty": 5000.0,
+    "dry_air_mass_flow": 50.0,
+    "drying_area": 10.0
+  },
+  "units": {
+    "dry_solids_mass_flow": "kg/s",
+    "product_mass_flow": "kg/s",
+    "evaporation_mass_flow": "kg/s",
+    "heat_duty": "W",
+    "dry_air_mass_flow": "kg/s",
+    "drying_area": "m2"
+  },
+  "normalized_inputs": {
+    "wet_feed_mass_flow": 10.0,
+    "inlet_moisture_fraction": 0.5,
+    "outlet_moisture_fraction": 0.0,
+    "latent_heat": 1000.0,
+    "inlet_humidity_ratio": 0.01,
+    "outlet_humidity_ratio": 0.11,
+    "heat_loss_fraction": 0.0,
+    "additional_sensible_heat": 0.0,
+    "drying_flux": 0.5,
+    "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+  },
+  "input_units": {
+    "wet_feed_mass_flow": "kg/s",
+    "inlet_moisture_fraction": "1",
+    "outlet_moisture_fraction": "1",
+    "latent_heat": "J/kg",
+    "heat_loss_fraction": "1",
+    "additional_sensible_heat": "W",
+    "drying_flux": "kg/(m2*s)"
+  },
+  "warnings": [],
+  "assumptions": [
+    "입출구 수분은 물/습윤물의 질량분율",
+    "습도비는 kg-water/kg-dry-air",
+    "열부하는 지정 잠열·현열·손실 기반; 공기량은 수분수지 기준",
+    "면적은 제공된 유효 건조속도 기준, 공기 열용량·건조동역학 상세해석은 별도"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "solids.dryer",
+    "name": "건조기 수지·열부하·면적",
+    "module_ids": [
+      "E18"
+    ],
+    "required_inputs": [
+      "wet_feed_mass_flow",
+      "inlet_moisture_fraction",
+      "outlet_moisture_fraction",
+      "latent_heat",
+      "inlet_humidity_ratio",
+      "outlet_humidity_ratio"
+    ],
+    "optional_inputs": [
+      "heat_loss_fraction",
+      "additional_sensible_heat",
+      "drying_flux",
+      "coefficient_source"
+    ],
+    "scope": "습량기준 수분·수분수지 공기량; 제공 건조속도로 면적 산정",
+    "equations": [
+      "dry_solid=mfeed*(1-Xin)",
+      "Q=evaporation*latent/(1-loss)"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

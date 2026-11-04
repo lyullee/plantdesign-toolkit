@@ -1,0 +1,3 @@
+# Preserve byte-exact native models, source fingerprints and recorded evidence on every OS.
+# Git may still display text diffs; this disables automatic newline conversion only.
+* -text

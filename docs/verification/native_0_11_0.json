@@ -1,0 +1,910 @@
+{
+  "status": "passed",
+  "actual_native_solves": 5,
+  "checks": [
+    {
+      "scenario": "기준",
+      "name": "전체 공정 질량",
+      "passed": true,
+      "relative_residual": 7.562769043971459e-07,
+      "relative_tolerance": 1e-05,
+      "residual": -1.0465989025432165e-06,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "기준",
+      "name": "methanol 성분 질량",
+      "passed": true,
+      "relative_residual": 3.454319262850521e-06,
+      "relative_tolerance": 1e-05,
+      "residual": -2.3907592329175387e-06,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "기준",
+      "name": "water 성분 질량",
+      "passed": true,
+      "relative_residual": 1.9430571897138185e-06,
+      "relative_tolerance": 1e-05,
+      "residual": 1.3441603304714667e-06,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "기준",
+      "name": "전체 공정 에너지 (온수 경계 포함)",
+      "passed": true,
+      "relative_residual": 1.2658188450004622e-13,
+      "relative_tolerance": 1e-05,
+      "residual": -3.4552067518234253e-07,
+      "unit": "W"
+    },
+    {
+      "scenario": "기준",
+      "name": "펌프 질량",
+      "passed": true,
+      "relative_residual": 0.0,
+      "relative_tolerance": 1e-05,
+      "residual": 0.0,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "기준",
+      "name": "펌프 에너지",
+      "passed": true,
+      "relative_residual": 7.027355210919524e-11,
+      "relative_tolerance": 1e-05,
+      "residual": 2.8405338525772095e-08,
+      "unit": "W"
+    },
+    {
+      "scenario": "기준",
+      "name": "예열기 공정측 질량",
+      "passed": true,
+      "relative_residual": 0.0,
+      "relative_tolerance": 1e-05,
+      "residual": 0.0,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "기준",
+      "name": "공급 감압밸브 질량",
+      "passed": true,
+      "relative_residual": 0.0,
+      "relative_tolerance": 1e-05,
+      "residual": 0.0,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "기준",
+      "name": "공급 감압밸브 에너지",
+      "passed": true,
+      "relative_residual": 3.025079253186752e-13,
+      "relative_tolerance": 1e-05,
+      "residual": -7.2503462433815e-07,
+      "unit": "W"
+    },
+    {
+      "scenario": "기준",
+      "name": "증류탑 질량",
+      "passed": true,
+      "relative_residual": 7.562769189179066e-07,
+      "relative_tolerance": 1e-05,
+      "residual": -1.0465989226382533e-06,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "기준",
+      "name": "증류탑 에너지",
+      "passed": true,
+      "relative_residual": 4.118926150775758e-14,
+      "relative_tolerance": 1e-05,
+      "residual": -9.872019290924072e-08,
+      "unit": "W"
+    },
+    {
+      "scenario": "기준",
+      "name": "제품 감압밸브 질량",
+      "passed": true,
+      "relative_residual": 0.0,
+      "relative_tolerance": 1e-05,
+      "residual": 0.0,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "기준",
+      "name": "제품 감압밸브 에너지",
+      "passed": true,
+      "relative_residual": 7.477483716283522e-15,
+      "relative_tolerance": 1e-05,
+      "residual": -5.9371814131736755e-09,
+      "unit": "W"
+    },
+    {
+      "scenario": "기준",
+      "name": "기액 분리기 질량",
+      "passed": true,
+      "relative_residual": 2.8120463986998196e-14,
+      "relative_tolerance": 1e-05,
+      "residual": 1.9984014443252818e-14,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "기준",
+      "name": "기액 분리기 에너지",
+      "passed": true,
+      "relative_residual": 3.6067862631485494e-14,
+      "relative_tolerance": 1e-05,
+      "residual": 2.8638169169425964e-08,
+      "unit": "W"
+    },
+    {
+      "scenario": "기준",
+      "name": "예열기 양측 에너지",
+      "passed": true,
+      "relative_residual": 3.1746742032059693e-12,
+      "relative_tolerance": 1e-05,
+      "residual": 4.284083843231201e-07,
+      "unit": "W"
+    },
+    {
+      "scenario": "기준",
+      "name": "온수 질량",
+      "passed": true,
+      "relative_residual": 0.0,
+      "relative_tolerance": 1e-05,
+      "residual": 0.0,
+      "unit": "kg/s"
+    },
+    {
+      "name": "기준/steam hand calculation",
+      "actual": 1.299819918929035,
+      "expected": 1.299819918929035,
+      "passed": true
+    },
+    {
+      "name": "기준/motor efficiency",
+      "actual": 449.12326620142613,
+      "expected": 449.12326620142613,
+      "passed": true
+    },
+    {
+      "name": "기준/annual electricity",
+      "actual": 3592.986129611409,
+      "expected": 3592.986129611409,
+      "passed": true
+    },
+    {
+      "scenario": "feed_plus_10",
+      "name": "전체 공정 질량",
+      "passed": true,
+      "relative_residual": 9.703335651785224e-08,
+      "relative_tolerance": 1e-05,
+      "residual": -1.4771111511713286e-07,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "feed_plus_10",
+      "name": "methanol 성분 질량",
+      "passed": true,
+      "relative_residual": 4.432076416240302e-07,
+      "relative_tolerance": 1e-05,
+      "residual": -3.3742191984931225e-07,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "feed_plus_10",
+      "name": "water 성분 질량",
+      "passed": true,
+      "relative_residual": 2.493066656888606e-07,
+      "relative_tolerance": 1e-05,
+      "residual": 1.8971080475993496e-07,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "feed_plus_10",
+      "name": "전체 공정 에너지 (온수 경계 포함)",
+      "passed": true,
+      "relative_residual": 2.790739762632446e-13,
+      "relative_tolerance": 1e-05,
+      "residual": -9.685754776000977e-07,
+      "unit": "W"
+    },
+    {
+      "scenario": "feed_plus_10",
+      "name": "펌프 질량",
+      "passed": true,
+      "relative_residual": 0.0,
+      "relative_tolerance": 1e-05,
+      "residual": 0.0,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "feed_plus_10",
+      "name": "펌프 에너지",
+      "passed": true,
+      "relative_residual": 7.016882252333949e-11,
+      "relative_tolerance": 1e-05,
+      "residual": 3.119930624961853e-08,
+      "unit": "W"
+    },
+    {
+      "scenario": "feed_plus_10",
+      "name": "예열기 공정측 질량",
+      "passed": true,
+      "relative_residual": 0.0,
+      "relative_tolerance": 1e-05,
+      "residual": 0.0,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "feed_plus_10",
+      "name": "공급 감압밸브 질량",
+      "passed": true,
+      "relative_residual": 0.0,
+      "relative_tolerance": 1e-05,
+      "residual": 0.0,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "feed_plus_10",
+      "name": "공급 감압밸브 에너지",
+      "passed": true,
+      "relative_residual": 4.717055980660536e-13,
+      "relative_tolerance": 1e-05,
+      "residual": -1.2489035725593567e-06,
+      "unit": "W"
+    },
+    {
+      "scenario": "feed_plus_10",
+      "name": "증류탑 질량",
+      "passed": true,
+      "relative_residual": 9.703336103963608e-08,
+      "relative_tolerance": 1e-05,
+      "residual": -1.4771112200051562e-07,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "feed_plus_10",
+      "name": "증류탑 에너지",
+      "passed": true,
+      "relative_residual": 6.472321405234511e-14,
+      "relative_tolerance": 1e-05,
+      "residual": -1.7136335372924805e-07,
+      "unit": "W"
+    },
+    {
+      "scenario": "feed_plus_10",
+      "name": "제품 감압밸브 질량",
+      "passed": true,
+      "relative_residual": 0.0,
+      "relative_tolerance": 1e-05,
+      "residual": 0.0,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "feed_plus_10",
+      "name": "제품 감압밸브 에너지",
+      "passed": true,
+      "relative_residual": 6.364243409461229e-14,
+      "relative_tolerance": 1e-05,
+      "residual": -6.449408829212189e-08,
+      "unit": "W"
+    },
+    {
+      "scenario": "feed_plus_10",
+      "name": "기액 분리기 질량",
+      "passed": true,
+      "relative_residual": 8.188144396772625e-15,
+      "relative_tolerance": 1e-05,
+      "residual": 6.994405055138486e-15,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "feed_plus_10",
+      "name": "기액 분리기 에너지",
+      "passed": true,
+      "relative_residual": 9.419999270322274e-15,
+      "relative_tolerance": 1e-05,
+      "residual": -9.546056389808655e-09,
+      "unit": "W"
+    },
+    {
+      "scenario": "feed_plus_10",
+      "name": "예열기 양측 에너지",
+      "passed": true,
+      "relative_residual": 3.613931187861768e-12,
+      "relative_tolerance": 1e-05,
+      "residual": 4.959292709827423e-07,
+      "unit": "W"
+    },
+    {
+      "scenario": "feed_plus_10",
+      "name": "온수 질량",
+      "passed": true,
+      "relative_residual": 0.0,
+      "relative_tolerance": 1e-05,
+      "residual": 0.0,
+      "unit": "kg/s"
+    },
+    {
+      "name": "feed_plus_10/steam hand calculation",
+      "actual": 1.6527030720691178,
+      "expected": 1.6527030720691178,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/motor efficiency",
+      "actual": 494.03559282156886,
+      "expected": 494.03559282156886,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/annual electricity",
+      "actual": 3952.284742572551,
+      "expected": 3952.284742572551,
+      "passed": true
+    },
+    {
+      "scenario": "preheater_area_6",
+      "name": "전체 공정 질량",
+      "passed": true,
+      "relative_residual": 7.338822838736869e-07,
+      "relative_tolerance": 1e-05,
+      "residual": -1.0156073634304263e-06,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "preheater_area_6",
+      "name": "methanol 성분 질량",
+      "passed": true,
+      "relative_residual": 3.352031284246837e-06,
+      "relative_tolerance": 1e-05,
+      "residual": -2.319964986452483e-06,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "preheater_area_6",
+      "name": "water 성분 질량",
+      "passed": true,
+      "relative_residual": 1.885520201808302e-06,
+      "relative_tolerance": 1e-05,
+      "residual": 1.30435762312614e-06,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "preheater_area_6",
+      "name": "전체 공정 에너지 (온수 경계 포함)",
+      "passed": true,
+      "relative_residual": 3.551707881688251e-13,
+      "relative_tolerance": 1e-05,
+      "residual": 9.629875421524048e-07,
+      "unit": "W"
+    },
+    {
+      "scenario": "preheater_area_6",
+      "name": "펌프 질량",
+      "passed": true,
+      "relative_residual": 0.0,
+      "relative_tolerance": 1e-05,
+      "residual": 0.0,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "preheater_area_6",
+      "name": "펌프 에너지",
+      "passed": true,
+      "relative_residual": 7.027355210919524e-11,
+      "relative_tolerance": 1e-05,
+      "residual": 2.8405338525772095e-08,
+      "unit": "W"
+    },
+    {
+      "scenario": "preheater_area_6",
+      "name": "예열기 공정측 질량",
+      "passed": true,
+      "relative_residual": 0.0,
+      "relative_tolerance": 1e-05,
+      "residual": 0.0,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "preheater_area_6",
+      "name": "공급 감압밸브 질량",
+      "passed": true,
+      "relative_residual": 0.0,
+      "relative_tolerance": 1e-05,
+      "residual": 0.0,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "preheater_area_6",
+      "name": "공급 감압밸브 에너지",
+      "passed": true,
+      "relative_residual": 2.2320022146630744e-14,
+      "relative_tolerance": 1e-05,
+      "residual": -5.3085386753082275e-08,
+      "unit": "W"
+    },
+    {
+      "scenario": "preheater_area_6",
+      "name": "증류탑 질량",
+      "passed": true,
+      "relative_residual": 7.338822983944476e-07,
+      "relative_tolerance": 1e-05,
+      "residual": -1.015607383525463e-06,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "preheater_area_6",
+      "name": "증류탑 에너지",
+      "passed": true,
+      "relative_residual": 3.9941092262392754e-14,
+      "relative_tolerance": 1e-05,
+      "residual": -9.499490261077881e-08,
+      "unit": "W"
+    },
+    {
+      "scenario": "preheater_area_6",
+      "name": "제품 감압밸브 질량",
+      "passed": true,
+      "relative_residual": 0.0,
+      "relative_tolerance": 1e-05,
+      "residual": 0.0,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "preheater_area_6",
+      "name": "제품 감압밸브 에너지",
+      "passed": true,
+      "relative_residual": 6.597597100799406e-15,
+      "relative_tolerance": 1e-05,
+      "residual": -5.238689482212067e-09,
+      "unit": "W"
+    },
+    {
+      "scenario": "preheater_area_6",
+      "name": "기액 분리기 질량",
+      "passed": true,
+      "relative_residual": 2.8435316119753346e-14,
+      "relative_tolerance": 1e-05,
+      "residual": 2.020605904817785e-14,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "preheater_area_6",
+      "name": "기액 분리기 에너지",
+      "passed": true,
+      "relative_residual": 2.7270068016637727e-14,
+      "relative_tolerance": 1e-05,
+      "residual": 2.1653249859809875e-08,
+      "unit": "W"
+    },
+    {
+      "scenario": "preheater_area_6",
+      "name": "예열기 양측 에너지",
+      "passed": true,
+      "relative_residual": 6.961396296844826e-12,
+      "relative_tolerance": 1e-05,
+      "residual": 1.0672956705093384e-06,
+      "unit": "W"
+    },
+    {
+      "scenario": "preheater_area_6",
+      "name": "온수 질량",
+      "passed": true,
+      "relative_residual": 0.0,
+      "relative_tolerance": 1e-05,
+      "residual": 0.0,
+      "unit": "kg/s"
+    },
+    {
+      "name": "preheater_area_6/steam hand calculation",
+      "actual": 1.291112646474399,
+      "expected": 1.291112646474399,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/motor efficiency",
+      "actual": 449.12326620142613,
+      "expected": 449.12326620142613,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/annual electricity",
+      "actual": 3592.986129611409,
+      "expected": 3592.986129611409,
+      "passed": true
+    },
+    {
+      "scenario": "reflux_3",
+      "name": "전체 공정 질량",
+      "passed": true,
+      "relative_residual": 9.49576977966684e-07,
+      "relative_tolerance": 1e-05,
+      "residual": -1.3141036269148643e-06,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "reflux_3",
+      "name": "methanol 성분 질량",
+      "passed": true,
+      "relative_residual": 4.337222091565655e-06,
+      "relative_tolerance": 1e-05,
+      "residual": -3.0018226375716495e-06,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "reflux_3",
+      "name": "water 성분 질량",
+      "passed": true,
+      "relative_residual": 2.4396900304794416e-06,
+      "relative_tolerance": 1e-05,
+      "residual": 1.6877190105249462e-06,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "reflux_3",
+      "name": "전체 공정 에너지 (온수 경계 포함)",
+      "passed": true,
+      "relative_residual": 6.716256977157e-14,
+      "relative_tolerance": 1e-05,
+      "residual": -2.39349901676178e-07,
+      "unit": "W"
+    },
+    {
+      "scenario": "reflux_3",
+      "name": "펌프 질량",
+      "passed": true,
+      "relative_residual": 0.0,
+      "relative_tolerance": 1e-05,
+      "residual": 0.0,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "reflux_3",
+      "name": "펌프 에너지",
+      "passed": true,
+      "relative_residual": 7.027355210919524e-11,
+      "relative_tolerance": 1e-05,
+      "residual": 2.8405338525772095e-08,
+      "unit": "W"
+    },
+    {
+      "scenario": "reflux_3",
+      "name": "예열기 공정측 질량",
+      "passed": true,
+      "relative_residual": 0.0,
+      "relative_tolerance": 1e-05,
+      "residual": 0.0,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "reflux_3",
+      "name": "공급 감압밸브 질량",
+      "passed": true,
+      "relative_residual": 0.0,
+      "relative_tolerance": 1e-05,
+      "residual": 0.0,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "reflux_3",
+      "name": "공급 감압밸브 에너지",
+      "passed": true,
+      "relative_residual": 3.025079253186752e-13,
+      "relative_tolerance": 1e-05,
+      "residual": -7.2503462433815e-07,
+      "unit": "W"
+    },
+    {
+      "scenario": "reflux_3",
+      "name": "증류탑 질량",
+      "passed": true,
+      "relative_residual": 9.495769838231235e-07,
+      "relative_tolerance": 1e-05,
+      "residual": -1.3141036350194923e-06,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "reflux_3",
+      "name": "증류탑 에너지",
+      "passed": true,
+      "relative_residual": 1.0297315376939395e-14,
+      "relative_tolerance": 1e-05,
+      "residual": -2.468004822731018e-08,
+      "unit": "W"
+    },
+    {
+      "scenario": "reflux_3",
+      "name": "제품 감압밸브 질량",
+      "passed": true,
+      "relative_residual": 0.0,
+      "relative_tolerance": 1e-05,
+      "residual": 0.0,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "reflux_3",
+      "name": "제품 감압밸브 에너지",
+      "passed": true,
+      "relative_residual": 4.848243445431359e-15,
+      "relative_tolerance": 1e-05,
+      "residual": -3.841705620288849e-09,
+      "unit": "W"
+    },
+    {
+      "scenario": "reflux_3",
+      "name": "기액 분리기 질량",
+      "passed": true,
+      "relative_residual": 1.1334045904719259e-14,
+      "relative_tolerance": 1e-05,
+      "residual": 8.104628079763643e-15,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "reflux_3",
+      "name": "기액 분리기 에너지",
+      "passed": true,
+      "relative_residual": 7.257673521342736e-14,
+      "relative_tolerance": 1e-05,
+      "residual": 5.75091689825058e-08,
+      "unit": "W"
+    },
+    {
+      "scenario": "reflux_3",
+      "name": "예열기 양측 에너지",
+      "passed": true,
+      "relative_residual": 3.1746742032059693e-12,
+      "relative_tolerance": 1e-05,
+      "residual": 4.284083843231201e-07,
+      "unit": "W"
+    },
+    {
+      "scenario": "reflux_3",
+      "name": "온수 질량",
+      "passed": true,
+      "relative_residual": 0.0,
+      "relative_tolerance": 1e-05,
+      "residual": 0.0,
+      "unit": "kg/s"
+    },
+    {
+      "name": "reflux_3/steam hand calculation",
+      "actual": 1.6970188014391476,
+      "expected": 1.6970188014391476,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/motor efficiency",
+      "actual": 449.12326620142613,
+      "expected": 449.12326620142613,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/annual electricity",
+      "actual": 3592.986129611409,
+      "expected": 3592.986129611409,
+      "passed": true
+    },
+    {
+      "scenario": "flash_50kPa",
+      "name": "전체 공정 질량",
+      "passed": true,
+      "relative_residual": 7.562769182761051e-07,
+      "relative_tolerance": 1e-05,
+      "residual": -1.0465989217500749e-06,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "flash_50kPa",
+      "name": "methanol 성분 질량",
+      "passed": true,
+      "relative_residual": 3.4543193262132623e-06,
+      "relative_tolerance": 1e-05,
+      "residual": -2.390759276771348e-06,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "flash_50kPa",
+      "name": "water 성분 질량",
+      "passed": true,
+      "relative_residual": 1.9430572254025162e-06,
+      "relative_tolerance": 1e-05,
+      "residual": 1.3441603551600512e-06,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "flash_50kPa",
+      "name": "전체 공정 에너지 (온수 경계 포함)",
+      "passed": true,
+      "relative_residual": 1.4330024660382592e-13,
+      "relative_tolerance": 1e-05,
+      "residual": -3.91155481338501e-07,
+      "unit": "W"
+    },
+    {
+      "scenario": "flash_50kPa",
+      "name": "펌프 질량",
+      "passed": true,
+      "relative_residual": 0.0,
+      "relative_tolerance": 1e-05,
+      "residual": 0.0,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "flash_50kPa",
+      "name": "펌프 에너지",
+      "passed": true,
+      "relative_residual": 7.027355210919524e-11,
+      "relative_tolerance": 1e-05,
+      "residual": 2.8405338525772095e-08,
+      "unit": "W"
+    },
+    {
+      "scenario": "flash_50kPa",
+      "name": "예열기 공정측 질량",
+      "passed": true,
+      "relative_residual": 0.0,
+      "relative_tolerance": 1e-05,
+      "residual": 0.0,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "flash_50kPa",
+      "name": "공급 감압밸브 질량",
+      "passed": true,
+      "relative_residual": 0.0,
+      "relative_tolerance": 1e-05,
+      "residual": 0.0,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "flash_50kPa",
+      "name": "공급 감압밸브 에너지",
+      "passed": true,
+      "relative_residual": 3.025079253186752e-13,
+      "relative_tolerance": 1e-05,
+      "residual": -7.2503462433815e-07,
+      "unit": "W"
+    },
+    {
+      "scenario": "flash_50kPa",
+      "name": "증류탑 질량",
+      "passed": true,
+      "relative_residual": 7.562769189179066e-07,
+      "relative_tolerance": 1e-05,
+      "residual": -1.0465989226382533e-06,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "flash_50kPa",
+      "name": "증류탑 에너지",
+      "passed": true,
+      "relative_residual": 4.118926150775758e-14,
+      "relative_tolerance": 1e-05,
+      "residual": -9.872019290924072e-08,
+      "unit": "W"
+    },
+    {
+      "scenario": "flash_50kPa",
+      "name": "제품 감압밸브 질량",
+      "passed": true,
+      "relative_residual": 0.0,
+      "relative_tolerance": 1e-05,
+      "residual": 0.0,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "flash_50kPa",
+      "name": "제품 감압밸브 에너지",
+      "passed": true,
+      "relative_residual": 2.9323465554053026e-14,
+      "relative_tolerance": 1e-05,
+      "residual": -2.3283064365386963e-08,
+      "unit": "W"
+    },
+    {
+      "scenario": "flash_50kPa",
+      "name": "기액 분리기 질량",
+      "passed": true,
+      "relative_residual": 1.0935735994943744e-15,
+      "relative_tolerance": 1e-05,
+      "residual": 7.771561172376096e-16,
+      "unit": "kg/s"
+    },
+    {
+      "scenario": "flash_50kPa",
+      "name": "기액 분리기 에너지",
+      "passed": true,
+      "relative_residual": 2.9323465554053887e-16,
+      "relative_tolerance": 1e-05,
+      "residual": 2.3283064365386963e-10,
+      "unit": "W"
+    },
+    {
+      "scenario": "flash_50kPa",
+      "name": "예열기 양측 에너지",
+      "passed": true,
+      "relative_residual": 3.1746742032059693e-12,
+      "relative_tolerance": 1e-05,
+      "residual": 4.284083843231201e-07,
+      "unit": "W"
+    },
+    {
+      "scenario": "flash_50kPa",
+      "name": "온수 질량",
+      "passed": true,
+      "relative_residual": 0.0,
+      "relative_tolerance": 1e-05,
+      "residual": 0.0,
+      "unit": "kg/s"
+    },
+    {
+      "name": "flash_50kPa/steam hand calculation",
+      "actual": 1.299819918929035,
+      "expected": 1.299819918929035,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/motor efficiency",
+      "actual": 449.12326620142613,
+      "expected": 449.12326620142613,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/annual electricity",
+      "actual": 3592.986129611409,
+      "expected": 3592.986129611409,
+      "passed": true
+    }
+  ],
+  "object_count": 18,
+  "connection_count": 17,
+  "study_id": "4ad33e20-f7d4-4eab-a4ad-0c848b0434e7",
+  "source_sha256": {
+    "plantdesign\\__init__.py": "25839a219c2c6548dcb8135bf61c42c577171834a7312b226c4c0a4a5c257e25",
+    "plantdesign\\__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "plantdesign\\api.py": "276f3ff23ee03f45220ee58754d0572583fb3bb610a272f4f01b34697fca2b01",
+    "plantdesign\\api_resources.py": "85f2d0e90a888958db6040abf7fe556bad2beb2853b580c22114864315305485",
+    "plantdesign\\bindings.py": "97368213fa5729379940abd140d57ca9a05ae5a03f8f434f80bd63ebf8664e4a",
+    "plantdesign\\blueprints.py": "23edd6b61cf44c19334f9a29484478f5ccfe71ea6a45e0b23bec0d54d402cedc",
+    "plantdesign\\calculations\\__init__.py": "49abba3f8fe314b7cdf3c3d3e12638ed204f68c48b824dcf1959be2fe3b016d1",
+    "plantdesign\\calculations\\advanced.py": "3bacc869c1c8fd89bce2297f047f17aa657e97ff71180fad76557795b842832a",
+    "plantdesign\\calculations\\assessment.py": "8a4ee14c984ce041f85c94d11447d832700d19763bc9c5512897461671726fc1",
+    "plantdesign\\calculations\\balance.py": "8777e6ae9c11558bdc203abe883f3830922565ef51416bc8835e8b5f6dd028e4",
+    "plantdesign\\calculations\\costs.py": "0761e41d3f21e09005f02a7713b1592eb52db01f03834a501d561981a8c691da",
+    "plantdesign\\calculations\\design_support2.py": "2668e932a3204b4821825c796e9d863f0406d1997110cad359e546bb8414cbcd",
+    "plantdesign\\calculations\\economics2.py": "285e1e6ac794bc97a8da64820e89149ecb7f87e1fced2f09c9fb42013ce500b1",
+    "plantdesign\\calculations\\equipment2.py": "42f0a59c6c9c93bdeaf41eca9302cb059b47f1acc22e485251f4de52cc75b38e",
+    "plantdesign\\calculations\\hydraulics.py": "02f3843e41eb9a54f8cb21b72b977e440d572196024536716c5e5a79da1f9b59",
+    "plantdesign\\calculations\\phase2.py": "d92a49b9dc5d99617b8e8f734e295f751c883429822bc1ee02f4ac3ff34d8dcf",
+    "plantdesign\\calculations\\refinement.py": "c5cabc1ac50ae20ca0b3d73deb835fbf9ece6e2aee0383be7ff36399fb1752fe",
+    "plantdesign\\calculations\\separation2.py": "385ae5e66bd7a08f37dcc74becedda7316cbfd93fbdee6af869bff0377178c3f",
+    "plantdesign\\calculations\\solids2.py": "0ec5ea68c145f2f9c49b3d6b30901fbdde57e9983641121279066ce7ca22c03e",
+    "plantdesign\\calculations\\stage2_common.py": "478d32ad478c8303ad3c4fe2806b2c6ea2b574f280dae04abed885617337017c",
+    "plantdesign\\calculations\\storage.py": "15cc287a09e258c2fd91842c92e261800f723d89efd4f02b0b6ea4807993041d",
+    "plantdesign\\calculations\\thermal.py": "752f2c5425fbc8751621ec0fa137a9b8a168fef4869d08f169f297fe677f7e66",
+    "plantdesign\\cli.py": "c8d767ded09e863c795842fe06efa0700d363c16472949951852ba89d451f398",
+    "plantdesign\\database.py": "d9ab14577025ff854bff029cf6f8ff8c8d7546a563d99f8c642040c6d2ca6cf1",
+    "plantdesign\\design_packages.py": "4f295152507086d6e773a1c5ac3c7231ed0e3e95f6fb446d5a93da20174cca3b",
+    "plantdesign\\dwsim.py": "a62b8eb22b0523a939fe8465199329969ce520d1c85a275278db3a6b892d48e7",
+    "plantdesign\\dwsim_process.py": "0230b094ad9d6e4db8c402de07053e7d073c04b1a812d5b24dede3cb761ddfc4",
+    "plantdesign\\dwsim_workbench.py": "e6c8421f463a4dd315cc2a9410defb5b71ab9cd955bd61c13b08d93de05f8f30",
+    "plantdesign\\dwsim_worker.py": "2fb8ad47222b2566356d3b0350ef8549ae948e7944bb3dcdfead774af0dbfafa",
+    "plantdesign\\errors.py": "e2818e0729f76087ded555c9b408ff8e84837216af8d37fb5ea4a5c362aa15c9",
+    "plantdesign\\inputs.py": "6f5b8bd6eacf686dcf0d4eabe5bf111c98da469ab5ddc6c16a92ed95e62f8108",
+    "plantdesign\\integration.py": "c388294bcef2b3ac4a97cbd1eaa95d7d2b630c546aaf6d80d790db5bf98dff62",
+    "plantdesign\\jsonio.py": "a5c6611efd92a6761b94d034dd67f832460bd4ff04007b994d5ce8b567a19a3d",
+    "plantdesign\\numeric.py": "997881a69d2097e0775a6da9ced75884053f27ed87ea8f51759a81c6f790e0e5",
+    "plantdesign\\process_assessment.py": "16f8a54b1139d49809ee83e715be67f1d2170db57b9c46c65878dc3134c951a1",
+    "plantdesign\\registry.py": "966489aa4b8aefc40310abb587e45b247a6d941c392bccef71ede7da670a6557",
+    "plantdesign\\reports.py": "8038a36f97484e385b49116218900148aac9dc4d6a35343711acd34a4604e6a7",
+    "plantdesign\\sdk.py": "049bf548c039bd937e0cb63dc73c261de0e6d10772a66026f3f0912a5e254f33",
+    "plantdesign\\service.py": "3dfc451b8eb04c9bfb34a7d7ba36da557d3bef43388c7a6ec3c9f363d8b6e6da",
+    "plantdesign\\units.py": "3117d519a18d207ef962635ca87d142cff340dac73539f3636d0605a576ec264",
+    "plantdesign\\workflow.py": "0eaad40fa82f28bfe64e2d8a9333b8729bf6d876cde1ff22f59e7e3dc7acdae3",
+    "plantdesign\\dwsim_process.json": "bb90de6725f7031153f4b1f74f90212ecb36e082107fdb5d62a4133b17deebef",
+    "plantdesign\\models\\integrated_process.dwxml": "e77507caa9a763a115827a98c489ed5b5dc173fe0c12a7ae12a5f17b8bb0ca6a",
+    "tools\\verify_dwsim_process.py": "be4ddee64d8f2ca0f9938213655ce0a842e8f04fa5294b6a6a5954eae6d50d6a"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "feed_mass_flow": 10,
+  "feed_solute_fraction": 0.3,
+  "solubility_kg_per_kg_solvent": 0.2,
+  "solvent_evaporated_fraction": 0,
+  "solubility_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+}

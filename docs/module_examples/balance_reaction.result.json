@@ -1,0 +1,81 @@
+{
+  "values": {
+    "reaction_extent": 0.5,
+    "component_molar_flows": {
+      "H2": 1.0,
+      "H2O": 1.0,
+      "O2": 0.5
+    },
+    "component_mass_flows": {
+      "H2": 0.002,
+      "H2O": 0.018,
+      "O2": 0.016
+    },
+    "mass_flow": 0.036,
+    "composition": {
+      "H2": 0.05555555555555556,
+      "H2O": 0.5,
+      "O2": 0.4444444444444445
+    },
+    "mass_balance_residual": -6.938893903907228e-18
+  },
+  "units": {
+    "reaction_extent": "mol/s",
+    "component_molar_flows": "mol/s",
+    "component_mass_flows": "kg/s",
+    "mass_flow": "kg/s",
+    "composition": "mass_fraction",
+    "mass_balance_residual": "kg/s"
+  },
+  "normalized_inputs": {
+    "component_molar_flows": {
+      "H2": 2.0,
+      "O2": 1.0
+    },
+    "stoichiometry": {
+      "H2": -2.0,
+      "H2O": 2.0,
+      "O2": -1.0
+    },
+    "molecular_weights": {
+      "H2": 0.002,
+      "H2O": 0.018,
+      "O2": 0.032
+    },
+    "key_reactant": "H2",
+    "conversion": 0.5
+  },
+  "input_units": {
+    "conversion": "1"
+  },
+  "warnings": [],
+  "assumptions": [
+    "단일 반응의 지정 전환율 모델",
+    "화학양론 계수는 반응물 음수·생성물 양수",
+    "반응속도·평형·열수지는 별도"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "balance.reaction",
+    "name": "전환율 기준 단일 반응",
+    "module_ids": [
+      "P01"
+    ],
+    "required_inputs": [
+      "component_molar_flows",
+      "stoichiometry",
+      "molecular_weights",
+      "key_reactant",
+      "conversion"
+    ],
+    "optional_inputs": [],
+    "scope": "반응물 계수 음수·생성물 양수; 분자량 기준 질량수지 검사",
+    "equations": [
+      "n_out=n_in+nu*extent"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

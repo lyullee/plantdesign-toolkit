@@ -1,0 +1,66 @@
+{
+  "values": {
+    "filtration_area": 1.0,
+    "filtration_time": 2.0
+  },
+  "units": {
+    "filtration_area": "m2",
+    "filtration_time": "s"
+  },
+  "normalized_inputs": {
+    "mode": "area",
+    "viscosity": 1.0,
+    "specific_cake_resistance": 2.0,
+    "solids_per_filtrate_volume": 1.0,
+    "filtrate_volume": 1.0,
+    "pressure_difference": 1.0,
+    "medium_resistance": 1.0,
+    "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님",
+    "filtration_time": 2.0
+  },
+  "input_units": {
+    "viscosity": "Pa*s",
+    "specific_cake_resistance": "m/kg",
+    "solids_per_filtrate_volume": "kg/m3",
+    "filtrate_volume": "m3",
+    "pressure_difference": "Pa",
+    "medium_resistance": "1/m",
+    "filtration_time": "s"
+  },
+  "warnings": [],
+  "assumptions": [
+    "정압·비압축성 케이크; 초기 케이크 0",
+    "t=mu*alpha*c*V^2/(2*A^2*dP)+mu*Rm*V/(A*dP)",
+    "세척·배출 시간은 배치 모듈에 별도 입력"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "solids.filter",
+    "name": "정압 케이크 여과",
+    "module_ids": [
+      "E17"
+    ],
+    "required_inputs": [
+      "mode",
+      "viscosity",
+      "specific_cake_resistance",
+      "solids_per_filtrate_volume",
+      "filtrate_volume",
+      "pressure_difference",
+      "medium_resistance",
+      "coefficient_source"
+    ],
+    "optional_inputs": [
+      "filtration_time",
+      "filtration_area"
+    ],
+    "scope": "비압축성 케이크, 초기 케이크 0; 면적 또는 시간 산정",
+    "equations": [
+      "t=mu*alpha*c*V^2/(2*A^2*dP)+mu*Rm*V/(A*dP)"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

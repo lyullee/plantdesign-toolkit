@@ -1,0 +1,23 @@
+{
+  "node_tags": [
+    "T-101"
+  ],
+  "reviews": [
+    {
+      "id": "R1",
+      "node": "T-101",
+      "deviation": "고압",
+      "cause": "응축 냉각 상실",
+      "consequence": "용기 과압",
+      "severity": 8,
+      "occurrence": 3,
+      "detection": 4,
+      "safeguards": [
+        "압력 알람"
+      ],
+      "recommendation": "방출 시나리오 전문 검토",
+      "owner": "공정 검토자",
+      "status": "open"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "values": {
+    "connections": [
+      {
+        "source": "A",
+        "target": "B",
+        "center_distance_m": 10.0,
+        "clearance_m": 8.0,
+        "required_m": 5.0,
+        "passes": true,
+        "rectilinear_pipe_m": 10.0,
+        "basis": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+      }
+    ],
+    "total_rectilinear_pipe_length": 10.0,
+    "violations": 0
+  },
+  "units": {
+    "total_rectilinear_pipe_length": "m"
+  },
+  "normalized_inputs": {
+    "equipment": [
+      {
+        "tag": "A",
+        "x": 0,
+        "y": 0,
+        "footprint_radius": 1
+      },
+      {
+        "tag": "B",
+        "x": 10,
+        "y": 0,
+        "footprint_radius": 1
+      }
+    ],
+    "connections": [
+      {
+        "from": "A",
+        "to": "B",
+        "required_clearance": 5,
+        "clearance_basis": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+      }
+    ]
+  },
+  "input_units": {},
+  "warnings": [],
+  "assumptions": [
+    "2D 원형 설치 경계·직교 배관거리 예비 검토",
+    "접근성·피난·법정 이격은 사용자 요구 거리 근거로 검토; 3D/구조설계 별도"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "layout.review",
+    "name": "2D 배치·이격·배관거리 검토",
+    "module_ids": [
+      "S06"
+    ],
+    "required_inputs": [
+      "equipment",
+      "connections"
+    ],
+    "optional_inputs": [],
+    "scope": "제공 설치 경계·이격 근거; 3D·법규 자동 판단 아님",
+    "equations": [
+      "clearance=distance-r1-r2"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

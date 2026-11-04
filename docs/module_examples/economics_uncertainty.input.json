@@ -1,0 +1,20 @@
+{
+  "base_inputs": {
+    "currency": "USD",
+    "project_years": 10,
+    "initial_capital": 1000000,
+    "annual_revenue": 400000,
+    "annual_operating_cost": 200000,
+    "discount_rate": 0.08
+  },
+  "samples": 100,
+  "seed": 42,
+  "distributions": {
+    "annual_revenue": {
+      "distribution": "triangular",
+      "minimum": 300000,
+      "mode": 400000,
+      "maximum": 500000
+    }
+  }
+}

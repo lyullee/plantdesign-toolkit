@@ -1,0 +1,76 @@
+{
+  "values": {
+    "shell_thickness": 0.007924170616113745,
+    "head_thickness": 0.007889281507656066,
+    "estimated_empty_mass": 725.1758150779544,
+    "code_basis": "문헌 예비 내압식; 실제 코드 검토 별도",
+    "code_edition": "Towler/Sinnott 2판 2013; 인증 규격 아님",
+    "stress_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+  },
+  "units": {
+    "shell_thickness": "m",
+    "head_thickness": "m",
+    "estimated_empty_mass": "kg"
+  },
+  "normalized_inputs": {
+    "design_pressure_difference": 1000000.0,
+    "inside_diameter": 1.0,
+    "straight_length": 3.0,
+    "allowable_stress": 100000000.0,
+    "joint_efficiency": 0.85,
+    "corrosion_allowance": 0.002,
+    "minimum_fabrication_thickness": 0.005,
+    "material_density": 7850.0,
+    "code_basis": "문헌 예비 내압식; 실제 코드 검토 별도",
+    "code_edition": "Towler/Sinnott 2판 2013; 인증 규격 아님",
+    "stress_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+  },
+  "input_units": {
+    "design_pressure_difference": "Pa",
+    "inside_diameter": "m",
+    "straight_length": "m",
+    "allowable_stress": "Pa",
+    "joint_efficiency": "1",
+    "corrosion_allowance": "m",
+    "minimum_fabrication_thickness": "m",
+    "material_density": "kg/m3"
+  },
+  "warnings": [
+    "예비 내압식 계산이며 코드 적합 판정·인증이 아닙니다."
+  ],
+  "assumptions": [
+    "문헌 내압 원통·2:1 타원 헤드 식; 완전 부식 상태에 부식여유 추가",
+    "외압·좌굴·노즐·지지·피로·풍하중·지진·가공 공차 및 시험압력 검토 제외",
+    "입력 코드·판본 및 온도별 허용응력은 설계자의 검토 근거"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "vessel.preliminary",
+    "name": "내압 용기 동체·헤드·중량 예비 계산",
+    "module_ids": [
+      "E06"
+    ],
+    "required_inputs": [
+      "design_pressure_difference",
+      "inside_diameter",
+      "straight_length",
+      "allowable_stress",
+      "joint_efficiency",
+      "corrosion_allowance",
+      "minimum_fabrication_thickness",
+      "material_density",
+      "code_basis",
+      "code_edition",
+      "stress_source"
+    ],
+    "optional_inputs": [],
+    "scope": "원통·2:1 타원 헤드; 코드 인증 아님",
+    "equations": [
+      "t=PD/(2(SE-0.6P)); t_head=PD/(2SE-0.2P)"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

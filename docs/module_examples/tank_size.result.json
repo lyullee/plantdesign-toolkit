@@ -1,0 +1,66 @@
+{
+  "values": {
+    "required_liquid_volume": 72.0,
+    "total_gross_volume": 90.0,
+    "per_tank_gross_volume": 90.0,
+    "tank_count": 1,
+    "internal_diameter": 4.570781497340832,
+    "cylindrical_height": 5.484937796808998
+  },
+  "units": {
+    "required_liquid_volume": "m3",
+    "total_gross_volume": "m3",
+    "per_tank_gross_volume": "m3",
+    "tank_count": "1",
+    "internal_diameter": "m",
+    "cylindrical_height": "m"
+  },
+  "normalized_inputs": {
+    "volume_flow": 0.01,
+    "storage_time": 7200.0,
+    "working_fraction": 0.8,
+    "dead_volume": 0.0,
+    "tank_count": 1,
+    "height_to_diameter_ratio": 1.2
+  },
+  "input_units": {
+    "volume_flow": "m3/s",
+    "storage_time": "s",
+    "working_fraction": "1",
+    "dead_volume": "m3"
+  },
+  "warnings": [],
+  "assumptions": [
+    "동일 크기의 수직 원통형 탱크",
+    "헤드 형상·노즐·내부구조·기계설계는 별도",
+    "dead_volume은 전체 탱크군의 추가 사공간 요구량"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "tank.size",
+    "name": "수직 원통 탱크 용량",
+    "module_ids": [
+      "E05"
+    ],
+    "required_inputs": [
+      "working_fraction"
+    ],
+    "optional_inputs": [
+      "required_liquid_volume",
+      "volume_flow",
+      "storage_time",
+      "dead_volume",
+      "tank_count",
+      "height_to_diameter_ratio"
+    ],
+    "scope": "직접 요구체적 또는 유량*저장시간 입력; 원통부 용량",
+    "equations": [
+      "Vgross=(Vliquid+Vdead)/working_fraction",
+      "V=pi*D^2*H/4"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

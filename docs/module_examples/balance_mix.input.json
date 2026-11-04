@@ -1,0 +1,26 @@
+{
+  "streams": [
+    {
+      "composition": {
+        "A": 0.8,
+        "B": 0.2
+      },
+      "mass_flow": {
+        "unit": "kg/h",
+        "value": 1000
+      },
+      "name": "원료 1"
+    },
+    {
+      "composition": {
+        "A": 0.1,
+        "B": 0.9
+      },
+      "mass_flow": {
+        "unit": "kg/h",
+        "value": 500
+      },
+      "name": "원료 2"
+    }
+  ]
+}

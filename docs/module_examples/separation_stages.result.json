@@ -1,0 +1,60 @@
+{
+  "values": {
+    "separation_factor": 2.0,
+    "remaining_fraction": 0.1428571428571429,
+    "removal_fraction": 0.8571428571428571,
+    "outlet_solute_fraction": 0.01285714285714286
+  },
+  "units": {
+    "separation_factor": "1",
+    "remaining_fraction": "1",
+    "removal_fraction": "1",
+    "outlet_solute_fraction": "mole_fraction"
+  },
+  "normalized_inputs": {
+    "mode": "absorption",
+    "feed_carrier_flow": 1.0,
+    "solvent_carrier_flow": 2.0,
+    "equilibrium_slope": 1.0,
+    "equilibrium_stages": 2.0,
+    "inlet_solute_fraction": 0.09,
+    "equilibrium_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+  },
+  "input_units": {
+    "feed_carrier_flow": "mol/s",
+    "solvent_carrier_flow": "mol/s",
+    "inlet_solute_fraction": "1"
+  },
+  "warnings": [],
+  "assumptions": [
+    "Kremser: 희석 용질·일정 carrier 몰유량·선형 평형·신선한 무용질 상대상",
+    "흡수 m=y_gas/x_liquid; 스트리핑 m=y_gas/x_liquid; 추출 m=x_extract/x_raffinate",
+    "흡수 A=L/(mV), 스트리핑 S=mV/L, 추출 E=mS/F"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "separation.stages",
+    "name": "흡수·스트리핑·추출 평형단",
+    "module_ids": [
+      "E14"
+    ],
+    "required_inputs": [
+      "mode",
+      "feed_carrier_flow",
+      "solvent_carrier_flow",
+      "equilibrium_slope",
+      "equilibrium_stages",
+      "inlet_solute_fraction",
+      "equilibrium_source"
+    ],
+    "optional_inputs": [],
+    "scope": "Kremser, 선형 평형·신선 상대상·희석 용질<=0.1",
+    "equations": [
+      "remaining=(A-1)/(A^(N+1)-1); at A=1: 1/(N+1)"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

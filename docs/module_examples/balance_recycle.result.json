@@ -1,0 +1,60 @@
+{
+  "values": {
+    "reactor_reactant_feed": 168.0672268907563,
+    "recycle_flow": 68.0672268907563,
+    "converted_reactant_flow": 84.03361344537815,
+    "purge_flow": 7.563025210084034,
+    "unrecovered_flow": 8.403361344537814,
+    "overall_conversion": 0.8403361344537815,
+    "fresh_balance_residual": 0.0
+  },
+  "units": {
+    "reactor_reactant_feed": "mol/s",
+    "recycle_flow": "mol/s",
+    "converted_reactant_flow": "mol/s",
+    "purge_flow": "mol/s",
+    "unrecovered_flow": "mol/s",
+    "overall_conversion": "1",
+    "fresh_balance_residual": "mol/s"
+  },
+  "normalized_inputs": {
+    "fresh_reactant_flow": 100.0,
+    "single_pass_conversion": 0.5,
+    "unreacted_recovery": 0.9,
+    "purge_fraction": 0.1
+  },
+  "input_units": {
+    "fresh_reactant_flow": "mol/s",
+    "single_pass_conversion": "1",
+    "unreacted_recovery": "1",
+    "purge_fraction": "1"
+  },
+  "warnings": [],
+  "assumptions": [
+    "단일 반응물·지정 단회 전환율/미반응 회수율·퍼지; 선형 재순환 정상 고정점 해석해",
+    "다성분 비선형 열역학 재순환은 별도 DWSIM 공정 필요"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "balance.recycle",
+    "name": "전환·회수·퍼지 재순환 수지",
+    "module_ids": [
+      "P01"
+    ],
+    "required_inputs": [
+      "fresh_reactant_flow",
+      "single_pass_conversion",
+      "unreacted_recovery",
+      "purge_fraction"
+    ],
+    "optional_inputs": [],
+    "scope": "단일 반응물 선형 정상 재순환 고정점",
+    "equations": [
+      "Freactor=Ffresh/(1-(1-X)*recovery*(1-purge))"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

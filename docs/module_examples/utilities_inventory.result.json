@@ -1,0 +1,81 @@
+{
+  "values": {
+    "totals": [
+      {
+        "utility": "electricity",
+        "dimension": "power",
+        "rate_SI": 1000.0,
+        "annual_quantity": 8000.0,
+        "annual_unit": "kWh"
+      },
+      {
+        "utility": "nitrogen",
+        "dimension": "mass_flow",
+        "rate_SI": 0.01,
+        "annual_quantity": 288000.0,
+        "annual_unit": "kg"
+      }
+    ],
+    "consumers": [
+      {
+        "tag": "P1",
+        "utility": "electricity",
+        "dimension": "power",
+        "demand_SI": 1000.0
+      },
+      {
+        "tag": "N1",
+        "utility": "nitrogen",
+        "dimension": "mass_flow",
+        "demand_SI": 0.01
+      }
+    ]
+  },
+  "units": {},
+  "normalized_inputs": {
+    "annual_operating_hours": 8000.0,
+    "consumers": [
+      {
+        "tag": "P1",
+        "utility": "electricity",
+        "dimension": "power",
+        "demand": {
+          "value": 1,
+          "unit": "kW"
+        }
+      },
+      {
+        "tag": "N1",
+        "utility": "nitrogen",
+        "dimension": "mass_flow",
+        "demand": 0.01
+      }
+    ]
+  },
+  "input_units": {},
+  "warnings": [],
+  "assumptions": [
+    "스팀·냉수·전력·질소·공기 등 사용자 지정 유틸리티별 합계; 서로 다른 차원은 합산하지 않음"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "utilities.inventory",
+    "name": "전력·스팀·질소·공기 등 집계",
+    "module_ids": [
+      "P04"
+    ],
+    "required_inputs": [
+      "annual_operating_hours",
+      "consumers"
+    ],
+    "optional_inputs": [],
+    "scope": "유틸리티·차원별 소요량 합산",
+    "equations": [
+      "annual=rate*operating_time"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

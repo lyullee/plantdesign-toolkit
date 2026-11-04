@@ -1,0 +1,59 @@
+{
+  "values": {
+    "settling_velocity": 5.4481388888888894e-05,
+    "particle_reynolds": 0.0005448138888888889,
+    "required_area": 1.8354891833602707
+  },
+  "units": {
+    "settling_velocity": "m/s",
+    "particle_reynolds": "1",
+    "required_area": "m2"
+  },
+  "normalized_inputs": {
+    "particle_diameter": 1e-05,
+    "particle_density": 2000.0,
+    "fluid_density": 1000.0,
+    "viscosity": 0.001,
+    "volume_flow": 0.0001,
+    "area_margin_fraction": 0.0
+  },
+  "input_units": {
+    "particle_diameter": "m",
+    "particle_density": "kg/m3",
+    "fluid_density": "kg/m3",
+    "viscosity": "Pa*s",
+    "volume_flow": "m3/s"
+  },
+  "warnings": [],
+  "assumptions": [
+    "독립 구형 입자·희석 현탁액 Stokes 침강",
+    "응집·간섭 침강은 별도"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "solids.settling",
+    "name": "Stokes 침강·면적",
+    "module_ids": [
+      "E17"
+    ],
+    "required_inputs": [
+      "particle_diameter",
+      "particle_density",
+      "fluid_density",
+      "viscosity",
+      "volume_flow"
+    ],
+    "optional_inputs": [
+      "area_margin_fraction"
+    ],
+    "scope": "희석 구형 입자 Re_p<=0.1",
+    "equations": [
+      "v=(rhoP-rhoF)*g*d^2/(18*mu)",
+      "A=Q/v"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

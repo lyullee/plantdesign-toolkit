@@ -1,0 +1,2431 @@
+{
+  "project": {
+    "name": "67개 계산 방법 연결 검증"
+  },
+  "case": {
+    "name": "독립 가정 분기 검증"
+  },
+  "plan": {
+    "name": "67개 방법 실행 패키지",
+    "steps": [
+      {
+        "id": "phase_flash",
+        "method": "phase.flash",
+        "inputs": {
+          "feed_molar_flow": 100,
+          "temperature": 300,
+          "pressure": 100000,
+          "composition": {
+            "A": 0.5,
+            "B": 0.5
+          },
+          "k_values": {
+            "A": 2,
+            "B": 0.5
+          },
+          "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+        }
+      },
+      {
+        "id": "batch_capacity",
+        "method": "batch.capacity",
+        "inputs": {
+          "batch_product_mass": 10,
+          "annual_operating_hours": 10,
+          "parallel_vessels": 2,
+          "steps": [
+            {
+              "name": "fill",
+              "duration": {
+                "value": 0.25,
+                "unit": "h"
+              }
+            },
+            {
+              "name": "process",
+              "duration": {
+                "value": 0.75,
+                "unit": "h"
+              }
+            }
+          ],
+          "target_annual_mass": 200
+        }
+      },
+      {
+        "id": "gas_compressor",
+        "method": "gas.compressor",
+        "inputs": {
+          "mass_flow": 1,
+          "inlet_temperature": 300,
+          "inlet_pressure": 100000,
+          "outlet_pressure": 400000,
+          "heat_capacity": 1000,
+          "heat_capacity_ratio": 2,
+          "isentropic_efficiency": 0.5
+        }
+      },
+      {
+        "id": "gas_blower",
+        "method": "gas.blower",
+        "inputs": {
+          "volume_flow": 1,
+          "inlet_pressure": 100000,
+          "pressure_rise": 10000,
+          "efficiency": 0.5
+        }
+      },
+      {
+        "id": "valve_liquid",
+        "method": "valve.liquid",
+        "inputs": {
+          "volume_flow": {
+            "value": 1,
+            "unit": "m3/h"
+          },
+          "density": 1000,
+          "inlet_pressure": 300000,
+          "outlet_pressure": 200000,
+          "vapor_pressure": 1000,
+          "critical_pressure": 10000000,
+          "liquid_recovery_factor": 1
+        }
+      },
+      {
+        "id": "thermal_phase_change",
+        "method": "thermal.phase_change",
+        "inputs": {
+          "mode": "condenser",
+          "latent_heat": 1000,
+          "saturation_temperature": 400,
+          "utility_inlet_temperature": 300,
+          "utility_outlet_temperature": 350,
+          "overall_coefficient": 100,
+          "molar_flow": {
+            "$ref": "phase_flash#/values/vapor_molar_flow"
+          },
+          "molecular_weight": 0.02
+        }
+      },
+      {
+        "id": "mixing_power",
+        "method": "mixing.power",
+        "inputs": {
+          "density": 1000,
+          "viscosity": 0.001,
+          "rotation_frequency": 2,
+          "impeller_diameter": 1,
+          "tank_diameter": 2,
+          "regime": "turbulent",
+          "power_number": 5,
+          "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+        }
+      },
+      {
+        "id": "distillation_binary",
+        "method": "distillation.binary",
+        "inputs": {
+          "feed_molar_flow": 100,
+          "feed_light_fraction": 0.5,
+          "distillate_light_fraction": 0.8,
+          "bottoms_light_fraction": 0.2,
+          "relative_volatility": 2,
+          "reflux_ratio": 3,
+          "equilibrium_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+        }
+      },
+      {
+        "id": "column_hydraulics",
+        "method": "column.hydraulics",
+        "inputs": {
+          "kind": "packed",
+          "gas_volume_flow": 1,
+          "gas_density": 1,
+          "liquid_density": 101,
+          "capacity_factor": 0.1,
+          "fraction_of_flooding": 0.5,
+          "packed_height": {
+            "$ref": "separation_packed_height#/values/packed_height"
+          },
+          "pressure_drop_per_height": 100,
+          "additional_height": 1,
+          "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+        }
+      },
+      {
+        "id": "separation_stages",
+        "method": "separation.stages",
+        "inputs": {
+          "mode": "absorption",
+          "feed_carrier_flow": 1,
+          "solvent_carrier_flow": 2,
+          "equilibrium_slope": 1,
+          "equilibrium_stages": 2,
+          "inlet_solute_fraction": 0.09,
+          "equilibrium_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+        }
+      },
+      {
+        "id": "separation_packed_height",
+        "method": "separation.packed_height",
+        "inputs": {
+          "inlet_solute_fraction": 0.1,
+          "outlet_solute_fraction": 0.05,
+          "htu": 2,
+          "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+        }
+      },
+      {
+        "id": "solids_handling",
+        "method": "solids.handling",
+        "inputs": {
+          "mass_flow": 1,
+          "bulk_density": 100,
+          "storage_time": 10,
+          "working_fraction": 0.5,
+          "belt_speed": 2,
+          "belt_loading_area": 0.01,
+          "conveyor_length": 10,
+          "effective_resistance": 0.1,
+          "drive_efficiency": 0.5,
+          "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+        }
+      },
+      {
+        "id": "solids_screen",
+        "method": "solids.screen",
+        "inputs": {
+          "feed_mass_flow": 100,
+          "feed_fines_fraction": 0.4,
+          "fines_recovery_to_undersize": 0.9,
+          "coarse_recovery_to_oversize": 0.8
+        }
+      },
+      {
+        "id": "solids_grind",
+        "method": "solids.grind",
+        "inputs": {
+          "mass_flow": 1,
+          "feed_p80": {
+            "value": 100,
+            "unit": "um"
+          },
+          "product_p80": {
+            "value": 25,
+            "unit": "um"
+          },
+          "bond_work_index": {
+            "value": 10,
+            "unit": "kWh/t"
+          },
+          "drive_efficiency": 0.9,
+          "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+        }
+      },
+      {
+        "id": "solids_settling",
+        "method": "solids.settling",
+        "inputs": {
+          "particle_diameter": 1e-05,
+          "particle_density": 2000,
+          "fluid_density": 1000,
+          "viscosity": 0.001,
+          "volume_flow": 0.0001
+        }
+      },
+      {
+        "id": "solids_centrifuge",
+        "method": "solids.centrifuge",
+        "inputs": {
+          "particle_diameter": 1e-05,
+          "particle_density": 2000,
+          "fluid_density": 1000,
+          "viscosity": 0.001,
+          "volume_flow": 0.001,
+          "equivalent_sigma_area": 100,
+          "sigma_efficiency": 0.5,
+          "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+        }
+      },
+      {
+        "id": "solids_filter",
+        "method": "solids.filter",
+        "inputs": {
+          "mode": "area",
+          "viscosity": 1,
+          "specific_cake_resistance": 2,
+          "solids_per_filtrate_volume": 1,
+          "filtrate_volume": 1,
+          "pressure_difference": 1,
+          "medium_resistance": 1,
+          "filtration_time": 2,
+          "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+        }
+      },
+      {
+        "id": "solids_cyclone",
+        "method": "solids.cyclone",
+        "inputs": {
+          "gas_volume_flow": 0.1,
+          "inlet_width": 0.1,
+          "inlet_height": 0.1,
+          "gas_viscosity": 1e-05,
+          "gas_density": 1,
+          "particle_density": 1001,
+          "effective_turns": 1,
+          "pressure_loss_coefficient": 2,
+          "particle_diameter": 1.196826841204298e-05,
+          "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+        }
+      },
+      {
+        "id": "solids_dryer",
+        "method": "solids.dryer",
+        "inputs": {
+          "wet_feed_mass_flow": 10,
+          "inlet_moisture_fraction": 0.5,
+          "outlet_moisture_fraction": 0,
+          "latent_heat": 1000,
+          "inlet_humidity_ratio": 0.01,
+          "outlet_humidity_ratio": 0.11,
+          "drying_flux": 0.5,
+          "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+        }
+      },
+      {
+        "id": "economics_project",
+        "method": "economics.project",
+        "inputs": {
+          "currency": "USD",
+          "project_years": 5,
+          "initial_capital": {
+            "$ref": "capital#/values/fixed_capital"
+          },
+          "working_capital": {
+            "$ref": "capital#/values/working_capital"
+          },
+          "annual_revenue": 1000000,
+          "annual_operating_cost": {
+            "$ref": "operating#/values/annual_operating_cost"
+          },
+          "discount_rate": 0.1,
+          "tax_rate": 0.2
+        }
+      },
+      {
+        "id": "economics_sensitivity",
+        "method": "economics.sensitivity",
+        "inputs": {
+          "base_inputs": {
+            "currency": "USD",
+            "project_years": 5,
+            "initial_capital": {
+              "$ref": "capital#/values/fixed_capital"
+            },
+            "working_capital": {
+              "$ref": "capital#/values/working_capital"
+            },
+            "annual_revenue": 1000000,
+            "annual_operating_cost": {
+              "$ref": "operating#/values/annual_operating_cost"
+            },
+            "discount_rate": 0.1,
+            "tax_rate": 0.2
+          },
+          "variations": [
+            {
+              "name": "매출",
+              "field": "annual_revenue",
+              "values": [
+                800000,
+                1200000
+              ]
+            }
+          ]
+        },
+        "depends_on": [
+          "economics_project"
+        ]
+      },
+      {
+        "id": "materials_select",
+        "method": "materials.select",
+        "inputs": {
+          "fluid_name": "F",
+          "temperature": 300,
+          "concentration": 0.5,
+          "design_life": {
+            "value": 1,
+            "unit": "year"
+          },
+          "corrosion_allowance": 0.002,
+          "candidates": [
+            {
+              "id": "M1",
+              "name": "가상재질1",
+              "fluid_name": "F",
+              "minimum_temperature": 290,
+              "maximum_temperature": 310,
+              "minimum_concentration": 0,
+              "maximum_concentration": 1,
+              "corrosion_rate": {
+                "value": 1,
+                "unit": "mm/year"
+              },
+              "source_note": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+            },
+            {
+              "id": "M2",
+              "name": "가상재질2",
+              "fluid_name": "F",
+              "minimum_temperature": 290,
+              "maximum_temperature": 310,
+              "minimum_concentration": 0,
+              "maximum_concentration": 1,
+              "corrosion_rate": {
+                "value": 3,
+                "unit": "mm/year"
+              },
+              "source_note": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+            }
+          ]
+        }
+      },
+      {
+        "id": "controls_review",
+        "method": "controls.review",
+        "inputs": {
+          "equipment_tags": [
+            "E-101"
+          ],
+          "loops": [
+            {
+              "loop_tag": "TIC-101",
+              "equipment_tag": "E-101",
+              "variable": "temperature",
+              "unit": "degC",
+              "minimum_value": 0,
+              "maximum_value": 100,
+              "setpoint": 50,
+              "low_alarm": 20,
+              "high_alarm": 80,
+              "low_trip": 10,
+              "high_trip": 90,
+              "low_trip_action": "사용자 지정 저온 정지",
+              "high_trip_action": "사용자 지정 고온 정지",
+              "measurement_tag": "TT-101",
+              "controller_tag": "TIC-101",
+              "final_element_tag": "TV-101"
+            }
+          ]
+        }
+      },
+      {
+        "id": "equipment_cost",
+        "method": "cost.equipment",
+        "inputs": {
+          "capacity_dimension": "area",
+          "capacity": {
+            "$ref": "thermal_phase_change#/values/design_area"
+          },
+          "reference_capacity": 10,
+          "base_cost": 100,
+          "scaling_exponent": 0.5,
+          "base_currency": "USD",
+          "basis_date": "2026-11-04",
+          "target_date": "2026-11-04",
+          "basis_note": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+        }
+      },
+      {
+        "id": "capital",
+        "method": "cost.capex",
+        "inputs": {
+          "currency": "USD",
+          "basis_date": "2026-11-04",
+          "purchased_equipment": [
+            {
+              "name": "가상 응축기",
+              "cost": {
+                "$ref": "equipment_cost#/values/total_purchase_cost"
+              }
+            }
+          ],
+          "installation_factor": 2,
+          "offsite_cost": 50,
+          "indirect_fraction": 0.1,
+          "contingency_fraction": 0.2,
+          "working_capital": 30
+        }
+      },
+      {
+        "id": "utility",
+        "method": "utilities.demand",
+        "inputs": {
+          "heating_duty": {
+            "$ref": "solids_dryer#/values/heat_duty"
+          },
+          "steam_specific_energy": 1000,
+          "annual_operating_hours": 1
+        }
+      },
+      {
+        "id": "operating",
+        "method": "cost.opex",
+        "inputs": {
+          "currency": "USD",
+          "basis_date": "2026-11-04",
+          "annual_production": {
+            "$ref": "batch_capacity#/values/annual_product_mass",
+            "quantity": false
+          },
+          "production_unit": "kg",
+          "items": [
+            {
+              "name": "가상 유틸리티 단가",
+              "category": "utility",
+              "annual_quantity": {
+                "$ref": "utility#/values/annual_steam_mass",
+                "quantity": false
+              },
+              "quantity_unit": "kg",
+              "unit_price": 0.01
+            }
+          ]
+        }
+      },
+      {
+        "id": "standalone_hydraulics_pipe",
+        "method": "hydraulics.pipe",
+        "inputs": {
+          "volume_flow": {
+            "value": 36,
+            "unit": "m3/h"
+          },
+          "density": {
+            "value": 1000,
+            "unit": "kg/m3"
+          },
+          "viscosity": {
+            "value": 1,
+            "unit": "cP"
+          },
+          "internal_diameter": {
+            "value": 100,
+            "unit": "mm"
+          },
+          "length": {
+            "value": 100,
+            "unit": "m"
+          },
+          "roughness": {
+            "value": 0.045,
+            "unit": "mm"
+          },
+          "fittings": [
+            {
+              "name": "사용자 지정 엘보",
+              "k": 0.9,
+              "count": 4
+            },
+            {
+              "name": "사용자 지정 밸브",
+              "k": 0.2,
+              "count": 2
+            }
+          ],
+          "max_velocity": {
+            "value": 3,
+            "unit": "m/s"
+          }
+        }
+      },
+      {
+        "id": "standalone_pump_size",
+        "method": "pump.size",
+        "inputs": {
+          "volume_flow": {
+            "value": 36,
+            "unit": "m3/h"
+          },
+          "density": {
+            "value": 1000,
+            "unit": "kg/m3"
+          },
+          "source_pressure": {
+            "value": 1,
+            "unit": "bar"
+          },
+          "destination_pressure": {
+            "value": 3,
+            "unit": "bar"
+          },
+          "elevation_difference": {
+            "value": 8,
+            "unit": "m"
+          },
+          "pressure_losses": {
+            "value": 30,
+            "unit": "kPa"
+          },
+          "pump_efficiency": {
+            "value": 72,
+            "unit": "%"
+          },
+          "motor_efficiency": 0.9,
+          "head_margin_fraction": 0.1
+        }
+      },
+      {
+        "id": "standalone_tank_size",
+        "method": "tank.size",
+        "inputs": {
+          "volume_flow": {
+            "value": 36,
+            "unit": "m3/h"
+          },
+          "storage_time": {
+            "value": 2,
+            "unit": "h"
+          },
+          "working_fraction": 0.8,
+          "height_to_diameter_ratio": 1.2,
+          "tank_count": 1
+        }
+      },
+      {
+        "id": "standalone_thermal_exchanger",
+        "method": "thermal.exchanger",
+        "inputs": {
+          "heat_duty": {
+            "value": 420,
+            "unit": "kW"
+          },
+          "hot_inlet_temperature": {
+            "value": 90,
+            "unit": "degC"
+          },
+          "hot_outlet_temperature": {
+            "value": 60,
+            "unit": "degC"
+          },
+          "cold_inlet_temperature": {
+            "value": 20,
+            "unit": "degC"
+          },
+          "cold_outlet_temperature": {
+            "value": 40,
+            "unit": "degC"
+          },
+          "overall_coefficient": {
+            "value": 500,
+            "unit": "W/(m2*K)"
+          },
+          "flow_arrangement": "countercurrent",
+          "correction_factor": 0.9,
+          "area_margin_fraction": 0.1
+        }
+      },
+      {
+        "id": "standalone_thermal_duty",
+        "method": "thermal.duty",
+        "inputs": {
+          "mass_flow": {
+            "value": 5,
+            "unit": "kg/s"
+          },
+          "heat_capacity": {
+            "value": 4.2,
+            "unit": "kJ/(kg*K)"
+          },
+          "inlet_temperature": {
+            "value": 20,
+            "unit": "degC"
+          },
+          "outlet_temperature": {
+            "value": 40,
+            "unit": "degC"
+          }
+        }
+      },
+      {
+        "id": "standalone_balance_mix",
+        "method": "balance.mix",
+        "inputs": {
+          "streams": [
+            {
+              "name": "원료 1",
+              "mass_flow": {
+                "value": 1000,
+                "unit": "kg/h"
+              },
+              "composition": {
+                "A": 0.8,
+                "B": 0.2
+              }
+            },
+            {
+              "name": "원료 2",
+              "mass_flow": {
+                "value": 500,
+                "unit": "kg/h"
+              },
+              "composition": {
+                "A": 0.1,
+                "B": 0.9
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "standalone_balance_split",
+        "method": "balance.split",
+        "inputs": {
+          "stream": {
+            "mass_flow": 10,
+            "composition": {
+              "A": 1
+            }
+          },
+          "splits": [
+            {
+              "name": "a",
+              "fraction": 0.3
+            },
+            {
+              "name": "b",
+              "fraction": 0.7
+            }
+          ]
+        }
+      },
+      {
+        "id": "standalone_balance_reaction",
+        "method": "balance.reaction",
+        "inputs": {
+          "component_molar_flows": {
+            "H2": 2,
+            "O2": 1
+          },
+          "stoichiometry": {
+            "H2": -2,
+            "O2": -1,
+            "H2O": 2
+          },
+          "molecular_weights": {
+            "H2": 0.002,
+            "O2": 0.032,
+            "H2O": 0.018
+          },
+          "key_reactant": "H2",
+          "conversion": 0.5
+        }
+      },
+      {
+        "id": "standalone_units_convert",
+        "method": "units.convert",
+        "inputs": {
+          "value": 1,
+          "source_unit": "m",
+          "target_unit": "mm"
+        }
+      },
+      {
+        "id": "standalone_thermal_circulation",
+        "method": "thermal.circulation",
+        "inputs": {
+          "mass_flow": 10,
+          "heat_capacity": 4200,
+          "return_temperature": 293.15,
+          "heated_temperature": {
+            "value": 40,
+            "unit": "degC"
+          },
+          "pump_shaft_power": 1000,
+          "pump_electric_power": 1200,
+          "hot_water_mass_flow": 10,
+          "hot_water_heat_capacity": 4200,
+          "hot_water_inlet_temperature": {
+            "value": 90,
+            "unit": "degC"
+          },
+          "cooling_water_heat_capacity": 4200,
+          "cooling_water_inlet_temperature": {
+            "value": 10,
+            "unit": "degC"
+          },
+          "cooling_water_outlet_temperature": {
+            "value": 15,
+            "unit": "degC"
+          },
+          "steam_condensing_temperature": {
+            "value": 120,
+            "unit": "degC"
+          },
+          "assumption_source": "설명용 가정값; 실측 물성·업체 견적 아님"
+        }
+      },
+      {
+        "id": "stage3_thermal_pinch",
+        "method": "thermal.pinch",
+        "inputs": {
+          "minimum_approach": 10,
+          "streams": [
+            {
+              "name": "hot",
+              "inlet_temperature": 400,
+              "outlet_temperature": 300,
+              "heat_capacity_flow_W_K": 100
+            },
+            {
+              "name": "cold",
+              "inlet_temperature": 290,
+              "outlet_temperature": 390,
+              "heat_capacity_flow_W_K": 100
+            }
+          ]
+        }
+      },
+      {
+        "id": "stage3_process_routes",
+        "method": "process.routes",
+        "inputs": {
+          "weights": {
+            "cost": {
+              "weight": 0.5,
+              "direction": "min"
+            },
+            "CO2": {
+              "weight": 0.5,
+              "direction": "min",
+              "limit": 200
+            }
+          },
+          "alternatives": [
+            {
+              "name": "A",
+              "metrics": {
+                "cost": 100,
+                "CO2": 150
+              }
+            },
+            {
+              "name": "B",
+              "metrics": {
+                "cost": 120,
+                "CO2": 100
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "stage3_vessel_preliminary",
+        "method": "vessel.preliminary",
+        "inputs": {
+          "design_pressure_difference": 1000000.0,
+          "inside_diameter": 1,
+          "straight_length": 3,
+          "allowable_stress": 100000000.0,
+          "joint_efficiency": 0.85,
+          "corrosion_allowance": 0.002,
+          "minimum_fabrication_thickness": 0.005,
+          "material_density": 7850,
+          "code_basis": "문헌 예비 내압식; 실제 코드 검토 별도",
+          "code_edition": "Towler/Sinnott 2판 2013; 인증 규격 아님",
+          "stress_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+        }
+      },
+      {
+        "id": "stage3_reactor_ideal",
+        "method": "reactor.ideal",
+        "inputs": {
+          "reactor_type": "CSTR",
+          "inlet_concentration_mol_m3": 100,
+          "rate_constant_SI": 0.1,
+          "reaction_order": 1,
+          "conversion": 0.5,
+          "kinetics_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+          "volume_flow": 0.01,
+          "reaction_enthalpy_J_mol": -10000
+        }
+      },
+      {
+        "id": "stage3_separator_gravity",
+        "method": "separator.gravity",
+        "inputs": {
+          "mode": "vapor_liquid",
+          "continuous_volume_flow": 0.1,
+          "light_density": 2,
+          "heavy_density": 1000,
+          "residence_time": 120,
+          "working_fraction": 0.7,
+          "souders_brown_coefficient": 0.1,
+          "liquid_volume_flow": 0.001
+        }
+      },
+      {
+        "id": "stage3_separation_adsorption",
+        "method": "separation.adsorption",
+        "inputs": {
+          "solute_mass_flow": 0.001,
+          "adsorption_time": 3600,
+          "langmuir_capacity_kg_kg": 0.2,
+          "langmuir_affinity_m3_kg": 1,
+          "feed_concentration_kg_m3": 1,
+          "regeneration_concentration_kg_m3": 0,
+          "bed_utilization": 0.8,
+          "bulk_density": 500,
+          "performance_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+        }
+      },
+      {
+        "id": "stage3_separation_membrane",
+        "method": "separation.membrane",
+        "inputs": {
+          "feed_volume_flow": 0.01,
+          "water_recovery": 0.5,
+          "solute_rejection": 0.9,
+          "feed_concentration_kg_m3": 1,
+          "hydraulic_permeability_m_Pa_s": 1e-10,
+          "pressure_difference": 200000.0,
+          "osmotic_pressure_difference": 100000.0,
+          "performance_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+        }
+      },
+      {
+        "id": "stage3_separation_ion_exchange",
+        "method": "separation.ion_exchange",
+        "inputs": {
+          "volume_flow": 0.001,
+          "ionic_load_eq_m3": 2,
+          "service_time": 3600,
+          "resin_capacity_eq_m3": 1000,
+          "capacity_utilization": 0.8,
+          "regenerant_kg_per_eq": 0.1,
+          "performance_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+        }
+      },
+      {
+        "id": "stage3_separation_crystallization",
+        "method": "separation.crystallization",
+        "inputs": {
+          "feed_mass_flow": 10,
+          "feed_solute_fraction": 0.3,
+          "solubility_kg_per_kg_solvent": 0.2,
+          "solvent_evaporated_fraction": 0,
+          "solubility_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+        }
+      },
+      {
+        "id": "stage3_design_optimize",
+        "method": "design.optimize",
+        "inputs": {
+          "method": "reactor.ideal",
+          "base_inputs": {
+            "reactor_type": "CSTR",
+            "inlet_concentration_mol_m3": 100,
+            "rate_constant_SI": 0.1,
+            "reaction_order": 1,
+            "kinetics_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+            "volume_flow": 0.01
+          },
+          "variable": "conversion",
+          "objective": "active_volume",
+          "direction": "min",
+          "lower": 0.2,
+          "upper": 0.8,
+          "grid_points": 7,
+          "constraints": {
+            "exit_concentration_mol_m3": {
+              "maximum": 60
+            }
+          }
+        }
+      },
+      {
+        "id": "stage3_economics_uncertainty",
+        "method": "economics.uncertainty",
+        "inputs": {
+          "base_inputs": {
+            "currency": "USD",
+            "project_years": 10,
+            "initial_capital": 1000000,
+            "annual_revenue": 400000,
+            "annual_operating_cost": 200000,
+            "discount_rate": 0.08
+          },
+          "samples": 100,
+          "seed": 42,
+          "distributions": {
+            "annual_revenue": {
+              "distribution": "triangular",
+              "minimum": 300000,
+              "mode": 400000,
+              "maximum": 500000
+            }
+          }
+        }
+      },
+      {
+        "id": "stage3_safety_hazop_fmea",
+        "method": "safety.hazop_fmea",
+        "inputs": {
+          "node_tags": [
+            "T-101"
+          ],
+          "reviews": [
+            {
+              "id": "R1",
+              "node": "T-101",
+              "deviation": "고압",
+              "cause": "응축 냉각 상실",
+              "consequence": "용기 과압",
+              "severity": 8,
+              "occurrence": 3,
+              "detection": 4,
+              "safeguards": [
+                "압력 알람"
+              ],
+              "recommendation": "방출 시나리오 전문 검토",
+              "owner": "공정 검토자",
+              "status": "open"
+            }
+          ]
+        }
+      },
+      {
+        "id": "stage3_safety_relief",
+        "method": "safety.relief",
+        "inputs": {
+          "fluid_model": "ideal_gas",
+          "relief_mass_flow": 1,
+          "relieving_absolute_pressure": 300000,
+          "back_absolute_pressure": 100000,
+          "discharge_coefficient": 0.8,
+          "combined_correction": 1,
+          "scenario": "사용자 지정 정상 단상 방출 부하",
+          "code_basis": "일반 단상 오리피스 식; 인증 아님",
+          "code_edition": "교재 2013 예비 모델",
+          "coefficient_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+          "heat_capacity_ratio": 1.4,
+          "molar_mass": 0.02897,
+          "temperature": 300
+        }
+      },
+      {
+        "id": "stage3_environment_inventory",
+        "method": "environment.inventory",
+        "inputs": {
+          "annual_operating_hours": 8000,
+          "boundary": "예시 지정 경계",
+          "inventory_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+          "streams": [
+            {
+              "tag": "product",
+              "mass_flow": 1,
+              "disposition": {
+                "product": 0.9,
+                "air": 0,
+                "wastewater": 0.1,
+                "solid": 0,
+                "recycle": 0
+              },
+              "pollutant_mass_fractions": {
+                "methanol": 0.01
+              }
+            }
+          ],
+          "activities": [
+            {
+              "name": "purchased electricity",
+              "scope": "scope2",
+              "annual_quantity": 1000,
+              "activity_unit": "kWh",
+              "kg_CO2e_per_unit": 0.4,
+              "factor_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+            }
+          ],
+          "water_withdrawal_flow": 0.001,
+          "water_consumption_fraction": 0.5
+        }
+      },
+      {
+        "id": "stage3_layout_review",
+        "method": "layout.review",
+        "inputs": {
+          "equipment": [
+            {
+              "tag": "A",
+              "x": 0,
+              "y": 0,
+              "footprint_radius": 1
+            },
+            {
+              "tag": "B",
+              "x": 10,
+              "y": 0,
+              "footprint_radius": 1
+            }
+          ],
+          "connections": [
+            {
+              "from": "A",
+              "to": "B",
+              "required_clearance": 5,
+              "clearance_basis": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+            }
+          ]
+        }
+      },
+      {
+        "id": "stage3_properties_interpolate",
+        "method": "properties.interpolate",
+        "inputs": {
+          "temperature": 310,
+          "property_unit": "kg/m3",
+          "source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+          "points": [
+            {
+              "temperature": 300,
+              "value": 1000
+            },
+            {
+              "temperature": 320,
+              "value": 980
+            }
+          ]
+        }
+      },
+      {
+        "id": "stage3_pump_operating_point",
+        "method": "pump.operating_point",
+        "inputs": {
+          "static_head": 10,
+          "system_resistance_s2_m5": 100000,
+          "density": 1000,
+          "pump_efficiency": 0.8,
+          "curve_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+          "curve": [
+            {
+              "volume_flow": 0,
+              "head": 30
+            },
+            {
+              "volume_flow": 0.02,
+              "head": 10
+            }
+          ]
+        }
+      },
+      {
+        "id": "stage3_utilities_inventory",
+        "method": "utilities.inventory",
+        "inputs": {
+          "annual_operating_hours": 8000,
+          "consumers": [
+            {
+              "tag": "P1",
+              "utility": "electricity",
+              "dimension": "power",
+              "demand": {
+                "value": 1,
+                "unit": "kW"
+              }
+            },
+            {
+              "tag": "N1",
+              "utility": "nitrogen",
+              "dimension": "mass_flow",
+              "demand": 0.01
+            }
+          ]
+        }
+      },
+      {
+        "id": "stage3_hydraulics_economic",
+        "method": "hydraulics.economic",
+        "inputs": {
+          "hydraulic_inputs": {
+            "volume_flow": 0.001,
+            "density": 1000,
+            "viscosity": 0.001,
+            "length": 100,
+            "roughness": 1e-05
+          },
+          "currency": "USD",
+          "pump_efficiency": 0.8,
+          "electricity_price_per_kWh": {
+            "value": 0.1,
+            "unit": "USD/kWh"
+          },
+          "annual_operating_hours": 8000,
+          "annual_capital_charge_fraction": 0.1,
+          "cost_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+          "candidates": [
+            {
+              "name": "50 mm",
+              "diameter": 0.05,
+              "installed_cost": 10000
+            },
+            {
+              "name": "80 mm",
+              "diameter": 0.08,
+              "installed_cost": 15000
+            }
+          ]
+        }
+      },
+      {
+        "id": "stage3_assessment_process",
+        "method": "assessment.process",
+        "inputs": {
+          "process_metrics": {
+            "feed_mass": {
+              "value": 1.3838832,
+              "unit": "kg/s"
+            },
+            "feed_temperature": {
+              "value": 293.15,
+              "unit": "K"
+            },
+            "feed_pressure": {
+              "value": 101325.0,
+              "unit": "Pa"
+            },
+            "feed_enthalpy": {
+              "value": -1829.7033412351411,
+              "unit": "kJ/kg"
+            },
+            "feed_methanol_mass_fraction": {
+              "value": 0.5001196632779414,
+              "unit": "1"
+            },
+            "feed_water_mass_fraction": {
+              "value": 0.4998803367220586,
+              "unit": "1"
+            },
+            "pumped_mass": {
+              "value": 1.3838832,
+              "unit": "kg/s"
+            },
+            "pumped_temperature": {
+              "value": 293.1699670003287,
+              "unit": "K"
+            },
+            "pumped_pressure": {
+              "value": 301325.0,
+              "unit": "Pa"
+            },
+            "pumped_enthalpy": {
+              "value": -1829.4112559390717,
+              "unit": "kJ/kg"
+            },
+            "pumped_methanol_mass_fraction": {
+              "value": 0.5001196632779414,
+              "unit": "1"
+            },
+            "pumped_water_mass_fraction": {
+              "value": 0.4998803367220586,
+              "unit": "1"
+            },
+            "heated_mass": {
+              "value": 1.3838832,
+              "unit": "kg/s"
+            },
+            "heated_temperature": {
+              "value": 319.42640660747713,
+              "unit": "K"
+            },
+            "heated_pressure": {
+              "value": 281325.0,
+              "unit": "Pa"
+            },
+            "heated_enthalpy": {
+              "value": -1731.8989766316238,
+              "unit": "kJ/kg"
+            },
+            "heated_methanol_mass_fraction": {
+              "value": 0.5001196632779414,
+              "unit": "1"
+            },
+            "heated_water_mass_fraction": {
+              "value": 0.4998803367220586,
+              "unit": "1"
+            },
+            "column_feed_mass": {
+              "value": 1.3838832,
+              "unit": "kg/s"
+            },
+            "column_feed_temperature": {
+              "value": 319.4795128904956,
+              "unit": "K"
+            },
+            "column_feed_pressure": {
+              "value": 101325.0,
+              "unit": "Pa"
+            },
+            "column_feed_enthalpy": {
+              "value": -1731.8989394475432,
+              "unit": "kJ/kg"
+            },
+            "column_feed_methanol_mass_fraction": {
+              "value": 0.5001196632779414,
+              "unit": "1"
+            },
+            "column_feed_water_mass_fraction": {
+              "value": 0.4998803367220586,
+              "unit": "1"
+            },
+            "distillate_mass": {
+              "value": 0.7106573503632283,
+              "unit": "kg/s"
+            },
+            "distillate_temperature": {
+              "value": 339.8738838298527,
+              "unit": "K"
+            },
+            "distillate_pressure": {
+              "value": 101325.0,
+              "unit": "Pa"
+            },
+            "distillate_enthalpy": {
+              "value": -1117.2827787155925,
+              "unit": "kJ/kg"
+            },
+            "distillate_methanol_mass_fraction": {
+              "value": 0.9378332377048909,
+              "unit": "1"
+            },
+            "distillate_water_mass_fraction": {
+              "value": 0.06216676229510909,
+              "unit": "1"
+            },
+            "flash_feed_mass": {
+              "value": 0.7106573503632283,
+              "unit": "kg/s"
+            },
+            "flash_feed_temperature": {
+              "value": 330.710626368568,
+              "unit": "K"
+            },
+            "flash_feed_pressure": {
+              "value": 70000.0,
+              "unit": "Pa"
+            },
+            "flash_feed_enthalpy": {
+              "value": -1117.2827785628429,
+              "unit": "kJ/kg"
+            },
+            "flash_feed_methanol_mass_fraction": {
+              "value": 0.9378332377048909,
+              "unit": "1"
+            },
+            "flash_feed_water_mass_fraction": {
+              "value": 0.06216676229510909,
+              "unit": "1"
+            },
+            "gas_mass": {
+              "value": 0.020426691452446737,
+              "unit": "kg/s"
+            },
+            "gas_temperature": {
+              "value": 330.710626368568,
+              "unit": "K"
+            },
+            "gas_pressure": {
+              "value": 70000.0,
+              "unit": "Pa"
+            },
+            "gas_enthalpy": {
+              "value": 46.671510831617,
+              "unit": "kJ/kg"
+            },
+            "gas_methanol_mass_fraction": {
+              "value": 0.9843964489437684,
+              "unit": "1"
+            },
+            "gas_water_mass_fraction": {
+              "value": 0.01560355105623159,
+              "unit": "1"
+            },
+            "liquid_mass": {
+              "value": 0.6902306588994397,
+              "unit": "kg/s"
+            },
+            "liquid_temperature": {
+              "value": 330.710626368568,
+              "unit": "K"
+            },
+            "liquid_pressure": {
+              "value": 70000.0,
+              "unit": "Pa"
+            },
+            "liquid_enthalpy": {
+              "value": -1151.7288507963228,
+              "unit": "kJ/kg"
+            },
+            "liquid_methanol_mass_fraction": {
+              "value": 0.9364552456495976,
+              "unit": "1"
+            },
+            "liquid_water_mass_fraction": {
+              "value": 0.06354475435040237,
+              "unit": "1"
+            },
+            "bottoms_mass": {
+              "value": 0.6732268957428085,
+              "unit": "kg/s"
+            },
+            "bottoms_temperature": {
+              "value": 371.65525532191174,
+              "unit": "K"
+            },
+            "bottoms_pressure": {
+              "value": 101325.0,
+              "unit": "Pa"
+            },
+            "bottoms_enthalpy": {
+              "value": -2081.499268318897,
+              "unit": "kJ/kg"
+            },
+            "bottoms_methanol_mass_fraction": {
+              "value": 0.03807261118878612,
+              "unit": "1"
+            },
+            "bottoms_water_mass_fraction": {
+              "value": 0.9619273888112139,
+              "unit": "1"
+            },
+            "hot_in_mass": {
+              "value": 2.0,
+              "unit": "kg/s"
+            },
+            "hot_in_temperature": {
+              "value": 368.15,
+              "unit": "K"
+            },
+            "hot_in_pressure": {
+              "value": 300000.0,
+              "unit": "Pa"
+            },
+            "hot_in_enthalpy": {
+              "value": -2142.823991983974,
+              "unit": "kJ/kg"
+            },
+            "hot_out_mass": {
+              "value": 2.0,
+              "unit": "kg/s"
+            },
+            "hot_out_temperature": {
+              "value": 352.7677340571156,
+              "unit": "K"
+            },
+            "hot_out_pressure": {
+              "value": 290000.0,
+              "unit": "Pa"
+            },
+            "hot_out_enthalpy": {
+              "value": -2210.296802705594,
+              "unit": "kJ/kg"
+            },
+            "shaft_power": {
+              "value": 0.4042109395812837,
+              "unit": "kW"
+            },
+            "heat_duty": {
+              "value": 134.9456214428584,
+              "unit": "kW"
+            },
+            "engine_area": {
+              "value": 5.0,
+              "unit": "m2"
+            },
+            "reboiler_raw": {
+              "value": -2729.6217947077225,
+              "unit": "kW"
+            },
+            "condenser_raw": {
+              "value": 2528.205228978433,
+              "unit": "kW"
+            },
+            "stage_count": {
+              "value": 8.0,
+              "unit": "1"
+            },
+            "methanol_purity": {
+              "value": 0.8945334882210616,
+              "unit": "1"
+            },
+            "gas_methanol_purity": {
+              "value": 0.9725802062188924,
+              "unit": "1"
+            },
+            "liquid_methanol_purity": {
+              "value": 0.8923059262391173,
+              "unit": "1"
+            },
+            "reboiler_duty": {
+              "value": 2729.6217947077225,
+              "unit": "kW"
+            },
+            "condenser_duty": {
+              "value": 2528.205228978433,
+              "unit": "kW"
+            },
+            "electric_power": {
+              "value": 0.4491232662014263,
+              "unit": "kW"
+            },
+            "hot_water_duty": {
+              "value": 134945.6,
+              "unit": "W"
+            }
+          },
+          "basis": {
+            "currency": "USD",
+            "annual_operating_hours": 8000,
+            "project_years": 10,
+            "discount_rate": 0.08,
+            "tax_rate": 0.2,
+            "cost_and_factor_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+            "basis_date": "2026-11-04",
+            "steam_specific_energy": {
+              "value": 2100,
+              "unit": "kJ/kg"
+            },
+            "cooling_water_heat_capacity": 4200,
+            "cooling_water_temperature_rise": 10,
+            "auxiliary_electric_power": {
+              "value": 5,
+              "unit": "kW"
+            },
+            "cooling_water_makeup_fraction": 0.02,
+            "water_density": 1000,
+            "water_consumption_fraction": 0.5,
+            "steam_price_per_kg": {
+              "value": 0.025,
+              "unit": "USD/kg"
+            },
+            "electricity_price_per_kWh": {
+              "value": 0.12,
+              "unit": "USD/kWh"
+            },
+            "hot_water_price_per_GJ": {
+              "value": 10,
+              "unit": "USD/GJ"
+            },
+            "makeup_water_price_per_m3": {
+              "value": 1,
+              "unit": "USD/m3"
+            },
+            "feed_price_per_kg": {
+              "value": 0.2,
+              "unit": "USD/kg"
+            },
+            "waste_treatment_price_per_kg": {
+              "value": 0.03,
+              "unit": "USD/kg"
+            },
+            "annual_fixed_operating_cost": {
+              "value": 100000,
+              "unit": "USD/year"
+            },
+            "working_capital": 100000,
+            "installed_cost_factor": 3,
+            "contingency_fraction": 0.15,
+            "carbon_price_per_tonne": {
+              "value": 30,
+              "unit": "USD/tCO2e"
+            },
+            "equipment_costs": [
+              {
+                "tag": "P-101",
+                "capacity_metric": "shaft_power",
+                "capacity_dimension": "power",
+                "reference_capacity": {
+                  "value": 1000,
+                  "unit": "W"
+                },
+                "reference_cost": 5000,
+                "scaling_exponent": 0.6,
+                "quote_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+              },
+              {
+                "tag": "E-101",
+                "capacity_metric": "engine_area",
+                "capacity_dimension": "area",
+                "reference_capacity": {
+                  "value": 5,
+                  "unit": "m2"
+                },
+                "reference_cost": 15000,
+                "scaling_exponent": 0.6,
+                "quote_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+              },
+              {
+                "tag": "T-101",
+                "capacity_metric": "feed_mass",
+                "capacity_dimension": "mass_flow",
+                "reference_capacity": {
+                  "value": 1.3838832,
+                  "unit": "kg/s"
+                },
+                "reference_cost": 200000,
+                "scaling_exponent": 0.6,
+                "quote_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+              },
+              {
+                "tag": "S-101",
+                "capacity_metric": "distillate_mass",
+                "capacity_dimension": "mass_flow",
+                "reference_capacity": {
+                  "value": 0.71,
+                  "unit": "kg/s"
+                },
+                "reference_cost": 20000,
+                "scaling_exponent": 0.6,
+                "quote_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+              }
+            ],
+            "stream_disposition": {
+              "GAS": {
+                "product": 1,
+                "air": 0,
+                "wastewater": 0,
+                "solid": 0,
+                "recycle": 0
+              },
+              "LIQUID": {
+                "product": 1,
+                "air": 0,
+                "wastewater": 0,
+                "solid": 0,
+                "recycle": 0
+              },
+              "BOTTOMS": {
+                "product": 0,
+                "air": 0,
+                "wastewater": 1,
+                "solid": 0,
+                "recycle": 0
+              }
+            },
+            "product_price_per_kg": {
+              "GAS": {
+                "value": 0.7,
+                "unit": "USD/kg"
+              },
+              "LIQUID": {
+                "value": 0.6,
+                "unit": "USD/kg"
+              },
+              "BOTTOMS": {
+                "value": 0,
+                "unit": "USD/kg"
+              }
+            },
+            "minimum_methanol_mass_fraction": {
+              "GAS": 0,
+              "LIQUID": 0,
+              "BOTTOMS": 0
+            },
+            "emission_factors": {
+              "electricity": {
+                "value": 0.4,
+                "unit": "kgCO2e/kWh",
+                "source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+              },
+              "steam": {
+                "value": 0.15,
+                "unit": "kgCO2e/kg",
+                "source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+              },
+              "hot_water": {
+                "value": 60,
+                "unit": "kgCO2e/GJ",
+                "source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+              }
+            },
+            "additional_emission_activities": []
+          },
+          "process_source": "가정 예제; 계약 fixture 기반 공정량, 현장 데이터 아님"
+        }
+      },
+      {
+        "id": "stage3_balance_recycle",
+        "method": "balance.recycle",
+        "inputs": {
+          "fresh_reactant_flow": 100,
+          "single_pass_conversion": 0.5,
+          "unreacted_recovery": 0.9,
+          "purge_fraction": 0.1
+        }
+      },
+      {
+        "id": "stage3_environment_treatment",
+        "method": "environment.treatment",
+        "inputs": {
+          "annual_operating_hours": 8000,
+          "inlet_pollutant_mass_flows": {
+            "VOC": {
+              "value": 0.1,
+              "unit": "kg/s"
+            }
+          },
+          "performance_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+          "stages": [
+            {
+              "name": "capture",
+              "removal_fractions": {
+                "VOC": 0.9
+              },
+              "electric_power": 1000,
+              "coefficient_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+            },
+            {
+              "name": "polish",
+              "removal_fractions": {
+                "VOC": 0.5
+              },
+              "electric_power": 500,
+              "coefficient_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+            }
+          ]
+        }
+      },
+      {
+        "id": "stage3_environment_receiving_water",
+        "method": "environment.receiving_water",
+        "inputs": {
+          "receiving_volume_flow": 9,
+          "effluent_volume_flow": 1,
+          "receiving_temperature": 293.15,
+          "effluent_temperature": 313.15,
+          "density": 1000,
+          "heat_capacity": 4200,
+          "mixing_basis": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+          "receiving_concentrations_kg_m3": {
+            "A": 0.001
+          },
+          "effluent_concentrations_kg_m3": {
+            "A": 0.011
+          }
+        }
+      },
+      {
+        "id": "stage3_environment_noise",
+        "method": "environment.noise",
+        "inputs": {
+          "acoustic_basis": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+          "sources": [
+            {
+              "name": "P1",
+              "sound_power_dBA": 90,
+              "distance": 10,
+              "directivity_factor": 1,
+              "additional_attenuation_dB": 0
+            },
+            {
+              "name": "P2",
+              "sound_power_dBA": 90,
+              "distance": 10,
+              "directivity_factor": 1,
+              "additional_attenuation_dB": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "stage3_environment_impacts",
+        "method": "environment.impacts",
+        "inputs": {
+          "inventory": {
+            "CO2": {
+              "value": 100,
+              "unit": "kg/year"
+            },
+            "CH4": {
+              "value": 2,
+              "unit": "kg/year"
+            }
+          },
+          "characterization_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+          "characterization_factors": [
+            {
+              "flow": "CO2",
+              "category": "GWP_example",
+              "inventory_unit": "kg/year",
+              "impact_unit": "kgCO2e/year",
+              "factor": 1
+            },
+            {
+              "flow": "CH4",
+              "category": "GWP_example",
+              "inventory_unit": "kg/year",
+              "impact_unit": "kgCO2e/year",
+              "factor": 25
+            }
+          ]
+        }
+      },
+      {
+        "id": "stage4_thermal_pinch_segmented",
+        "method": "thermal.pinch_segmented",
+        "inputs": {
+          "minimum_approach": 10,
+          "streams": [
+            {
+              "name": "hot",
+              "kind": "hot",
+              "data_source": "고도화 검증용 가정값. 실측 속도상수·열전달·시장 분포·상관 자료 아님.",
+              "segments": [
+                {
+                  "inlet_temperature": 400,
+                  "outlet_temperature": 350,
+                  "heat_capacity_flow_W_K": 100
+                },
+                {
+                  "inlet_temperature": 350,
+                  "outlet_temperature": 300,
+                  "heat_capacity_flow_W_K": 200
+                }
+              ],
+              "latent_loads": [
+                {
+                  "temperature": 350,
+                  "heat_duty": 1000
+                }
+              ]
+            },
+            {
+              "name": "cold",
+              "kind": "cold",
+              "data_source": "고도화 검증용 가정값. 실측 속도상수·열전달·시장 분포·상관 자료 아님.",
+              "segments": [
+                {
+                  "inlet_temperature": 290,
+                  "outlet_temperature": 340,
+                  "heat_capacity_flow_W_K": 200
+                },
+                {
+                  "inlet_temperature": 340,
+                  "outlet_temperature": 390,
+                  "heat_capacity_flow_W_K": 100
+                }
+              ],
+              "latent_loads": [
+                {
+                  "temperature": 340,
+                  "heat_duty": 1000
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "stage4_thermal_exchanger_rating",
+        "method": "thermal.exchanger_rating",
+        "inputs": {
+          "arrangement": "countercurrent",
+          "hot_inlet_temperature": 400,
+          "cold_inlet_temperature": 300,
+          "hot_mass_flow": 1,
+          "cold_mass_flow": 1,
+          "hot_heat_capacity": 1000,
+          "cold_heat_capacity": 1000,
+          "clean_overall_coefficient": 100,
+          "total_fouling_resistance_m2_K_W": 0.001,
+          "area": 10,
+          "coefficient_source": "고도화 검증용 가정값. 실측 속도상수·열전달·시장 분포·상관 자료 아님."
+        }
+      },
+      {
+        "id": "stage4_reactor_nonisothermal",
+        "method": "reactor.nonisothermal",
+        "inputs": {
+          "reactor_type": "PFR",
+          "inlet_concentration_mol_m3": 100,
+          "inlet_temperature": 300,
+          "reference_temperature": 300,
+          "reference_rate_constant_SI": 0.1,
+          "activation_energy_J_mol": 50000,
+          "reaction_order": 1,
+          "reaction_enthalpy_J_mol": -10000,
+          "volumetric_heat_capacity_J_m3_K": 4000000,
+          "volumetric_heat_transfer_W_m3_K": 1000,
+          "coolant_temperature": 290,
+          "kinetics_and_heat_transfer_source": "고도화 검증용 가정값. 실측 속도상수·열전달·시장 분포·상관 자료 아님.",
+          "minimum_valid_temperature": 280,
+          "maximum_valid_temperature": 360,
+          "active_volume": 0.1,
+          "volume_flow": 0.01
+        }
+      },
+      {
+        "id": "stage4_design_multivariable",
+        "method": "design.multivariable",
+        "inputs": {
+          "method": "thermal.exchanger_rating",
+          "base_inputs": {
+            "arrangement": "countercurrent",
+            "hot_inlet_temperature": 400,
+            "cold_inlet_temperature": 300,
+            "hot_mass_flow": 1,
+            "cold_mass_flow": 1,
+            "hot_heat_capacity": 1000,
+            "cold_heat_capacity": 1000,
+            "clean_overall_coefficient": 100,
+            "total_fouling_resistance_m2_K_W": 0.001,
+            "area": 10,
+            "coefficient_source": "고도화 검증용 가정값. 실측 속도상수·열전달·시장 분포·상관 자료 아님."
+          },
+          "variables": {
+            "area": [
+              5,
+              10,
+              15
+            ],
+            "total_fouling_resistance_m2_K_W": [
+              0,
+              0.001,
+              0.002
+            ]
+          },
+          "objective": "heat_duty",
+          "direction": "max",
+          "constraints": {
+            "cold_outlet_temperature": {
+              "maximum": 360
+            }
+          }
+        }
+      },
+      {
+        "id": "stage4_assessment_risk",
+        "method": "assessment.risk",
+        "inputs": {
+          "process_metrics": {
+            "feed_mass": {
+              "value": 1.3838832,
+              "unit": "kg/s"
+            },
+            "feed_temperature": {
+              "value": 293.15,
+              "unit": "K"
+            },
+            "feed_pressure": {
+              "value": 101325.0,
+              "unit": "Pa"
+            },
+            "feed_enthalpy": {
+              "value": -1829.7033412351411,
+              "unit": "kJ/kg"
+            },
+            "feed_methanol_mass_fraction": {
+              "value": 0.5001196632779414,
+              "unit": "1"
+            },
+            "feed_water_mass_fraction": {
+              "value": 0.4998803367220586,
+              "unit": "1"
+            },
+            "pumped_mass": {
+              "value": 1.3838832,
+              "unit": "kg/s"
+            },
+            "pumped_temperature": {
+              "value": 293.1699670003287,
+              "unit": "K"
+            },
+            "pumped_pressure": {
+              "value": 301325.0,
+              "unit": "Pa"
+            },
+            "pumped_enthalpy": {
+              "value": -1829.4112559390717,
+              "unit": "kJ/kg"
+            },
+            "pumped_methanol_mass_fraction": {
+              "value": 0.5001196632779414,
+              "unit": "1"
+            },
+            "pumped_water_mass_fraction": {
+              "value": 0.4998803367220586,
+              "unit": "1"
+            },
+            "heated_mass": {
+              "value": 1.3838832,
+              "unit": "kg/s"
+            },
+            "heated_temperature": {
+              "value": 319.42640660747713,
+              "unit": "K"
+            },
+            "heated_pressure": {
+              "value": 281325.0,
+              "unit": "Pa"
+            },
+            "heated_enthalpy": {
+              "value": -1731.8989766316238,
+              "unit": "kJ/kg"
+            },
+            "heated_methanol_mass_fraction": {
+              "value": 0.5001196632779414,
+              "unit": "1"
+            },
+            "heated_water_mass_fraction": {
+              "value": 0.4998803367220586,
+              "unit": "1"
+            },
+            "column_feed_mass": {
+              "value": 1.3838832,
+              "unit": "kg/s"
+            },
+            "column_feed_temperature": {
+              "value": 319.4795128904956,
+              "unit": "K"
+            },
+            "column_feed_pressure": {
+              "value": 101325.0,
+              "unit": "Pa"
+            },
+            "column_feed_enthalpy": {
+              "value": -1731.8989394475432,
+              "unit": "kJ/kg"
+            },
+            "column_feed_methanol_mass_fraction": {
+              "value": 0.5001196632779414,
+              "unit": "1"
+            },
+            "column_feed_water_mass_fraction": {
+              "value": 0.4998803367220586,
+              "unit": "1"
+            },
+            "distillate_mass": {
+              "value": 0.7106573503632283,
+              "unit": "kg/s"
+            },
+            "distillate_temperature": {
+              "value": 339.8738838298527,
+              "unit": "K"
+            },
+            "distillate_pressure": {
+              "value": 101325.0,
+              "unit": "Pa"
+            },
+            "distillate_enthalpy": {
+              "value": -1117.2827787155925,
+              "unit": "kJ/kg"
+            },
+            "distillate_methanol_mass_fraction": {
+              "value": 0.9378332377048909,
+              "unit": "1"
+            },
+            "distillate_water_mass_fraction": {
+              "value": 0.06216676229510909,
+              "unit": "1"
+            },
+            "flash_feed_mass": {
+              "value": 0.7106573503632283,
+              "unit": "kg/s"
+            },
+            "flash_feed_temperature": {
+              "value": 330.710626368568,
+              "unit": "K"
+            },
+            "flash_feed_pressure": {
+              "value": 70000.0,
+              "unit": "Pa"
+            },
+            "flash_feed_enthalpy": {
+              "value": -1117.2827785628429,
+              "unit": "kJ/kg"
+            },
+            "flash_feed_methanol_mass_fraction": {
+              "value": 0.9378332377048909,
+              "unit": "1"
+            },
+            "flash_feed_water_mass_fraction": {
+              "value": 0.06216676229510909,
+              "unit": "1"
+            },
+            "gas_mass": {
+              "value": 0.020426691452446737,
+              "unit": "kg/s"
+            },
+            "gas_temperature": {
+              "value": 330.710626368568,
+              "unit": "K"
+            },
+            "gas_pressure": {
+              "value": 70000.0,
+              "unit": "Pa"
+            },
+            "gas_enthalpy": {
+              "value": 46.671510831617,
+              "unit": "kJ/kg"
+            },
+            "gas_methanol_mass_fraction": {
+              "value": 0.9843964489437684,
+              "unit": "1"
+            },
+            "gas_water_mass_fraction": {
+              "value": 0.01560355105623159,
+              "unit": "1"
+            },
+            "liquid_mass": {
+              "value": 0.6902306588994397,
+              "unit": "kg/s"
+            },
+            "liquid_temperature": {
+              "value": 330.710626368568,
+              "unit": "K"
+            },
+            "liquid_pressure": {
+              "value": 70000.0,
+              "unit": "Pa"
+            },
+            "liquid_enthalpy": {
+              "value": -1151.7288507963228,
+              "unit": "kJ/kg"
+            },
+            "liquid_methanol_mass_fraction": {
+              "value": 0.9364552456495976,
+              "unit": "1"
+            },
+            "liquid_water_mass_fraction": {
+              "value": 0.06354475435040237,
+              "unit": "1"
+            },
+            "bottoms_mass": {
+              "value": 0.6732268957428085,
+              "unit": "kg/s"
+            },
+            "bottoms_temperature": {
+              "value": 371.65525532191174,
+              "unit": "K"
+            },
+            "bottoms_pressure": {
+              "value": 101325.0,
+              "unit": "Pa"
+            },
+            "bottoms_enthalpy": {
+              "value": -2081.499268318897,
+              "unit": "kJ/kg"
+            },
+            "bottoms_methanol_mass_fraction": {
+              "value": 0.03807261118878612,
+              "unit": "1"
+            },
+            "bottoms_water_mass_fraction": {
+              "value": 0.9619273888112139,
+              "unit": "1"
+            },
+            "hot_in_mass": {
+              "value": 2.0,
+              "unit": "kg/s"
+            },
+            "hot_in_temperature": {
+              "value": 368.15,
+              "unit": "K"
+            },
+            "hot_in_pressure": {
+              "value": 300000.0,
+              "unit": "Pa"
+            },
+            "hot_in_enthalpy": {
+              "value": -2142.823991983974,
+              "unit": "kJ/kg"
+            },
+            "hot_out_mass": {
+              "value": 2.0,
+              "unit": "kg/s"
+            },
+            "hot_out_temperature": {
+              "value": 352.7677340571156,
+              "unit": "K"
+            },
+            "hot_out_pressure": {
+              "value": 290000.0,
+              "unit": "Pa"
+            },
+            "hot_out_enthalpy": {
+              "value": -2210.296802705594,
+              "unit": "kJ/kg"
+            },
+            "shaft_power": {
+              "value": 0.4042109395812837,
+              "unit": "kW"
+            },
+            "heat_duty": {
+              "value": 134.9456214428584,
+              "unit": "kW"
+            },
+            "engine_area": {
+              "value": 5.0,
+              "unit": "m2"
+            },
+            "reboiler_raw": {
+              "value": -2729.6217947077225,
+              "unit": "kW"
+            },
+            "condenser_raw": {
+              "value": 2528.205228978433,
+              "unit": "kW"
+            },
+            "stage_count": {
+              "value": 8.0,
+              "unit": "1"
+            },
+            "methanol_purity": {
+              "value": 0.8945334882210616,
+              "unit": "1"
+            },
+            "gas_methanol_purity": {
+              "value": 0.9725802062188924,
+              "unit": "1"
+            },
+            "liquid_methanol_purity": {
+              "value": 0.8923059262391173,
+              "unit": "1"
+            },
+            "reboiler_duty": {
+              "value": 2729.6217947077225,
+              "unit": "kW"
+            },
+            "condenser_duty": {
+              "value": 2528.205228978433,
+              "unit": "kW"
+            },
+            "electric_power": {
+              "value": 0.4491232662014263,
+              "unit": "kW"
+            },
+            "hot_water_duty": {
+              "value": 134945.6,
+              "unit": "W"
+            }
+          },
+          "basis": {
+            "currency": "USD",
+            "annual_operating_hours": 8000,
+            "project_years": 10,
+            "discount_rate": 0.08,
+            "tax_rate": 0.2,
+            "cost_and_factor_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+            "basis_date": "2026-11-04",
+            "steam_specific_energy": {
+              "value": 2100,
+              "unit": "kJ/kg"
+            },
+            "cooling_water_heat_capacity": 4200,
+            "cooling_water_temperature_rise": 10,
+            "auxiliary_electric_power": {
+              "value": 5,
+              "unit": "kW"
+            },
+            "cooling_water_makeup_fraction": 0.02,
+            "water_density": 1000,
+            "water_consumption_fraction": 0.5,
+            "steam_price_per_kg": {
+              "value": 0.025,
+              "unit": "USD/kg"
+            },
+            "electricity_price_per_kWh": {
+              "value": 0.12,
+              "unit": "USD/kWh"
+            },
+            "hot_water_price_per_GJ": {
+              "value": 10,
+              "unit": "USD/GJ"
+            },
+            "makeup_water_price_per_m3": {
+              "value": 1,
+              "unit": "USD/m3"
+            },
+            "feed_price_per_kg": {
+              "value": 0.2,
+              "unit": "USD/kg"
+            },
+            "waste_treatment_price_per_kg": {
+              "value": 0.03,
+              "unit": "USD/kg"
+            },
+            "annual_fixed_operating_cost": {
+              "value": 100000,
+              "unit": "USD/year"
+            },
+            "working_capital": 100000,
+            "installed_cost_factor": 3,
+            "contingency_fraction": 0.15,
+            "carbon_price_per_tonne": {
+              "value": 30,
+              "unit": "USD/tCO2e"
+            },
+            "equipment_costs": [
+              {
+                "tag": "P-101",
+                "capacity_metric": "shaft_power",
+                "capacity_dimension": "power",
+                "reference_capacity": {
+                  "value": 1000,
+                  "unit": "W"
+                },
+                "reference_cost": 5000,
+                "scaling_exponent": 0.6,
+                "quote_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+              },
+              {
+                "tag": "E-101",
+                "capacity_metric": "engine_area",
+                "capacity_dimension": "area",
+                "reference_capacity": {
+                  "value": 5,
+                  "unit": "m2"
+                },
+                "reference_cost": 15000,
+                "scaling_exponent": 0.6,
+                "quote_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+              },
+              {
+                "tag": "T-101",
+                "capacity_metric": "feed_mass",
+                "capacity_dimension": "mass_flow",
+                "reference_capacity": {
+                  "value": 1.3838832,
+                  "unit": "kg/s"
+                },
+                "reference_cost": 200000,
+                "scaling_exponent": 0.6,
+                "quote_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+              },
+              {
+                "tag": "S-101",
+                "capacity_metric": "distillate_mass",
+                "capacity_dimension": "mass_flow",
+                "reference_capacity": {
+                  "value": 0.71,
+                  "unit": "kg/s"
+                },
+                "reference_cost": 20000,
+                "scaling_exponent": 0.6,
+                "quote_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+              }
+            ],
+            "stream_disposition": {
+              "GAS": {
+                "product": 1,
+                "air": 0,
+                "wastewater": 0,
+                "solid": 0,
+                "recycle": 0
+              },
+              "LIQUID": {
+                "product": 1,
+                "air": 0,
+                "wastewater": 0,
+                "solid": 0,
+                "recycle": 0
+              },
+              "BOTTOMS": {
+                "product": 0,
+                "air": 0,
+                "wastewater": 1,
+                "solid": 0,
+                "recycle": 0
+              }
+            },
+            "product_price_per_kg": {
+              "GAS": {
+                "value": 0.7,
+                "unit": "USD/kg"
+              },
+              "LIQUID": {
+                "value": 0.6,
+                "unit": "USD/kg"
+              },
+              "BOTTOMS": {
+                "value": 0,
+                "unit": "USD/kg"
+              }
+            },
+            "minimum_methanol_mass_fraction": {
+              "GAS": 0,
+              "LIQUID": 0,
+              "BOTTOMS": 0
+            },
+            "emission_factors": {
+              "electricity": {
+                "value": 0.4,
+                "unit": "kgCO2e/kWh",
+                "source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+              },
+              "steam": {
+                "value": 0.15,
+                "unit": "kgCO2e/kg",
+                "source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+              },
+              "hot_water": {
+                "value": 60,
+                "unit": "kgCO2e/GJ",
+                "source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+              }
+            },
+            "additional_emission_activities": []
+          },
+          "process_source": "가정 공정량; 실제 스냅샷 평가는 별도 DB 연결",
+          "distributions": {
+            "feed_price_per_kg.value": {
+              "distribution": "uniform",
+              "minimum": 0.18,
+              "maximum": 0.22
+            },
+            "steam_price_per_kg.value": {
+              "distribution": "triangular",
+              "minimum": 0.02,
+              "mode": 0.025,
+              "maximum": 0.03
+            },
+            "emission_factors.steam.value": {
+              "distribution": "uniform",
+              "minimum": 0.12,
+              "maximum": 0.18
+            }
+          },
+          "latent_correlation": [
+            [
+              1,
+              0.5,
+              0
+            ],
+            [
+              0.5,
+              1,
+              0.3
+            ],
+            [
+              0,
+              0.3,
+              1
+            ]
+          ],
+          "samples": 40,
+          "seed": 42,
+          "uncertainty_source": "고도화 검증용 가정값. 실측 속도상수·열전달·시장 분포·상관 자료 아님."
+        }
+      }
+    ],
+    "parameters": {},
+    "outputs": {
+      "npv": {
+        "$ref": "economics_project#/values/npv"
+      },
+      "vapor_fraction": {
+        "$ref": "phase_flash#/values/vapor_fraction"
+      }
+    }
+  }
+}

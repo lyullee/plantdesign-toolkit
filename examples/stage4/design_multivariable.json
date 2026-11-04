@@ -1,0 +1,35 @@
+{
+  "method": "thermal.exchanger_rating",
+  "base_inputs": {
+    "arrangement": "countercurrent",
+    "hot_inlet_temperature": 400,
+    "cold_inlet_temperature": 300,
+    "hot_mass_flow": 1,
+    "cold_mass_flow": 1,
+    "hot_heat_capacity": 1000,
+    "cold_heat_capacity": 1000,
+    "clean_overall_coefficient": 100,
+    "total_fouling_resistance_m2_K_W": 0.001,
+    "area": 10,
+    "coefficient_source": "고도화 검증용 가정값. 실측 속도상수·열전달·시장 분포·상관 자료 아님."
+  },
+  "variables": {
+    "area": [
+      5,
+      10,
+      15
+    ],
+    "total_fouling_resistance_m2_K_W": [
+      0,
+      0.001,
+      0.002
+    ]
+  },
+  "objective": "heat_duty",
+  "direction": "max",
+  "constraints": {
+    "cold_outlet_temperature": {
+      "maximum": 360
+    }
+  }
+}

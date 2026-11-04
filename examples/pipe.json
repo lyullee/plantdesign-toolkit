@@ -1,0 +1,13 @@
+{
+  "volume_flow": {"value": 36, "unit": "m3/h"},
+  "density": {"value": 1000, "unit": "kg/m3"},
+  "viscosity": {"value": 1, "unit": "cP"},
+  "internal_diameter": {"value": 100, "unit": "mm"},
+  "length": {"value": 100, "unit": "m"},
+  "roughness": {"value": 0.045, "unit": "mm"},
+  "fittings": [
+    {"name": "사용자 지정 엘보", "k": 0.9, "count": 4},
+    {"name": "사용자 지정 밸브", "k": 0.2, "count": 2}
+  ],
+  "max_velocity": {"value": 3, "unit": "m/s"}
+}

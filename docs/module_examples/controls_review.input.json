@@ -1,0 +1,25 @@
+{
+  "equipment_tags": [
+    "E-101"
+  ],
+  "loops": [
+    {
+      "controller_tag": "TIC-101",
+      "equipment_tag": "E-101",
+      "final_element_tag": "TV-101",
+      "high_alarm": 80,
+      "high_trip": 90,
+      "high_trip_action": "사용자 지정 고온 정지",
+      "loop_tag": "TIC-101",
+      "low_alarm": 20,
+      "low_trip": 10,
+      "low_trip_action": "사용자 지정 저온 정지",
+      "maximum_value": 100,
+      "measurement_tag": "TT-101",
+      "minimum_value": 0,
+      "setpoint": 50,
+      "unit": "degC",
+      "variable": "temperature"
+    }
+  ]
+}

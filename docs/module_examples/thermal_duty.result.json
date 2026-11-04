@@ -1,0 +1,66 @@
+{
+  "values": {
+    "sensible_heat_duty": 420000.0,
+    "latent_heat_duty": 0.0,
+    "total_heat_duty": 420000.0,
+    "heating_duty": 420000.0,
+    "cooling_duty": 0
+  },
+  "units": {
+    "sensible_heat_duty": "W",
+    "latent_heat_duty": "W",
+    "total_heat_duty": "W",
+    "heating_duty": "W",
+    "cooling_duty": "W"
+  },
+  "normalized_inputs": {
+    "mass_flow": 5.0,
+    "heat_capacity": 4200.0,
+    "inlet_temperature": 293.15,
+    "outlet_temperature": 313.15,
+    "latent_heat": 0.0,
+    "phase_change_fraction": 0.0,
+    "additional_heat_duty": 0.0
+  },
+  "input_units": {
+    "mass_flow": "kg/s",
+    "heat_capacity": "J/(kg*K)",
+    "inlet_temperature": "K",
+    "outlet_temperature": "K",
+    "latent_heat": "J/kg",
+    "additional_heat_duty": "W"
+  },
+  "warnings": [],
+  "assumptions": [
+    "제공된 평균 비열 및 잠열 사용",
+    "양의 열부하는 유체에 가하는 열",
+    "반응열 등은 부호를 정의한 additional_heat_duty로 입력"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "thermal.duty",
+    "name": "현열·잠열 부하",
+    "module_ids": [
+      "P02"
+    ],
+    "required_inputs": [
+      "mass_flow",
+      "heat_capacity",
+      "inlet_temperature",
+      "outlet_temperature"
+    ],
+    "optional_inputs": [
+      "latent_heat",
+      "phase_change_fraction",
+      "additional_heat_duty"
+    ],
+    "scope": "제공된 평균 비열·잠열 기반; 양의 부하는 열 투입",
+    "equations": [
+      "Q=m*Cp*(Tout-Tin)+m*latent*fraction+additional"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

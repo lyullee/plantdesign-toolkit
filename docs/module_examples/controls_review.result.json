@@ -1,0 +1,136 @@
+{
+  "values": {
+    "loops": [
+      {
+        "loop_tag": "TIC-101",
+        "equipment_tag": "E-101",
+        "variable": "temperature",
+        "measurement_tag": "TT-101",
+        "controller_tag": "TIC-101",
+        "final_element_tag": "TV-101",
+        "limits": {
+          "minimum_value": {
+            "value": 273.15,
+            "unit": "K"
+          },
+          "maximum_value": {
+            "value": 373.15,
+            "unit": "K"
+          },
+          "setpoint": {
+            "value": 323.15,
+            "unit": "K"
+          },
+          "low_alarm": {
+            "value": 293.15,
+            "unit": "K"
+          },
+          "high_alarm": {
+            "value": 353.15,
+            "unit": "K"
+          },
+          "low_trip": {
+            "value": 283.15,
+            "unit": "K"
+          },
+          "high_trip": {
+            "value": 363.15,
+            "unit": "K"
+          }
+        },
+        "review_status": "draft"
+      }
+    ],
+    "instrument_index": [
+      {
+        "tag": "TT-101",
+        "role": "measurement_tag",
+        "equipment_tag": "E-101",
+        "loop_tag": "TIC-101"
+      },
+      {
+        "tag": "TIC-101",
+        "role": "controller_tag",
+        "equipment_tag": "E-101",
+        "loop_tag": "TIC-101"
+      },
+      {
+        "tag": "TV-101",
+        "role": "final_element_tag",
+        "equipment_tag": "E-101",
+        "loop_tag": "TIC-101"
+      }
+    ],
+    "interlocks": [
+      {
+        "loop_tag": "TIC-101",
+        "condition": "measurement <= 283.15",
+        "unit": "K",
+        "action": "사용자 지정 저온 정지",
+        "review_status": "draft"
+      },
+      {
+        "loop_tag": "TIC-101",
+        "condition": "measurement >= 363.15",
+        "unit": "K",
+        "action": "사용자 지정 고온 정지",
+        "review_status": "draft"
+      }
+    ],
+    "review_status": "draft"
+  },
+  "units": {},
+  "normalized_inputs": {
+    "equipment_tags": [
+      "E-101"
+    ],
+    "loops": [
+      {
+        "controller_tag": "TIC-101",
+        "equipment_tag": "E-101",
+        "final_element_tag": "TV-101",
+        "high_alarm": 80,
+        "high_trip": 90,
+        "high_trip_action": "사용자 지정 고온 정지",
+        "loop_tag": "TIC-101",
+        "low_alarm": 20,
+        "low_trip": 10,
+        "low_trip_action": "사용자 지정 저온 정지",
+        "maximum_value": 100,
+        "measurement_tag": "TT-101",
+        "minimum_value": 0,
+        "setpoint": 50,
+        "unit": "degC",
+        "variable": "temperature"
+      }
+    ]
+  },
+  "input_units": {},
+  "warnings": [],
+  "assumptions": [
+    "사용자가 지정한 장치·계기·알람·트립·동작을 검토하고 초안으로 정리",
+    "단순 독립 루프; cascade·override·SIL·동특성 튜닝은 별도",
+    "각 limits 값은 SI 단위 객체로 보존"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "controls.review",
+    "name": "계기·제어루프·알람·인터록 초안",
+    "module_ids": [
+      "S02"
+    ],
+    "required_inputs": [
+      "equipment_tags",
+      "loops"
+    ],
+    "optional_inputs": [],
+    "scope": "제공된 태그·범위·설정값·동작의 일관성 검토, 독립 단순 루프",
+    "equations": [
+      "range, alarm/trip ordering, tag consistency"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님",
+  "htu": 2,
+  "inlet_solute_fraction": 0.1,
+  "outlet_solute_fraction": 0.05
+}

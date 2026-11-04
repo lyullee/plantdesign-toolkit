@@ -1,0 +1,63 @@
+{
+  "values": {
+    "working_capacity": 0.1,
+    "adsorbent_mass": 45.0,
+    "bed_volume": 0.09,
+    "performance_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+  },
+  "units": {
+    "working_capacity": "kg/kg",
+    "adsorbent_mass": "kg",
+    "bed_volume": "m3"
+  },
+  "normalized_inputs": {
+    "solute_mass_flow": 0.001,
+    "adsorption_time": 3600.0,
+    "langmuir_capacity_kg_kg": 0.2,
+    "langmuir_affinity_m3_kg": 1.0,
+    "feed_concentration_kg_m3": 1.0,
+    "regeneration_concentration_kg_m3": 0.0,
+    "bed_utilization": 0.8,
+    "bulk_density": 500.0,
+    "performance_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+  },
+  "input_units": {
+    "solute_mass_flow": "kg/s",
+    "adsorption_time": "s",
+    "bed_utilization": "1",
+    "bulk_density": "kg/m3"
+  },
+  "warnings": [],
+  "assumptions": [
+    "Langmuir 평형 작업용량·지정 베드 이용률",
+    "단일 용질; 파과곡선·경쟁흡착·재생 열부하 별도"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "separation.adsorption",
+    "name": "흡착 작업용량·베드",
+    "module_ids": [
+      "E15"
+    ],
+    "required_inputs": [
+      "solute_mass_flow",
+      "adsorption_time",
+      "langmuir_capacity_kg_kg",
+      "langmuir_affinity_m3_kg",
+      "feed_concentration_kg_m3",
+      "regeneration_concentration_kg_m3",
+      "bed_utilization",
+      "bulk_density",
+      "performance_source"
+    ],
+    "optional_inputs": [],
+    "scope": "단일 성분 Langmuir·지정 이용률",
+    "equations": [
+      "q=qmax bC/(1+bC); M=load/(delta_q utilization)"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

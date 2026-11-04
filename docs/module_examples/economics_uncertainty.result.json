@@ -1,0 +1,66 @@
+{
+  "values": {
+    "mean_npv": 325525.4134095138,
+    "p05_npv": -127509.8509669713,
+    "p50_npv": 329716.1085323314,
+    "p95_npv": 818479.7677242246,
+    "probability_positive_npv": 0.85,
+    "seed": 42,
+    "samples": 100
+  },
+  "units": {
+    "mean_npv": "USD",
+    "p05_npv": "USD",
+    "p50_npv": "USD",
+    "p95_npv": "USD"
+  },
+  "normalized_inputs": {
+    "base_inputs": {
+      "currency": "USD",
+      "project_years": 10,
+      "initial_capital": 1000000,
+      "annual_revenue": 400000,
+      "annual_operating_cost": 200000,
+      "discount_rate": 0.08
+    },
+    "samples": 100,
+    "seed": 42,
+    "distributions": {
+      "annual_revenue": {
+        "distribution": "triangular",
+        "minimum": 300000,
+        "mode": 400000,
+        "maximum": 500000
+      }
+    }
+  },
+  "input_units": {},
+  "warnings": [],
+  "assumptions": [
+    "독립 일양/삼각 분포 Monte Carlo; 상관관계 모형 없음",
+    "단가·비용·분포는 사용자 가정, 표본 확률은 금융 수익 보장 아님"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "economics.uncertainty",
+    "name": "경제성 Monte Carlo 불확실성",
+    "module_ids": [
+      "C05"
+    ],
+    "required_inputs": [
+      "base_inputs",
+      "samples",
+      "seed",
+      "distributions"
+    ],
+    "optional_inputs": [],
+    "scope": "독립 일양·삼각 분포, 2000회 이하",
+    "equations": [
+      "sample NPV; empirical quantiles"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "공정 플랜트 기본설계",
+  "description": "세부 계산 모듈을 이용한 설계 프로젝트",
+  "metadata": {"industry": "chemical_process", "design_stage": "preliminary"}
+}

@@ -1,0 +1,9 @@
+{
+  "mass_flow": 1,
+  "inlet_temperature": 300,
+  "inlet_pressure": 100000,
+  "outlet_pressure": 400000,
+  "heat_capacity": 1000,
+  "heat_capacity_ratio": 2,
+  "isentropic_efficiency": 0.5
+}

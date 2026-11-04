@@ -1,0 +1,80 @@
+{
+  "values": {
+    "gross_storage_volume": 0.2,
+    "belt_mass_capacity": 2.0,
+    "load_power": 9.80665,
+    "drive_power": 19.6133
+  },
+  "units": {
+    "gross_storage_volume": "m3",
+    "belt_mass_capacity": "kg/s",
+    "load_power": "W",
+    "drive_power": "W"
+  },
+  "normalized_inputs": {
+    "mass_flow": 1.0,
+    "bulk_density": 100.0,
+    "storage_time": 10.0,
+    "working_fraction": 0.5,
+    "belt_speed": 2.0,
+    "belt_loading_area": 0.01,
+    "conveyor_length": 10.0,
+    "conveyor_lift": 0.0,
+    "effective_resistance": 0.1,
+    "drive_efficiency": 0.5,
+    "no_load_power": 0.0,
+    "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+  },
+  "input_units": {
+    "mass_flow": "kg/s",
+    "bulk_density": "kg/m3",
+    "storage_time": "s",
+    "working_fraction": "1",
+    "belt_speed": "m/s",
+    "belt_loading_area": "m2",
+    "conveyor_length": "m",
+    "conveyor_lift": "m",
+    "drive_efficiency": "1",
+    "no_load_power": "W"
+  },
+  "warnings": [],
+  "assumptions": [
+    "벌크밀도·적재단면·유효 저항은 제공된 성능자료",
+    "수평/상향 벨트 예비 동력; 사일로 구조·호퍼 유동성·하향 회생은 별도"
+  ],
+  "checks": {
+    "belt_capacity_sufficient": true
+  },
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "solids.handling",
+    "name": "분체 저장·벨트 이송",
+    "module_ids": [
+      "E16"
+    ],
+    "required_inputs": [
+      "mass_flow",
+      "bulk_density",
+      "storage_time",
+      "working_fraction",
+      "belt_speed",
+      "belt_loading_area",
+      "conveyor_length",
+      "effective_resistance",
+      "drive_efficiency",
+      "coefficient_source"
+    ],
+    "optional_inputs": [
+      "conveyor_lift",
+      "no_load_power"
+    ],
+    "scope": "벌크용량·수평/상향 벨트 예비 용량·동력",
+    "equations": [
+      "V=m*t/(rho_bulk*fill)",
+      "P=m*g*(lift+resistance*length)"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

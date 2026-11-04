@@ -1,0 +1,71 @@
+{
+  "values": {
+    "inlet_velocity": 10.0,
+    "cut_diameter": 1.196826841204298e-05,
+    "pressure_drop": 100.0,
+    "grade_efficiency": 0.5
+  },
+  "units": {
+    "inlet_velocity": "m/s",
+    "cut_diameter": "m",
+    "pressure_drop": "Pa",
+    "grade_efficiency": "1"
+  },
+  "normalized_inputs": {
+    "gas_volume_flow": 0.1,
+    "inlet_width": 0.1,
+    "inlet_height": 0.1,
+    "gas_viscosity": 1e-05,
+    "gas_density": 1.0,
+    "particle_density": 1001.0,
+    "effective_turns": 1.0,
+    "pressure_loss_coefficient": 2.0,
+    "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님",
+    "particle_diameter": 1.196826841204298e-05
+  },
+  "input_units": {
+    "gas_volume_flow": "m3/s",
+    "inlet_width": "m",
+    "inlet_height": "m",
+    "gas_viscosity": "Pa*s",
+    "gas_density": "kg/m3",
+    "particle_density": "kg/m3",
+    "particle_diameter": "m"
+  },
+  "warnings": [],
+  "assumptions": [
+    "Lapple 예비 cut-size 모델; 지정 유효 회전수와 손실계수",
+    "단일 입경 효율 d^2/(d^2+d50^2), 재비산·고농도 효과는 별도"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "solids.cyclone",
+    "name": "Lapple 사이클론 예비 성능",
+    "module_ids": [
+      "E17"
+    ],
+    "required_inputs": [
+      "gas_volume_flow",
+      "inlet_width",
+      "inlet_height",
+      "gas_viscosity",
+      "gas_density",
+      "particle_density",
+      "effective_turns",
+      "pressure_loss_coefficient",
+      "coefficient_source"
+    ],
+    "optional_inputs": [
+      "particle_diameter"
+    ],
+    "scope": "제공된 유효 회전수·손실계수, 단일 입경 효율",
+    "equations": [
+      "d50=sqrt(9*mu*b/(2*pi*Ne*uin*(rhoP-rhoG)))",
+      "eta=d^2/(d^2+d50^2)"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

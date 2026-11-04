@@ -1,0 +1,259 @@
+{
+  "values": {
+    "minimum_heating": 0,
+    "minimum_cooling": 0.0,
+    "maximum_heat_recovery": 16000.0,
+    "total_hot_duty": 16000.0,
+    "total_cold_duty": 16000.0,
+    "energy_residual": 0.0,
+    "intervals": [
+      {
+        "high_K": 395.0,
+        "low_K": 345.0,
+        "net_CP_W_K": 0.0,
+        "net_heat_W": 0.0,
+        "latent_jump_at_top_W": 0.0,
+        "raw_bottom_W": 0.0
+      },
+      {
+        "high_K": 345.0,
+        "low_K": 295.0,
+        "net_CP_W_K": 0.0,
+        "net_heat_W": 0.0,
+        "latent_jump_at_top_W": 0.0,
+        "raw_bottom_W": 0.0
+      }
+    ],
+    "grand_composite_curve": [
+      {
+        "shifted_temperature_K": 395.0,
+        "raw_heat_W": 0,
+        "position": "before_latent",
+        "heat_W": 0
+      },
+      {
+        "shifted_temperature_K": 395.0,
+        "raw_heat_W": 0.0,
+        "position": "after_latent",
+        "heat_W": 0.0
+      },
+      {
+        "shifted_temperature_K": 345.0,
+        "raw_heat_W": 0.0,
+        "position": "before_latent",
+        "heat_W": 0.0
+      },
+      {
+        "shifted_temperature_K": 345.0,
+        "raw_heat_W": 0.0,
+        "position": "after_latent",
+        "heat_W": 0.0
+      },
+      {
+        "shifted_temperature_K": 295.0,
+        "raw_heat_W": 0.0,
+        "position": "before_latent",
+        "heat_W": 0.0
+      },
+      {
+        "shifted_temperature_K": 295.0,
+        "raw_heat_W": 0.0,
+        "position": "after_latent",
+        "heat_W": 0.0
+      }
+    ],
+    "hot_composite": [
+      {
+        "shifted_temperature_K": 295.0,
+        "heat_W": 0
+      },
+      {
+        "shifted_temperature_K": 345.0,
+        "heat_W": 10000.0
+      },
+      {
+        "shifted_temperature_K": 345.0,
+        "heat_W": 11000.0
+      },
+      {
+        "shifted_temperature_K": 395.0,
+        "heat_W": 16000.0
+      }
+    ],
+    "cold_composite": [
+      {
+        "shifted_temperature_K": 295.0,
+        "heat_W": 0
+      },
+      {
+        "shifted_temperature_K": 345.0,
+        "heat_W": 10000.0
+      },
+      {
+        "shifted_temperature_K": 345.0,
+        "heat_W": 11000.0
+      },
+      {
+        "shifted_temperature_K": 395.0,
+        "heat_W": 16000.0
+      }
+    ],
+    "pinch_temperatures": [
+      {
+        "hot_K": 400.0,
+        "cold_K": 390.0
+      },
+      {
+        "hot_K": 350.0,
+        "cold_K": 340.0
+      },
+      {
+        "hot_K": 300.0,
+        "cold_K": 290.0
+      }
+    ],
+    "sensible_segments": [
+      {
+        "name": "hot",
+        "kind": "hot",
+        "high": 395.0,
+        "low": 345.0,
+        "cp": 100.0,
+        "duty": 5000.0,
+        "source": "고도화 검증용 가정값. 실측 속도상수·열전달·시장 분포·상관 자료 아님."
+      },
+      {
+        "name": "hot",
+        "kind": "hot",
+        "high": 345.0,
+        "low": 295.0,
+        "cp": 200.0,
+        "duty": 10000.0,
+        "source": "고도화 검증용 가정값. 실측 속도상수·열전달·시장 분포·상관 자료 아님."
+      },
+      {
+        "name": "cold",
+        "kind": "cold",
+        "high": 345.0,
+        "low": 295.0,
+        "cp": 200.0,
+        "duty": 10000.0,
+        "source": "고도화 검증용 가정값. 실측 속도상수·열전달·시장 분포·상관 자료 아님."
+      },
+      {
+        "name": "cold",
+        "kind": "cold",
+        "high": 395.0,
+        "low": 345.0,
+        "cp": 100.0,
+        "duty": 5000.0,
+        "source": "고도화 검증용 가정값. 실측 속도상수·열전달·시장 분포·상관 자료 아님."
+      }
+    ],
+    "latent_events": [
+      {
+        "name": "hot",
+        "kind": "hot",
+        "temperature": 345.0,
+        "duty": 1000.0,
+        "source": "고도화 검증용 가정값. 실측 속도상수·열전달·시장 분포·상관 자료 아님."
+      },
+      {
+        "name": "cold",
+        "kind": "cold",
+        "temperature": 345.0,
+        "duty": 1000.0,
+        "source": "고도화 검증용 가정값. 실측 속도상수·열전달·시장 분포·상관 자료 아님."
+      }
+    ]
+  },
+  "units": {
+    "minimum_heating": "W",
+    "minimum_cooling": "W",
+    "maximum_heat_recovery": "W",
+    "total_hot_duty": "W",
+    "total_cold_duty": "W",
+    "energy_residual": "W"
+  },
+  "normalized_inputs": {
+    "minimum_approach": 10.0,
+    "streams": [
+      {
+        "name": "hot",
+        "kind": "hot",
+        "data_source": "고도화 검증용 가정값. 실측 속도상수·열전달·시장 분포·상관 자료 아님.",
+        "segments": [
+          {
+            "inlet_temperature": 400,
+            "outlet_temperature": 350,
+            "heat_capacity_flow_W_K": 100
+          },
+          {
+            "inlet_temperature": 350,
+            "outlet_temperature": 300,
+            "heat_capacity_flow_W_K": 200
+          }
+        ],
+        "latent_loads": [
+          {
+            "temperature": 350,
+            "heat_duty": 1000
+          }
+        ]
+      },
+      {
+        "name": "cold",
+        "kind": "cold",
+        "data_source": "고도화 검증용 가정값. 실측 속도상수·열전달·시장 분포·상관 자료 아님.",
+        "segments": [
+          {
+            "inlet_temperature": 290,
+            "outlet_temperature": 340,
+            "heat_capacity_flow_W_K": 200
+          },
+          {
+            "inlet_temperature": 340,
+            "outlet_temperature": 390,
+            "heat_capacity_flow_W_K": 100
+          }
+        ],
+        "latent_loads": [
+          {
+            "temperature": 340,
+            "heat_duty": 1000
+          }
+        ]
+      }
+    ]
+  },
+  "input_units": {
+    "minimum_approach": "delta_K"
+  },
+  "warnings": [],
+  "assumptions": [
+    "구간별 일정 CP·등온 잠열의 온도 시프트와 열 캐스케이드; 잠열 전후 잔차 모두 확인",
+    "공급 가능한 유틸리티 온도/압력과 열교환망·면적·경제 최적화는 별도",
+    "제공된 데이터 구간 내 목표값이며 실제 DWSIM 열부하를 자동 감산하지 않음"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "thermal.pinch_segmented",
+    "name": "잠열·구간 CP 핀치 분석",
+    "module_ids": [
+      "P05"
+    ],
+    "required_inputs": [
+      "minimum_approach",
+      "streams"
+    ],
+    "optional_inputs": [],
+    "scope": "구간별 CP·등온 잠열 이벤트 캐스케이드; 열교환망 상세 합성 별도",
+    "equations": [
+      "temperature shift; latent jumps + sensible cascade"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

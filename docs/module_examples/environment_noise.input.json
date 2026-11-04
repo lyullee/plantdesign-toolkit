@@ -1,0 +1,19 @@
+{
+  "acoustic_basis": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+  "sources": [
+    {
+      "name": "P1",
+      "sound_power_dBA": 90,
+      "distance": 10,
+      "directivity_factor": 1,
+      "additional_attenuation_dB": 0
+    },
+    {
+      "name": "P2",
+      "sound_power_dBA": 90,
+      "distance": 10,
+      "directivity_factor": 1,
+      "additional_attenuation_dB": 0
+    }
+  ]
+}

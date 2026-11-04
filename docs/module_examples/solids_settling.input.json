@@ -1,0 +1,7 @@
+{
+  "fluid_density": 1000,
+  "particle_density": 2000,
+  "particle_diameter": 1e-05,
+  "viscosity": 0.001,
+  "volume_flow": 0.0001
+}

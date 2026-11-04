@@ -1,0 +1,15 @@
+{
+  "temperature": 310,
+  "property_unit": "kg/m3",
+  "source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+  "points": [
+    {
+      "temperature": 300,
+      "value": 1000
+    },
+    {
+      "temperature": 320,
+      "value": 980
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "values": {
+    "gravity_settling_velocity": 5.4481388888888894e-05,
+    "particle_reynolds": 0.0005448138888888889,
+    "volume_capacity": 0.0027240694444444448
+  },
+  "units": {
+    "gravity_settling_velocity": "m/s",
+    "particle_reynolds": "1",
+    "volume_capacity": "m3/s"
+  },
+  "normalized_inputs": {
+    "particle_diameter": 1e-05,
+    "particle_density": 2000.0,
+    "fluid_density": 1000.0,
+    "viscosity": 0.001,
+    "equivalent_sigma_area": 100.0,
+    "sigma_efficiency": 0.5,
+    "volume_flow": 0.001,
+    "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+  },
+  "input_units": {
+    "particle_diameter": "m",
+    "particle_density": "kg/m3",
+    "fluid_density": "kg/m3",
+    "viscosity": "Pa*s",
+    "equivalent_sigma_area": "m2",
+    "sigma_efficiency": "1",
+    "volume_flow": "m3/s"
+  },
+  "warnings": [],
+  "assumptions": [
+    "제공된 유효 Sigma 등가침강면적 사용",
+    "저농도·Stokes 입자, 장치 형상·회전수·동력은 별도"
+  ],
+  "checks": {
+    "capacity_sufficient": true
+  },
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "solids.centrifuge",
+    "name": "Sigma 원심분리 용량",
+    "module_ids": [
+      "E17"
+    ],
+    "required_inputs": [
+      "particle_diameter",
+      "particle_density",
+      "fluid_density",
+      "viscosity",
+      "volume_flow",
+      "equivalent_sigma_area",
+      "sigma_efficiency",
+      "coefficient_source"
+    ],
+    "optional_inputs": [],
+    "scope": "제공된 등가 Sigma 면적·효율, Stokes 입자",
+    "equations": [
+      "Q_capacity=v_gravity*Sigma*efficiency"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

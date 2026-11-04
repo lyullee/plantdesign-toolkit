@@ -1,0 +1,40 @@
+{
+  "values": {
+    "converted_value": 1000.0
+  },
+  "units": {
+    "converted_value": "mm"
+  },
+  "normalized_inputs": {
+    "value": 1.0,
+    "source_unit": "m",
+    "target_unit": "mm"
+  },
+  "input_units": {},
+  "warnings": [],
+  "assumptions": [],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "units.convert",
+    "name": "단위변환",
+    "module_ids": [
+      "F02"
+    ],
+    "required_inputs": [
+      "value",
+      "source_unit",
+      "target_unit"
+    ],
+    "optional_inputs": [
+      "atmospheric_pressure"
+    ],
+    "scope": "같은 차원의 단위변환; 게이지압은 기준 대기압 필요",
+    "equations": [
+      "SI 선형·온도 오프셋 변환"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

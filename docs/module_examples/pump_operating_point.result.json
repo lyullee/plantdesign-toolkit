@@ -1,0 +1,65 @@
+{
+  "values": {
+    "operating_volume_flow": 0.009999999999999998,
+    "operating_head": 20.0,
+    "shaft_power": 2451.662499999999,
+    "curve_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+  },
+  "units": {
+    "operating_volume_flow": "m3/s",
+    "operating_head": "m",
+    "shaft_power": "W"
+  },
+  "normalized_inputs": {
+    "static_head": 10.0,
+    "system_resistance_s2_m5": 100000.0,
+    "density": 1000.0,
+    "pump_efficiency": 0.8,
+    "curve_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+    "curve": [
+      {
+        "volume_flow": 0,
+        "head": 30
+      },
+      {
+        "volume_flow": 0.02,
+        "head": 10
+      }
+    ]
+  },
+  "input_units": {
+    "static_head": "m",
+    "density": "kg/m3",
+    "pump_efficiency": "1"
+  },
+  "warnings": [],
+  "assumptions": [
+    "제공 제조사 Q-H 구간 선형 보간·단조 시스템 H=Hstatic+KQ²",
+    "곡선 외삽·NPSH·최소연속유량·가변속도 선정 별도"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "pump.operating_point",
+    "name": "제조사 곡선·시스템 운전점",
+    "module_ids": [
+      "E02"
+    ],
+    "required_inputs": [
+      "static_head",
+      "system_resistance_s2_m5",
+      "density",
+      "pump_efficiency",
+      "curve_source",
+      "curve"
+    ],
+    "optional_inputs": [],
+    "scope": "단조 Q-H 곡선 구간 보간·범위 내 교점",
+    "equations": [
+      "Hpump(Q)=Hstatic+K Q^2"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "minimum_approach": 10,
+  "streams": [
+    {
+      "name": "hot",
+      "kind": "hot",
+      "data_source": "고도화 검증용 가정값. 실측 속도상수·열전달·시장 분포·상관 자료 아님.",
+      "segments": [
+        {
+          "inlet_temperature": 400,
+          "outlet_temperature": 350,
+          "heat_capacity_flow_W_K": 100
+        },
+        {
+          "inlet_temperature": 350,
+          "outlet_temperature": 300,
+          "heat_capacity_flow_W_K": 200
+        }
+      ],
+      "latent_loads": [
+        {
+          "temperature": 350,
+          "heat_duty": 1000
+        }
+      ]
+    },
+    {
+      "name": "cold",
+      "kind": "cold",
+      "data_source": "고도화 검증용 가정값. 실측 속도상수·열전달·시장 분포·상관 자료 아님.",
+      "segments": [
+        {
+          "inlet_temperature": 290,
+          "outlet_temperature": 340,
+          "heat_capacity_flow_W_K": 200
+        },
+        {
+          "inlet_temperature": 340,
+          "outlet_temperature": 390,
+          "heat_capacity_flow_W_K": 100
+        }
+      ],
+      "latent_loads": [
+        {
+          "temperature": 340,
+          "heat_duty": 1000
+        }
+      ]
+    }
+  ]
+}

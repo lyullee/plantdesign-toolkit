@@ -1,0 +1,3612 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "name": "flash_50kPa/0/CO2e",
+      "actual": 5737177.115832618,
+      "expected": 5737177.115832618,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/0/OPEX",
+      "actual": 9687038.692287501,
+      "expected": 9687038.692287503,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/0/NPV",
+      "actual": 13728601.472520554,
+      "expected": 13728601.472520534,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/1/CO2e",
+      "actual": 6446808.153840923,
+      "expected": 6446808.153840923,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/1/OPEX",
+      "actual": 9897056.823882144,
+      "expected": 9897056.823882144,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/1/NPV",
+      "actual": 12601210.465917636,
+      "expected": 12601210.465917623,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/2/CO2e",
+      "actual": 6158231.137732479,
+      "expected": 6158231.137732479,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/2/OPEX",
+      "actual": 9787443.449365005,
+      "expected": 9787443.449365007,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/2/NPV",
+      "actual": 13189622.198255759,
+      "expected": 13189622.198255738,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/3/CO2e",
+      "actual": 5969453.028947039,
+      "expected": 5969453.028947039,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/3/OPEX",
+      "actual": 10104780.793603225,
+      "expected": 10104780.793603227,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/3/NPV",
+      "actual": 11486134.66964586,
+      "expected": 11486134.669645853,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/4/CO2e",
+      "actual": 6414548.303149103,
+      "expected": 6414548.303149103,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/4/OPEX",
+      "actual": 10068596.924646145,
+      "expected": 10068596.924646145,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/4/NPV",
+      "actual": 11680372.034470381,
+      "expected": 11680372.034470372,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/5/CO2e",
+      "actual": 5091244.262613365,
+      "expected": 5091244.262613365,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/5/OPEX",
+      "actual": 9741813.14249229,
+      "expected": 9741813.14249229,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/5/NPV",
+      "actual": 13434568.656955421,
+      "expected": 13434568.65695542,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/6/CO2e",
+      "actual": 5903161.5268794205,
+      "expected": 5903161.5268794205,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/6/OPEX",
+      "actual": 9836250.834481845,
+      "expected": 9836250.834481845,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/6/NPV",
+      "actual": 12927620.976652965,
+      "expected": 12927620.976652965,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/7/CO2e",
+      "actual": 4906846.674769324,
+      "expected": 4906846.674769324,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/7/OPEX",
+      "actual": 9299376.9598079,
+      "expected": 9299376.9598079,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/7/NPV",
+      "actual": 15809594.896674762,
+      "expected": 15809594.896674763,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/8/CO2e",
+      "actual": 6559389.550523254,
+      "expected": 6559389.550523254,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/8/OPEX",
+      "actual": 10029314.245729605,
+      "expected": 10029314.245729607,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/8/NPV",
+      "actual": 11891244.012949148,
+      "expected": 11891244.012949133,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/9/CO2e",
+      "actual": 6085996.504454996,
+      "expected": 6085996.504454996,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/9/OPEX",
+      "actual": 10247063.338548707,
+      "expected": 10247063.338548707,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/9/NPV",
+      "actual": 10722352.703059683,
+      "expected": 10722352.703059679,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/10/CO2e",
+      "actual": 6348906.257788564,
+      "expected": 6348906.257788564,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/10/OPEX",
+      "actual": 9126135.93445949,
+      "expected": 9126135.934459493,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/10/NPV",
+      "actual": 16739564.00205391,
+      "expected": 16739564.002053881,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/11/CO2e",
+      "actual": 5353651.038081144,
+      "expected": 5353651.038081144,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/11/OPEX",
+      "actual": 9288967.656643873,
+      "expected": 9288967.656643873,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/11/NPV",
+      "actual": 15865472.713904275,
+      "expected": 15865472.713904275,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/12/CO2e",
+      "actual": 6420045.0743651455,
+      "expected": 6420045.0743651455,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/12/OPEX",
+      "actual": 9466565.543372843,
+      "expected": 9466565.543372845,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/12/NPV",
+      "actual": 14912115.692919185,
+      "expected": 14912115.692919163,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/13/CO2e",
+      "actual": 5097958.771445921,
+      "expected": 5097958.771445921,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/13/OPEX",
+      "actual": 9449465.156366844,
+      "expected": 9449465.156366844,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/13/NPV",
+      "actual": 15003911.683930093,
+      "expected": 15003911.6839301,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/14/CO2e",
+      "actual": 5968149.03908079,
+      "expected": 5968149.03908079,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/14/OPEX",
+      "actual": 10362222.41752045,
+      "expected": 10362222.417520452,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/14/NPV",
+      "actual": 10104171.268077668,
+      "expected": 10104171.26807765,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/15/CO2e",
+      "actual": 6173082.233749278,
+      "expected": 6173082.233749278,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/15/OPEX",
+      "actual": 10337391.004148161,
+      "expected": 10337391.004148161,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/15/NPV",
+      "actual": 10237467.91206073,
+      "expected": 10237467.912060719,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/16/CO2e",
+      "actual": 5338765.456275499,
+      "expected": 5338765.456275499,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/16/OPEX",
+      "actual": 9253369.280542893,
+      "expected": 9253369.280542895,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/16/NPV",
+      "actual": 16056567.114950445,
+      "expected": 16056567.114950428,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/17/CO2e",
+      "actual": 6295354.220412754,
+      "expected": 6295354.220412754,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/17/OPEX",
+      "actual": 10029344.195916073,
+      "expected": 10029344.195916073,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/17/NPV",
+      "actual": 11891083.238397848,
+      "expected": 11891083.23839785,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/18/CO2e",
+      "actual": 5206190.9214376565,
+      "expected": 5206190.9214376565,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/18/OPEX",
+      "actual": 9191627.440510128,
+      "expected": 9191627.44051013,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/18/NPV",
+      "actual": 16388001.332822677,
+      "expected": 16388001.332822653,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/19/CO2e",
+      "actual": 6814739.409498334,
+      "expected": 6814739.409498334,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/19/OPEX",
+      "actual": 10547712.731683902,
+      "expected": 10547712.731683902,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/19/NPV",
+      "actual": 9108447.182676071,
+      "expected": 9108447.182676073,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/20/CO2e",
+      "actual": 6816200.511166238,
+      "expected": 6816200.511166238,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/20/OPEX",
+      "actual": 10138890.903044261,
+      "expected": 10138890.903044261,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/20/NPV",
+      "actual": 11303029.380944945,
+      "expected": 11303029.380944937,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/21/CO2e",
+      "actual": 5410645.033823386,
+      "expected": 5410645.033823386,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/21/OPEX",
+      "actual": 10084068.759031663,
+      "expected": 10084068.759031665,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/21/NPV",
+      "actual": 11597318.21997616,
+      "expected": 11597318.21997615,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/22/CO2e",
+      "actual": 5895885.717700799,
+      "expected": 5895885.717700799,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/22/OPEX",
+      "actual": 9976972.661371216,
+      "expected": 9976972.661371216,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/22/NPV",
+      "actual": 12172217.04622462,
+      "expected": 12172217.046224622,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/23/CO2e",
+      "actual": 6461854.269820633,
+      "expected": 6461854.269820633,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/23/OPEX",
+      "actual": 10512345.393483823,
+      "expected": 10512345.393483823,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/23/NPV",
+      "actual": 9298301.35722522,
+      "expected": 9298301.357225211,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/24/CO2e",
+      "actual": 6387747.591136909,
+      "expected": 6387747.591136909,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/24/OPEX",
+      "actual": 9661521.44682472,
+      "expected": 9661521.44682472,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/24/NPV",
+      "actual": 13865579.707826179,
+      "expected": 13865579.707826165,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/25/CO2e",
+      "actual": 5198358.704832602,
+      "expected": 5198358.704832602,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/25/OPEX",
+      "actual": 10060796.877029331,
+      "expected": 10060796.877029333,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/25/NPV",
+      "actual": 11722243.198009923,
+      "expected": 11722243.198009912,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/26/CO2e",
+      "actual": 5802939.185180684,
+      "expected": 5802939.185180684,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/26/OPEX",
+      "actual": 10175368.790397879,
+      "expected": 10175368.79039788,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/26/NPV",
+      "actual": 11107213.70622158,
+      "expected": 11107213.706221575,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/27/CO2e",
+      "actual": 5606443.6709886845,
+      "expected": 5606443.6709886845,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/27/OPEX",
+      "actual": 8975103.14133655,
+      "expected": 8975103.141336551,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/27/NPV",
+      "actual": 17550317.870665427,
+      "expected": 17550317.870665424,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/28/CO2e",
+      "actual": 5383176.472309517,
+      "expected": 5383176.472309517,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/28/OPEX",
+      "actual": 9979525.755427938,
+      "expected": 9979525.75542794,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/28/NPV",
+      "actual": 12158511.871072816,
+      "expected": 12158511.871072806,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/29/CO2e",
+      "actual": 5849298.850299502,
+      "expected": 5849298.850299502,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/29/OPEX",
+      "actual": 9999299.067063663,
+      "expected": 9999299.067063663,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/29/NPV",
+      "actual": 12052367.446590949,
+      "expected": 12052367.446590936,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/30/CO2e",
+      "actual": 6676642.539006275,
+      "expected": 6676642.539006275,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/30/OPEX",
+      "actual": 10560609.480278496,
+      "expected": 10560609.480278498,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/30/NPV",
+      "actual": 9039216.596394949,
+      "expected": 9039216.59639494,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/31/CO2e",
+      "actual": 5093239.114287829,
+      "expected": 5093239.114287829,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/31/OPEX",
+      "actual": 10048623.220225023,
+      "expected": 10048623.220225023,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/31/NPV",
+      "actual": 11787592.180473685,
+      "expected": 11787592.18047367,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/32/CO2e",
+      "actual": 6741994.4839559235,
+      "expected": 6741994.4839559235,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/32/OPEX",
+      "actual": 10361191.160798347,
+      "expected": 10361191.160798347,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/32/NPV",
+      "actual": 10109707.121316489,
+      "expected": 10109707.121316478,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/33/CO2e",
+      "actual": 5551042.004710183,
+      "expected": 5551042.004710183,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/33/OPEX",
+      "actual": 10501323.022521613,
+      "expected": 10501323.022521613,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/33/NPV",
+      "actual": 9357470.162317822,
+      "expected": 9357470.162317816,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/34/CO2e",
+      "actual": 5422991.288462426,
+      "expected": 5422991.288462426,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/34/OPEX",
+      "actual": 9162890.081813736,
+      "expected": 9162890.081813736,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/34/NPV",
+      "actual": 16542265.345657354,
+      "expected": 16542265.34565735,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/35/CO2e",
+      "actual": 6815218.603435363,
+      "expected": 6815218.603435363,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/35/OPEX",
+      "actual": 10620685.35787272,
+      "expected": 10620685.35787272,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/35/NPV",
+      "actual": 8716725.373378877,
+      "expected": 8716725.373378875,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/36/CO2e",
+      "actual": 4762462.57738699,
+      "expected": 4762462.57738699,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/36/OPEX",
+      "actual": 9527975.186640225,
+      "expected": 9527975.186640227,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/36/NPV",
+      "actual": 14582464.728915906,
+      "expected": 14582464.728915894,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/37/CO2e",
+      "actual": 5396828.168996158,
+      "expected": 5396828.168996158,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/37/OPEX",
+      "actual": 9344586.99241752,
+      "expected": 9344586.992417522,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/37/NPV",
+      "actual": 15566904.497587286,
+      "expected": 15566904.497587282,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/38/CO2e",
+      "actual": 6893936.537405166,
+      "expected": 6893936.537405166,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/38/OPEX",
+      "actual": 9779107.831734667,
+      "expected": 9779107.831734668,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/38/NPV",
+      "actual": 13234368.336503768,
+      "expected": 13234368.336503755,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/39/CO2e",
+      "actual": 6794304.471777881,
+      "expected": 6794304.471777881,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/39/OPEX",
+      "actual": 10016116.523294078,
+      "expected": 10016116.523294078,
+      "passed": true
+    },
+    {
+      "name": "flash_50kPa/39/NPV",
+      "actual": 11962090.24640757,
+      "expected": 11962090.246407557,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/0/CO2e",
+      "actual": 7413757.879817571,
+      "expected": 7413757.879817571,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/0/OPEX",
+      "actual": 10027076.311730351,
+      "expected": 10027076.31173035,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/0/NPV",
+      "actual": 12056709.49056673,
+      "expected": 12056709.49056673,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/1/CO2e",
+      "actual": 8340237.922204595,
+      "expected": 8340237.922204595,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/1/OPEX",
+      "actual": 10212224.407670293,
+      "expected": 10212224.407670295,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/1/NPV",
+      "actual": 11062822.454873908,
+      "expected": 11062822.45487389,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/2/CO2e",
+      "actual": 7963477.561121089,
+      "expected": 7963477.561121089,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/2/OPEX",
+      "actual": 10128103.67079356,
+      "expected": 10128103.67079356,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/2/NPV",
+      "actual": 11514388.048299368,
+      "expected": 11514388.048299354,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/3/CO2e",
+      "actual": 7717012.650679517,
+      "expected": 7717012.650679517,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/3/OPEX",
+      "actual": 10479916.874027796,
+      "expected": 10479916.874027794,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/3/NPV",
+      "actual": 9625831.863560129,
+      "expected": 9625831.863560118,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/4/CO2e",
+      "actual": 8298120.108530264,
+      "expected": 8298120.108530264,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/4/OPEX",
+      "actual": 10402473.35320302,
+      "expected": 10402473.35320302,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/4/NPV",
+      "actual": 10041553.726404013,
+      "expected": 10041553.726404004,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/5/CO2e",
+      "actual": 6570440.909199466,
+      "expected": 6570440.909199466,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/5/OPEX",
+      "actual": 10112160.784497047,
+      "expected": 10112160.784497047,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/5/NPV",
+      "actual": 11599970.50012631,
+      "expected": 11599970.500126287,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/6/CO2e",
+      "actual": 7630463.79591425,
+      "expected": 7630463.79591425,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/6/OPEX",
+      "actual": 10192967.354916837,
+      "expected": 10192967.354916837,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/6/NPV",
+      "actual": 11166195.568057423,
+      "expected": 11166195.568057418,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/7/CO2e",
+      "actual": 6329695.11899093,
+      "expected": 6329695.11899093,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/7/OPEX",
+      "actual": 9644162.197662698,
+      "expected": 9644162.197662696,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/7/NPV",
+      "actual": 14112217.389924744,
+      "expected": 14112217.389924735,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/8/CO2e",
+      "actual": 8487221.934435774,
+      "expected": 8487221.934435774,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/8/OPEX",
+      "actual": 10387201.284703368,
+      "expected": 10387201.28470337,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/8/NPV",
+      "actual": 10123535.184614308,
+      "expected": 10123535.184614286,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/9/CO2e",
+      "actual": 7869169.473514654,
+      "expected": 7869169.473514654,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/9/OPEX",
+      "actual": 10574877.18000738,
+      "expected": 10574877.180007381,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/9/NPV",
+      "actual": 9116078.757327007,
+      "expected": 9116078.757326987,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/10/CO2e",
+      "actual": 8212419.171408498,
+      "expected": 8212419.171408498,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/10/OPEX",
+      "actual": 9421506.939763028,
+      "expected": 9421506.93976303,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/10/NPV",
+      "actual": 15307445.313452022,
+      "expected": 15307445.31345198,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/11/CO2e",
+      "actual": 6913033.9292854685,
+      "expected": 6913033.9292854685,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/11/OPEX",
+      "actual": 9641734.822851831,
+      "expected": 9641734.822851831,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/11/NPV",
+      "actual": 14125247.695978068,
+      "expected": 14125247.69597805,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/12/CO2e",
+      "actual": 8305296.582721028,
+      "expected": 8305296.582721028,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/12/OPEX",
+      "actual": 9825746.982001826,
+      "expected": 9825746.98200183,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/12/NPV",
+      "actual": 13137458.442944914,
+      "expected": 13137458.44294488,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/13/CO2e",
+      "actual": 6579207.237184855,
+      "expected": 6579207.237184855,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/13/OPEX",
+      "actual": 9780169.722135073,
+      "expected": 9780169.722135073,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/13/NPV",
+      "actual": 13382120.14186222,
+      "expected": 13382120.141862199,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/14/CO2e",
+      "actual": 7715310.187678539,
+      "expected": 7715310.187678539,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/14/OPEX",
+      "actual": 10730293.919870159,
+      "expected": 10730293.91987016,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/14/NPV",
+      "actual": 8281791.57713713,
+      "expected": 8281791.5771371005,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/15/CO2e",
+      "actual": 7982866.854049645,
+      "expected": 7982866.854049645,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/15/OPEX",
+      "actual": 10702028.129855437,
+      "expected": 10702028.129855439,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/15/NPV",
+      "actual": 8433524.178580463,
+      "expected": 8433524.178580433,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/16/CO2e",
+      "actual": 6893599.612403055,
+      "expected": 6893599.612403055,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/16/OPEX",
+      "actual": 9576482.637376027,
+      "expected": 9576482.637376025,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/16/NPV",
+      "actual": 14475525.676779231,
+      "expected": 14475525.676779233,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/17/CO2e",
+      "actual": 8142502.70608998,
+      "expected": 8142502.70608998,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/17/OPEX",
+      "actual": 10424806.878081156,
+      "expected": 10424806.878081158,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/17/NPV",
+      "actual": 9921665.910517953,
+      "expected": 9921665.910517927,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/18/CO2e",
+      "actual": 6720512.960217237,
+      "expected": 6720512.960217237,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/18/OPEX",
+      "actual": 9538865.106555205,
+      "expected": 9538865.106555203,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/18/NPV",
+      "actual": 14677459.031847164,
+      "expected": 14677459.03184716,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/19/CO2e",
+      "actual": 8820601.585966721,
+      "expected": 8820601.585966721,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/19/OPEX",
+      "actual": 10925463.441423757,
+      "expected": 10925463.441423759,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/19/NPV",
+      "actual": 7234108.87616345,
+      "expected": 7234108.87616342,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/20/CO2e",
+      "actual": 8822509.17098303,
+      "expected": 8822509.17098303,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/20/OPEX",
+      "actual": 10459172.86279925,
+      "expected": 10459172.862799251,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/20/NPV",
+      "actual": 9737187.066667395,
+      "expected": 9737187.066667382,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/21/CO2e",
+      "actual": 6987444.146374169,
+      "expected": 6987444.146374169,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/21/OPEX",
+      "actual": 10399405.676561853,
+      "expected": 10399405.676561853,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/21/NPV",
+      "actual": 10058021.214378301,
+      "expected": 10058021.21437829,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/22/CO2e",
+      "actual": 7620964.645461179,
+      "expected": 7620964.645461179,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/22/OPEX",
+      "actual": 10317396.194344627,
+      "expected": 10317396.194344627,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/22/NPV",
+      "actual": 10498253.455308415,
+      "expected": 10498253.455308393,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/23/CO2e",
+      "actual": 8359881.829283078,
+      "expected": 8359881.829283078,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/23/OPEX",
+      "actual": 10912548.753261551,
+      "expected": 10912548.753261553,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/23/NPV",
+      "actual": 7303435.763211719,
+      "expected": 7303435.763211696,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/24/CO2e",
+      "actual": 8263129.636762357,
+      "expected": 8263129.636762357,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/24/OPEX",
+      "actual": 9993000.932040177,
+      "expected": 9993000.93204018,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/24/NPV",
+      "actual": 12239628.347703455,
+      "expected": 12239628.347703435,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/25/CO2e",
+      "actual": 6710287.375394169,
+      "expected": 6710287.375394169,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/25/OPEX",
+      "actual": 10394983.83225201,
+      "expected": 10394983.832252013,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/25/NPV",
+      "actual": 10081757.96258029,
+      "expected": 10081757.962580267,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/26/CO2e",
+      "actual": 7499615.517848817,
+      "expected": 7499615.517848817,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/26/OPEX",
+      "actual": 10509672.50331712,
+      "expected": 10509672.50331712,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/26/NPV",
+      "actual": 9466101.707873644,
+      "expected": 9466101.707873639,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/27/CO2e",
+      "actual": 7243074.917780908,
+      "expected": 7243074.917780908,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/27/OPEX",
+      "actual": 9278538.850701055,
+      "expected": 9278538.850701056,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/27/NPV",
+      "actual": 16074907.325497575,
+      "expected": 16074907.325497542,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/28/CO2e",
+      "actual": 6951581.743699241,
+      "expected": 6951581.743699241,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/28/OPEX",
+      "actual": 10351394.811286572,
+      "expected": 10351394.811286574,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/28/NPV",
+      "actual": 10315746.665602904,
+      "expected": 10315746.665602874,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/29/CO2e",
+      "actual": 7560141.766284737,
+      "expected": 7560141.766284737,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/29/OPEX",
+      "actual": 10350136.728176508,
+      "expected": 10350136.72817651,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/29/NPV",
+      "actual": 10322500.137663038,
+      "expected": 10322500.137663007,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/30/CO2e",
+      "actual": 8640305.083172688,
+      "expected": 8640305.083172688,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/30/OPEX",
+      "actual": 10927089.540874314,
+      "expected": 10927089.540874315,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/30/NPV",
+      "actual": 7225379.868422638,
+      "expected": 7225379.8684226135,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/31/CO2e",
+      "actual": 6573045.347513071,
+      "expected": 6573045.347513071,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/31/OPEX",
+      "actual": 10403267.982562536,
+      "expected": 10403267.982562536,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/31/NPV",
+      "actual": 10037288.104256533,
+      "expected": 10037288.104256526,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/32/CO2e",
+      "actual": 8725627.271019714,
+      "expected": 8725627.271019714,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/32/OPEX",
+      "actual": 10756532.086970897,
+      "expected": 10756532.086970897,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/32/NPV",
+      "actual": 8140943.387533141,
+      "expected": 8140943.387533124,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/33/CO2e",
+      "actual": 7170743.614085285,
+      "expected": 7170743.614085285,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/33/OPEX",
+      "actual": 10859893.315901896,
+      "expected": 10859893.315901898,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/33/NPV",
+      "actual": 7586093.579835838,
+      "expected": 7586093.579835816,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/34/CO2e",
+      "actual": 7003563.16866694,
+      "expected": 7003563.16866694,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/34/OPEX",
+      "actual": 9490808.061510202,
+      "expected": 9490808.061510203,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/34/NPV",
+      "actual": 14935432.379082806,
+      "expected": 14935432.379082795,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/35/CO2e",
+      "actual": 8821227.211954469,
+      "expected": 8821227.211954469,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/35/OPEX",
+      "actual": 10997688.973248288,
+      "expected": 10997688.973248288,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/35/NPV",
+      "actual": 6846397.518063899,
+      "expected": 6846397.51806388,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/36/CO2e",
+      "actual": 6141190.138940675,
+      "expected": 6141190.138940675,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/36/OPEX",
+      "actual": 9882082.797685023,
+      "expected": 9882082.797685025,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/36/NPV",
+      "actual": 12835044.115816906,
+      "expected": 12835044.11581688,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/37/CO2e",
+      "actual": 6969405.124931823,
+      "expected": 6969405.124931823,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/37/OPEX",
+      "actual": 9680162.08124735,
+      "expected": 9680162.08124735,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/37/NPV",
+      "actual": 13918967.670560393,
+      "expected": 13918967.670560379,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/38/CO2e",
+      "actual": 8923999.766838277,
+      "expected": 8923999.766838277,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/38/OPEX",
+      "actual": 10114493.72457076,
+      "expected": 10114493.724570762,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/38/NPV",
+      "actual": 11587447.125891525,
+      "expected": 11587447.1258915,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/39/CO2e",
+      "actual": 8793922.141366104,
+      "expected": 8793922.141366104,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/39/OPEX",
+      "actual": 10357538.17758139,
+      "expected": 10357538.177581392,
+      "passed": true
+    },
+    {
+      "name": "reflux_3/39/NPV",
+      "actual": 10282768.675281513,
+      "expected": 10282768.67528148,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/0/CO2e",
+      "actual": 5732168.193509081,
+      "expected": 5732168.193509081,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/0/OPEX",
+      "actual": 9686047.75992017,
+      "expected": 9686047.75992017,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/0/NPV",
+      "actual": 13466018.387793347,
+      "expected": 13466018.38779334,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/1/CO2e",
+      "actual": 6437045.533947267,
+      "expected": 6437045.533947267,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/1/OPEX",
+      "actual": 9896611.08483216,
+      "expected": 9896611.08483216,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/1/NPV",
+      "actual": 12335700.747960374,
+      "expected": 12335700.747960377,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/2/CO2e",
+      "actual": 6150401.646164378,
+      "expected": 6150401.646164378,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/2/OPEX",
+      "actual": 9786438.86850731,
+      "expected": 9786438.86850731,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/2/NPV",
+      "actual": 12927112.379513592,
+      "expected": 12927112.379513595,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/3/CO2e",
+      "actual": 5962888.129806496,
+      "expected": 5962888.129806496,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/3/OPEX",
+      "actual": 10103020.443505978,
+      "expected": 10103020.443505978,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/3/NPV",
+      "actual": 11227681.86939669,
+      "expected": 11227681.869396681,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/4/CO2e",
+      "actual": 6405001.786505775,
+      "expected": 6405001.786505775,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/4/OPEX",
+      "actual": 10067741.056021567,
+      "expected": 10067741.056021567,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/4/NPV",
+      "actual": 11417063.918776833,
+      "expected": 11417063.918776833,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/5/CO2e",
+      "actual": 5090562.33455917,
+      "expected": 5090562.33455917,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/5/OPEX",
+      "actual": 9740157.763077967,
+      "expected": 9740157.763077967,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/5/NPV",
+      "actual": 13175552.367244704,
+      "expected": 13175552.367244706,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/6/CO2e",
+      "actual": 5897040.703230816,
+      "expected": 5897040.703230816,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/6/OPEX",
+      "actual": 9834894.272346715,
+      "expected": 9834894.272346713,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/6/NPV",
+      "actual": 12667000.616328813,
+      "expected": 12667000.61632882,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/7/CO2e",
+      "actual": 4907399.994778304,
+      "expected": 4907399.994778304,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/7/OPEX",
+      "actual": 9298281.951601379,
+      "expected": 9298281.951601379,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/7/NPV",
+      "actual": 15547570.497829668,
+      "expected": 15547570.497829672,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/8/CO2e",
+      "actual": 6548872.7670105,
+      "expected": 6548872.7670105,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/8/OPEX",
+      "actual": 10027932.023844967,
+      "expected": 10027932.023844967,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/8/NPV",
+      "actual": 11630761.395831289,
+      "expected": 11630761.395831289,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/9/CO2e",
+      "actual": 6078650.900403504,
+      "expected": 6078650.900403504,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/9/OPEX",
+      "actual": 10246340.372104796,
+      "expected": 10246340.372104798,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/9/NPV",
+      "actual": 10458331.159805847,
+      "expected": 10458331.159805836,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/10/CO2e",
+      "actual": 6339799.466037206,
+      "expected": 6339799.466037206,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/10/OPEX",
+      "actual": 9126124.169950034,
+      "expected": 9126124.169950034,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/10/NPV",
+      "actual": 16471724.68050304,
+      "expected": 16471724.680503039,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/11/CO2e",
+      "actual": 5351211.291690218,
+      "expected": 5351211.291690218,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/11/OPEX",
+      "actual": 9287697.67104455,
+      "expected": 9287697.67104455,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/11/NPV",
+      "actual": 15604387.605098106,
+      "expected": 15604387.605098112,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/12/CO2e",
+      "actual": 6410461.735786792,
+      "expected": 6410461.735786792,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/12/OPEX",
+      "actual": 9465154.94605474,
+      "expected": 9465154.94605474,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/12/NPV",
+      "actual": 14651785.396975959,
+      "expected": 14651785.396975948,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/13/CO2e",
+      "actual": 5097231.864039621,
+      "expected": 5097231.864039621,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/13/OPEX",
+      "actual": 9448678.820348488,
+      "expected": 9448678.820348486,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/13/NPV",
+      "actual": 14740230.312678467,
+      "expected": 14740230.312678467,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/14/CO2e",
+      "actual": 5961592.875146469,
+      "expected": 5961592.875146469,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/14/OPEX",
+      "actual": 10360616.93494369,
+      "expected": 10360616.934943693,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/14/NPV",
+      "actual": 9844887.12889366,
+      "expected": 9844887.12889365,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/15/CO2e",
+      "actual": 6165153.25721608,
+      "expected": 6165153.25721608,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/15/OPEX",
+      "actual": 10335860.80892606,
+      "expected": 10335860.80892606,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/15/NPV",
+      "actual": 9977779.625454264,
+      "expected": 9977779.62545426,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/16/CO2e",
+      "actual": 5336425.425864102,
+      "expected": 5336425.425864102,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/16/OPEX",
+      "actual": 9252749.356685722,
+      "expected": 9252749.35668572,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/16/NPV",
+      "actual": 15791992.432380944,
+      "expected": 15791992.432380946,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/17/CO2e",
+      "actual": 6286606.16464716,
+      "expected": 6286606.16464716,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/17/OPEX",
+      "actual": 10027138.252270544,
+      "expected": 10027138.252270542,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/17/NPV",
+      "actual": 11635022.413332533,
+      "expected": 11635022.413332533,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/18/CO2e",
+      "actual": 5204738.985275755,
+      "expected": 5204738.985275755,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/18/OPEX",
+      "actual": 9190478.670922674,
+      "expected": 9190478.670922674,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/18/NPV",
+      "actual": 16126265.528571304,
+      "expected": 16126265.528571306,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/19/CO2e",
+      "actual": 6802512.080731602,
+      "expected": 6802512.080731602,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/19/OPEX",
+      "actual": 10545895.064482257,
+      "expected": 10545895.064482257,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/19/NPV",
+      "actual": 8850302.064375747,
+      "expected": 8850302.064375745,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/20/CO2e",
+      "actual": 6803963.39472806,
+      "expected": 6803963.39472806,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/20/OPEX",
+      "actual": 10138333.048208106,
+      "expected": 10138333.048208106,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/20/NPV",
+      "actual": 11038121.507828748,
+      "expected": 11038121.507828742,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/21/CO2e",
+      "actual": 5407823.494353296,
+      "expected": 5407823.494353296,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/21/OPEX",
+      "actual": 10083619.307899162,
+      "expected": 10083619.30789916,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/21/NPV",
+      "actual": 11331828.428719597,
+      "expected": 11331828.428719599,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/22/CO2e",
+      "actual": 5889813.633459803,
+      "expected": 5889813.633459803,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/22/OPEX",
+      "actual": 9975973.269125465,
+      "expected": 9975973.269125465,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/22/NPV",
+      "actual": 11909679.374675682,
+      "expected": 11909679.374675678,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/23/CO2e",
+      "actual": 6451990.858556334,
+      "expected": 6451990.858556334,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/23/OPEX",
+      "actual": 10510035.52615318,
+      "expected": 10510035.52615318,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/23/NPV",
+      "actual": 9042798.401268996,
+      "expected": 9042798.401268994,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/24/CO2e",
+      "actual": 6378380.60790284,
+      "expected": 6378380.60790284,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/24/OPEX",
+      "actual": 9660718.123259183,
+      "expected": 9660718.123259181,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/24/NPV",
+      "actual": 13601989.526834007,
+      "expected": 13601989.52683402,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/25/CO2e",
+      "actual": 5196959.235356977,
+      "expected": 5196959.235356977,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/25/OPEX",
+      "actual": 10059934.201134134,
+      "expected": 10059934.201134134,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/25/NPV",
+      "actual": 11458971.62418836,
+      "expected": 11458971.624188356,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/26/CO2e",
+      "actual": 5797489.733944907,
+      "expected": 5797489.733944907,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/26/OPEX",
+      "actual": 10174503.554976158,
+      "expected": 10174503.554976156,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/26/NPV",
+      "actual": 10843955.872105071,
+      "expected": 10843955.87210508,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/27/CO2e",
+      "actual": 5602310.509766061,
+      "expected": 5602310.509766061,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/27/OPEX",
+      "actual": 8974914.584850537,
+      "expected": 8974914.584850539,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/27/NPV",
+      "actual": 17283427.579957277,
+      "expected": 17283427.57995726,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/28/CO2e",
+      "actual": 5380538.9400588535,
+      "expected": 5380538.9400588535,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/28/OPEX",
+      "actual": 9977837.0240443,
+      "expected": 9977837.024044298,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/28/NPV",
+      "actual": 11899674.616905235,
+      "expected": 11899674.616905246,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/29/CO2e",
+      "actual": 5843538.8435558295,
+      "expected": 5843538.8435558295,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/29/OPEX",
+      "actual": 9998071.379485069,
+      "expected": 9998071.379485069,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/29/NPV",
+      "actual": 11791055.279255103,
+      "expected": 11791055.279255094,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/30/CO2e",
+      "actual": 6665340.297675885,
+      "expected": 6665340.297675885,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/30/OPEX",
+      "actual": 10559038.884801267,
+      "expected": 10559038.884801267,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/30/NPV",
+      "actual": 8779745.180988861,
+      "expected": 8779745.18098885,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/31/CO2e",
+      "actual": 5092543.823061717,
+      "expected": 5092543.823061717,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/31/OPEX",
+      "actual": 10047312.074537443,
+      "expected": 10047312.074537443,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/31/NPV",
+      "actual": 11526728.02170159,
+      "expected": 11526728.021701587,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/32/CO2e",
+      "actual": 6730254.4610668495,
+      "expected": 6730254.4610668495,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/32/OPEX",
+      "actual": 10358987.886250457,
+      "expected": 10358987.886250457,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/32/NPV",
+      "actual": 9853631.968361221,
+      "expected": 9853631.968361212,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/33/CO2e",
+      "actual": 5547279.969822601,
+      "expected": 5547279.969822601,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/33/OPEX",
+      "actual": 10499925.822542787,
+      "expected": 10499925.822542787,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/33/NPV",
+      "actual": 9097067.948584938,
+      "expected": 9097067.948584925,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/34/CO2e",
+      "actual": 5420087.043533394,
+      "expected": 5420087.043533394,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/34/OPEX",
+      "actual": 9162164.832483219,
+      "expected": 9162164.83248322,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/34/NPV",
+      "actual": 16278256.0570875,
+      "expected": 16278256.057087472,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/35/CO2e",
+      "actual": 6802988.064629988,
+      "expected": 6802988.064629988,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/35/OPEX",
+      "actual": 10618884.068245295,
+      "expected": 10618884.068245295,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/35/NPV",
+      "actual": 8458492.339193638,
+      "expected": 8458492.339193638,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/36/CO2e",
+      "actual": 4763983.101895392,
+      "expected": 4763983.101895392,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/36/OPEX",
+      "actual": 9526675.816219045,
+      "expected": 9526675.816219045,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/36/NPV",
+      "actual": 14321537.359747004,
+      "expected": 14321537.35974699,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/37/CO2e",
+      "actual": 5394099.186352416,
+      "expected": 5394099.186352416,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/37/OPEX",
+      "actual": 9343693.886281822,
+      "expected": 9343693.886281822,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/37/NPV",
+      "actual": 15303796.275278324,
+      "expected": 15303796.275278322,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/38/CO2e",
+      "actual": 6881178.680555069,
+      "expected": 6881178.680555069,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/38/OPEX",
+      "actual": 9778218.873095695,
+      "expected": 9778218.873095697,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/38/NPV",
+      "actual": 12971237.850162303,
+      "expected": 12971237.850162279,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/39/CO2e",
+      "actual": 6782214.033181652,
+      "expected": 6782214.033181652,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/39/OPEX",
+      "actual": 10015095.25053807,
+      "expected": 10015095.25053807,
+      "passed": true
+    },
+    {
+      "name": "preheater_area_6/39/NPV",
+      "actual": 11699670.030862518,
+      "expected": 11699670.030862518,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/0/CO2e",
+      "actual": 7230786.810114287,
+      "expected": 7230786.810114287,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/0/OPEX",
+      "actual": 10771600.94930766,
+      "expected": 10771600.949307658,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/0/NPV",
+      "actual": 20989689.32527946,
+      "expected": 20989689.325279478,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/1/CO2e",
+      "actual": 8133072.872569952,
+      "expected": 8133072.872569952,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/1/OPEX",
+      "actual": 10988664.259056505,
+      "expected": 10988664.259056503,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/1/NPV",
+      "actual": 19824479.343568765,
+      "expected": 19824479.343568765,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/2/CO2e",
+      "actual": 7766151.1827993225,
+      "expected": 7766151.1827993225,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/2/OPEX",
+      "actual": 10882395.575587507,
+      "expected": 10882395.575587505,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/2/NPV",
+      "actual": 20394936.556557,
+      "expected": 20394936.55655702,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/3/CO2e",
+      "actual": 7526122.425134064,
+      "expected": 7526122.425134064,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/3/OPEX",
+      "actual": 11250813.911615033,
+      "expected": 11250813.911615029,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/3/NPV",
+      "actual": 18417242.937671207,
+      "expected": 18417242.937671226,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/4/CO2e",
+      "actual": 8092054.918031459,
+      "expected": 8092054.918031459,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/4/OPEX",
+      "actual": 11187857.45085652,
+      "expected": 11187857.450856518,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/4/NPV",
+      "actual": 18755197.318694293,
+      "expected": 18755197.318694323,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/5/CO2e",
+      "actual": 6409492.109733478,
+      "expected": 6409492.109733478,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/5/OPEX",
+      "actual": 10848862.306351606,
+      "expected": 10848862.306351602,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/5/NPV",
+      "actual": 20574945.32947342,
+      "expected": 20574945.329473443,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/6/CO2e",
+      "actual": 7441833.695961872,
+      "expected": 7441833.695961872,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/6/OPEX",
+      "actual": 10945094.21724984,
+      "expected": 10945094.217249839,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/6/NPV",
+      "actual": 20058366.165231165,
+      "expected": 20058366.165231165,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/7/CO2e",
+      "actual": 6175033.123935599,
+      "expected": 6175033.123935599,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/7/OPEX",
+      "actual": 10347837.325137222,
+      "expected": 10347837.325137218,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/7/NPV",
+      "actual": 23264480.054954726,
+      "expected": 23264480.05495474,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/8/CO2e",
+      "actual": 8276218.563326888,
+      "expected": 8276218.563326888,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/8/OPEX",
+      "actual": 11158120.844435077,
+      "expected": 11158120.844435075,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/8/NPV",
+      "actual": 18914825.358387247,
+      "expected": 18914825.358387254,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/9/CO2e",
+      "actual": 7674305.844388258,
+      "expected": 7674305.844388258,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/9/OPEX",
+      "actual": 11380768.286848491,
+      "expected": 11380768.28684849,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/9/NPV",
+      "actual": 17719639.388899125,
+      "expected": 17719639.388899144,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/10/CO2e",
+      "actual": 8008591.964091154,
+      "expected": 8008591.964091154,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/10/OPEX",
+      "actual": 10129541.782333849,
+      "expected": 10129541.782333849,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/10/NPV",
+      "actual": 24436304.743944112,
+      "expected": 24436304.743944112,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/11/CO2e",
+      "actual": 6743138.700027826,
+      "expected": 6743138.700027826,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/11/OPEX",
+      "actual": 10340866.412161592,
+      "expected": 10340866.41216159,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/11/NPV",
+      "actual": 23301900.369747862,
+      "expected": 23301900.36974786,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/12/CO2e",
+      "actual": 8099043.986703909,
+      "expected": 8099043.986703909,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/12/OPEX",
+      "actual": 10539823.66660096,
+      "expected": 10539823.666600958,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/12/NPV",
+      "actual": 22233884.871989407,
+      "expected": 22233884.871989414,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/13/CO2e",
+      "actual": 6418029.514964305,
+      "expected": 6418029.514964305,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/13/OPEX",
+      "actual": 10505032.51106643,
+      "expected": 10505032.511066426,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/13/NPV",
+      "actual": 22420646.060469337,
+      "expected": 22420646.060469367,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/14/CO2e",
+      "actual": 7524464.420031578,
+      "expected": 7524464.420031578,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/14/OPEX",
+      "actual": 11530035.178571215,
+      "expected": 11530035.178571213,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/14/NPV",
+      "actual": 16918364.99399798,
+      "expected": 16918364.99399798,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/15/CO2e",
+      "actual": 7785034.146241506,
+      "expected": 7785034.146241506,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/15/OPEX",
+      "actual": 11500793.310932413,
+      "expected": 11500793.310932413,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/15/NPV",
+      "actual": 17075337.243688725,
+      "expected": 17075337.24368872,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/16/CO2e",
+      "actual": 6724211.88838149,
+      "expected": 6724211.88838149,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/16/OPEX",
+      "actual": 10285066.992152853,
+      "expected": 10285066.992152851,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/16/NPV",
+      "actual": 23601435.28996574,
+      "expected": 23601435.289965753,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/17/CO2e",
+      "actual": 7940501.288300092,
+      "expected": 7940501.288300092,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/17/OPEX",
+      "actual": 11179240.592425296,
+      "expected": 11179240.592425292,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/17/NPV",
+      "actual": 18801453.175875656,
+      "expected": 18801453.175875664,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/18/CO2e",
+      "actual": 6555645.198631755,
+      "expected": 6555645.198631755,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/18/OPEX",
+      "actual": 10230689.11430606,
+      "expected": 10230689.114306059,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/18/NPV",
+      "actual": 23893339.27928867,
+      "expected": 23893339.279288687,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/19/CO2e",
+      "actual": 8600892.381780328,
+      "expected": 8600892.381780328,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/19/OPEX",
+      "actual": 11739506.328373576,
+      "expected": 11739506.328373574,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/19/NPV",
+      "actual": 15793910.22127502,
+      "expected": 15793910.221275024,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/20/CO2e",
+      "actual": 8602750.15236838,
+      "expected": 8602750.15236838,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/20/OPEX",
+      "actual": 11257551.845705252,
+      "expected": 11257551.84570525,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/20/NPV",
+      "actual": 18381073.26870636,
+      "expected": 18381073.26870635,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/21/CO2e",
+      "actual": 6815605.778336879,
+      "expected": 6815605.778336879,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/21/OPEX",
+      "actual": 11194472.41489603,
+      "expected": 11194472.414896028,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/21/NPV",
+      "actual": 18719687.760969352,
+      "expected": 18719687.760969374,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/22/CO2e",
+      "actual": 7432582.6050944505,
+      "expected": 7432582.6050944505,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/22/OPEX",
+      "actual": 11090744.88331615,
+      "expected": 11090744.883316148,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/22/NPV",
+      "actual": 19276503.905139163,
+      "expected": 19276503.905139185,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/23/CO2e",
+      "actual": 8152203.8012011,
+      "expected": 8152203.8012011,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/23/OPEX",
+      "actual": 11713202.296250105,
+      "expected": 11713202.296250103,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/23/NPV",
+      "actual": 15935111.978610104,
+      "expected": 15935111.97861011,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/24/CO2e",
+      "actual": 8057978.18291519,
+      "expected": 8057978.18291519,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/24/OPEX",
+      "actual": 10738729.30199664,
+      "expected": 10738729.301996637,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/24/NPV",
+      "actual": 21166146.468618836,
+      "expected": 21166146.468618874,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/25/CO2e",
+      "actual": 6545686.643407467,
+      "expected": 6545686.643407467,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/25/OPEX",
+      "actual": 11179451.66068634,
+      "expected": 11179451.660686338,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/25/NPV",
+      "actual": 18800320.14770576,
+      "expected": 18800320.147705786,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/26/CO2e",
+      "actual": 7314402.372896799,
+      "expected": 7314402.372896799,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/26/OPEX",
+      "actual": 11305546.287797002,
+      "expected": 11305546.287797,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/26/NPV",
+      "actual": 18123435.978200402,
+      "expected": 18123435.978200413,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/27/CO2e",
+      "actual": 7064561.040860212,
+      "expected": 7064561.040860212,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/27/OPEX",
+      "actual": 9967931.482702767,
+      "expected": 9967931.482702766,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/27/NPV",
+      "actual": 25303839.35628963,
+      "expected": 25303839.356289618,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/28/CO2e",
+      "actual": 6780679.881804461,
+      "expected": 6780679.881804461,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/28/OPEX",
+      "actual": 11111199.971791467,
+      "expected": 11111199.971791465,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/28/NPV",
+      "actual": 19166699.658185646,
+      "expected": 19166699.658185646,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/29/CO2e",
+      "actual": 7373348.04671375,
+      "expected": 7373348.04671375,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/29/OPEX",
+      "actual": 11121148.158647638,
+      "expected": 11121148.158647636,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/29/NPV",
+      "actual": 19113297.143324215,
+      "expected": 19113297.143324215,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/30/CO2e",
+      "actual": 8425304.118528135,
+      "expected": 8425304.118528135,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/30/OPEX",
+      "actual": 11747367.8579449,
+      "expected": 11747367.857944898,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/30/NPV",
+      "actual": 15751709.018599989,
+      "expected": 15751709.018600006,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/31/CO2e",
+      "actual": 6412028.536082001,
+      "expected": 6412028.536082001,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/31/OPEX",
+      "actual": 11177541.206660528,
+      "expected": 11177541.206660526,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/31/NPV",
+      "actual": 18810575.589323487,
+      "expected": 18810575.58932349,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/32/CO2e",
+      "actual": 8508398.213803245,
+      "expected": 8508398.213803245,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/32/OPEX",
+      "actual": 11544203.92643306,
+      "expected": 11544203.926433058,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/32/NPV",
+      "actual": 16842306.232818734,
+      "expected": 16842306.232818734,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/33/CO2e",
+      "actual": 6994118.587468922,
+      "expected": 6994118.587468922,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/33/OPEX",
+      "actual": 11677713.929493194,
+      "expected": 11677713.929493194,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/33/NPV",
+      "actual": 16125615.842333585,
+      "expected": 16125615.842333585,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/34/CO2e",
+      "actual": 6831303.870567455,
+      "expected": 6831303.870567455,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/34/OPEX",
+      "actual": 10188236.145022703,
+      "expected": 10188236.1450227,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/34/NPV",
+      "actual": 24121229.58290315,
+      "expected": 24121229.58290317,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/35/CO2e",
+      "actual": 8601501.670251993,
+      "expected": 8601501.670251993,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/35/OPEX",
+      "actual": 11819356.960711297,
+      "expected": 11819356.960711295,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/35/NPV",
+      "actual": 15365266.827080578,
+      "expected": 15365266.82708058,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/36/CO2e",
+      "actual": 5991450.7385399975,
+      "expected": 5991450.7385399975,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/36/OPEX",
+      "actual": 10604526.929677553,
+      "expected": 10604526.929677552,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/36/NPV",
+      "actual": 21886553.542372573,
+      "expected": 21886553.54237256,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/37/CO2e",
+      "actual": 6798037.825566054,
+      "expected": 6798037.825566054,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/37/OPEX",
+      "actual": 10392399.784248596,
+      "expected": 10392399.784248592,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/37/NPV",
+      "actual": 23025265.87257527,
+      "expected": 23025265.872575283,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/38/CO2e",
+      "actual": 8701590.435937332,
+      "expected": 8701590.435937332,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/38/OPEX",
+      "actual": 10870266.533969374,
+      "expected": 10870266.533969373,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/38/NPV",
+      "actual": 20460046.04179605,
+      "expected": 20460046.041796073,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/39/CO2e",
+      "actual": 8574909.64074343,
+      "expected": 8574909.64074343,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/39/OPEX",
+      "actual": 11134363.259895226,
+      "expected": 11134363.259895224,
+      "passed": true
+    },
+    {
+      "name": "feed_plus_10/39/NPV",
+      "actual": 19042357.61927095,
+      "expected": 19042357.61927096,
+      "passed": true
+    },
+    {
+      "name": "기준/0/CO2e",
+      "actual": 5737177.115832618,
+      "expected": 5737177.115832618,
+      "passed": true
+    },
+    {
+      "name": "기준/0/OPEX",
+      "actual": 9687038.692287501,
+      "expected": 9687038.692287503,
+      "passed": true
+    },
+    {
+      "name": "기준/0/NPV",
+      "actual": 13471466.445881406,
+      "expected": 13471466.445881402,
+      "passed": true
+    },
+    {
+      "name": "기준/1/CO2e",
+      "actual": 6446808.153840923,
+      "expected": 6446808.153840923,
+      "passed": true
+    },
+    {
+      "name": "기준/1/OPEX",
+      "actual": 9897056.823882144,
+      "expected": 9897056.823882144,
+      "passed": true
+    },
+    {
+      "name": "기준/1/NPV",
+      "actual": 12344075.439278485,
+      "expected": 12344075.43927849,
+      "passed": true
+    },
+    {
+      "name": "기준/2/CO2e",
+      "actual": 6158231.137732479,
+      "expected": 6158231.137732479,
+      "passed": true
+    },
+    {
+      "name": "기준/2/OPEX",
+      "actual": 9787443.449365005,
+      "expected": 9787443.449365007,
+      "passed": true
+    },
+    {
+      "name": "기준/2/NPV",
+      "actual": 12932487.171616621,
+      "expected": 12932487.171616606,
+      "passed": true
+    },
+    {
+      "name": "기준/3/CO2e",
+      "actual": 5969453.028947039,
+      "expected": 5969453.028947039,
+      "passed": true
+    },
+    {
+      "name": "기준/3/OPEX",
+      "actual": 10104780.793603225,
+      "expected": 10104780.793603227,
+      "passed": true
+    },
+    {
+      "name": "기준/3/NPV",
+      "actual": 11228999.643006736,
+      "expected": 11228999.643006722,
+      "passed": true
+    },
+    {
+      "name": "기준/4/CO2e",
+      "actual": 6414548.303149103,
+      "expected": 6414548.303149103,
+      "passed": true
+    },
+    {
+      "name": "기준/4/OPEX",
+      "actual": 10068596.924646145,
+      "expected": 10068596.924646145,
+      "passed": true
+    },
+    {
+      "name": "기준/4/NPV",
+      "actual": 11423237.007831246,
+      "expected": 11423237.007831242,
+      "passed": true
+    },
+    {
+      "name": "기준/5/CO2e",
+      "actual": 5091244.262613365,
+      "expected": 5091244.262613365,
+      "passed": true
+    },
+    {
+      "name": "기준/5/OPEX",
+      "actual": 9741813.14249229,
+      "expected": 9741813.14249229,
+      "passed": true
+    },
+    {
+      "name": "기준/5/NPV",
+      "actual": 13177433.630316284,
+      "expected": 13177433.63031629,
+      "passed": true
+    },
+    {
+      "name": "기준/6/CO2e",
+      "actual": 5903161.5268794205,
+      "expected": 5903161.5268794205,
+      "passed": true
+    },
+    {
+      "name": "기준/6/OPEX",
+      "actual": 9836250.834481845,
+      "expected": 9836250.834481845,
+      "passed": true
+    },
+    {
+      "name": "기준/6/NPV",
+      "actual": 12670485.950013831,
+      "expected": 12670485.950013835,
+      "passed": true
+    },
+    {
+      "name": "기준/7/CO2e",
+      "actual": 4906846.674769324,
+      "expected": 4906846.674769324,
+      "passed": true
+    },
+    {
+      "name": "기준/7/OPEX",
+      "actual": 9299376.9598079,
+      "expected": 9299376.9598079,
+      "passed": true
+    },
+    {
+      "name": "기준/7/NPV",
+      "actual": 15552459.870035619,
+      "expected": 15552459.870035635,
+      "passed": true
+    },
+    {
+      "name": "기준/8/CO2e",
+      "actual": 6559389.550523254,
+      "expected": 6559389.550523254,
+      "passed": true
+    },
+    {
+      "name": "기준/8/OPEX",
+      "actual": 10029314.245729605,
+      "expected": 10029314.245729607,
+      "passed": true
+    },
+    {
+      "name": "기준/8/NPV",
+      "actual": 11634108.986310003,
+      "expected": 11634108.986310003,
+      "passed": true
+    },
+    {
+      "name": "기준/9/CO2e",
+      "actual": 6085996.504454996,
+      "expected": 6085996.504454996,
+      "passed": true
+    },
+    {
+      "name": "기준/9/OPEX",
+      "actual": 10247063.338548707,
+      "expected": 10247063.338548707,
+      "passed": true
+    },
+    {
+      "name": "기준/9/NPV",
+      "actual": 10465217.676420553,
+      "expected": 10465217.676420549,
+      "passed": true
+    },
+    {
+      "name": "기준/10/CO2e",
+      "actual": 6348906.257788564,
+      "expected": 6348906.257788564,
+      "passed": true
+    },
+    {
+      "name": "기준/10/OPEX",
+      "actual": 9126135.93445949,
+      "expected": 9126135.934459493,
+      "passed": true
+    },
+    {
+      "name": "기준/10/NPV",
+      "actual": 16482428.975414757,
+      "expected": 16482428.975414755,
+      "passed": true
+    },
+    {
+      "name": "기준/11/CO2e",
+      "actual": 5353651.038081144,
+      "expected": 5353651.038081144,
+      "passed": true
+    },
+    {
+      "name": "기준/11/OPEX",
+      "actual": 9288967.656643873,
+      "expected": 9288967.656643873,
+      "passed": true
+    },
+    {
+      "name": "기준/11/NPV",
+      "actual": 15608337.687265143,
+      "expected": 15608337.687265143,
+      "passed": true
+    },
+    {
+      "name": "기준/12/CO2e",
+      "actual": 6420045.0743651455,
+      "expected": 6420045.0743651455,
+      "passed": true
+    },
+    {
+      "name": "기준/12/OPEX",
+      "actual": 9466565.543372843,
+      "expected": 9466565.543372845,
+      "passed": true
+    },
+    {
+      "name": "기준/12/NPV",
+      "actual": 14654980.666280031,
+      "expected": 14654980.666280035,
+      "passed": true
+    },
+    {
+      "name": "기준/13/CO2e",
+      "actual": 5097958.771445921,
+      "expected": 5097958.771445921,
+      "passed": true
+    },
+    {
+      "name": "기준/13/OPEX",
+      "actual": 9449465.156366844,
+      "expected": 9449465.156366844,
+      "passed": true
+    },
+    {
+      "name": "기준/13/NPV",
+      "actual": 14746776.657290976,
+      "expected": 14746776.65729097,
+      "passed": true
+    },
+    {
+      "name": "기준/14/CO2e",
+      "actual": 5968149.03908079,
+      "expected": 5968149.03908079,
+      "passed": true
+    },
+    {
+      "name": "기준/14/OPEX",
+      "actual": 10362222.41752045,
+      "expected": 10362222.417520452,
+      "passed": true
+    },
+    {
+      "name": "기준/14/NPV",
+      "actual": 9847036.241438529,
+      "expected": 9847036.241438517,
+      "passed": true
+    },
+    {
+      "name": "기준/15/CO2e",
+      "actual": 6173082.233749278,
+      "expected": 6173082.233749278,
+      "passed": true
+    },
+    {
+      "name": "기준/15/OPEX",
+      "actual": 10337391.004148161,
+      "expected": 10337391.004148161,
+      "passed": true
+    },
+    {
+      "name": "기준/15/NPV",
+      "actual": 9980332.885421574,
+      "expected": 9980332.885421589,
+      "passed": true
+    },
+    {
+      "name": "기준/16/CO2e",
+      "actual": 5338765.456275499,
+      "expected": 5338765.456275499,
+      "passed": true
+    },
+    {
+      "name": "기준/16/OPEX",
+      "actual": 9253369.280542893,
+      "expected": 9253369.280542895,
+      "passed": true
+    },
+    {
+      "name": "기준/16/NPV",
+      "actual": 15799432.088311296,
+      "expected": 15799432.088311296,
+      "passed": true
+    },
+    {
+      "name": "기준/17/CO2e",
+      "actual": 6295354.220412754,
+      "expected": 6295354.220412754,
+      "passed": true
+    },
+    {
+      "name": "기준/17/OPEX",
+      "actual": 10029344.195916073,
+      "expected": 10029344.195916073,
+      "passed": true
+    },
+    {
+      "name": "기준/17/NPV",
+      "actual": 11633948.211758712,
+      "expected": 11633948.21175872,
+      "passed": true
+    },
+    {
+      "name": "기준/18/CO2e",
+      "actual": 5206190.9214376565,
+      "expected": 5206190.9214376565,
+      "passed": true
+    },
+    {
+      "name": "기준/18/OPEX",
+      "actual": 9191627.440510128,
+      "expected": 9191627.44051013,
+      "passed": true
+    },
+    {
+      "name": "기준/18/NPV",
+      "actual": 16130866.306183532,
+      "expected": 16130866.306183519,
+      "passed": true
+    },
+    {
+      "name": "기준/19/CO2e",
+      "actual": 6814739.409498334,
+      "expected": 6814739.409498334,
+      "passed": true
+    },
+    {
+      "name": "기준/19/OPEX",
+      "actual": 10547712.731683902,
+      "expected": 10547712.731683902,
+      "passed": true
+    },
+    {
+      "name": "기준/19/NPV",
+      "actual": 8851312.156036943,
+      "expected": 8851312.156036941,
+      "passed": true
+    },
+    {
+      "name": "기준/20/CO2e",
+      "actual": 6816200.511166238,
+      "expected": 6816200.511166238,
+      "passed": true
+    },
+    {
+      "name": "기준/20/OPEX",
+      "actual": 10138890.903044261,
+      "expected": 10138890.903044261,
+      "passed": true
+    },
+    {
+      "name": "기준/20/NPV",
+      "actual": 11045894.354305793,
+      "expected": 11045894.354305808,
+      "passed": true
+    },
+    {
+      "name": "기준/21/CO2e",
+      "actual": 5410645.033823386,
+      "expected": 5410645.033823386,
+      "passed": true
+    },
+    {
+      "name": "기준/21/OPEX",
+      "actual": 10084068.759031663,
+      "expected": 10084068.759031665,
+      "passed": true
+    },
+    {
+      "name": "기준/21/NPV",
+      "actual": 11340183.193337027,
+      "expected": 11340183.193337018,
+      "passed": true
+    },
+    {
+      "name": "기준/22/CO2e",
+      "actual": 5895885.717700799,
+      "expected": 5895885.717700799,
+      "passed": true
+    },
+    {
+      "name": "기준/22/OPEX",
+      "actual": 9976972.661371216,
+      "expected": 9976972.661371216,
+      "passed": true
+    },
+    {
+      "name": "기준/22/NPV",
+      "actual": 11915082.019585494,
+      "expected": 11915082.01958549,
+      "passed": true
+    },
+    {
+      "name": "기준/23/CO2e",
+      "actual": 6461854.269820633,
+      "expected": 6461854.269820633,
+      "passed": true
+    },
+    {
+      "name": "기준/23/OPEX",
+      "actual": 10512345.393483823,
+      "expected": 10512345.393483823,
+      "passed": true
+    },
+    {
+      "name": "기준/23/NPV",
+      "actual": 9041166.33058607,
+      "expected": 9041166.330586081,
+      "passed": true
+    },
+    {
+      "name": "기준/24/CO2e",
+      "actual": 6387747.591136909,
+      "expected": 6387747.591136909,
+      "passed": true
+    },
+    {
+      "name": "기준/24/OPEX",
+      "actual": 9661521.44682472,
+      "expected": 9661521.44682472,
+      "passed": true
+    },
+    {
+      "name": "기준/24/NPV",
+      "actual": 13608444.681187019,
+      "expected": 13608444.681187034,
+      "passed": true
+    },
+    {
+      "name": "기준/25/CO2e",
+      "actual": 5198358.704832602,
+      "expected": 5198358.704832602,
+      "passed": true
+    },
+    {
+      "name": "기준/25/OPEX",
+      "actual": 10060796.877029331,
+      "expected": 10060796.877029333,
+      "passed": true
+    },
+    {
+      "name": "기준/25/NPV",
+      "actual": 11465108.171370788,
+      "expected": 11465108.17137078,
+      "passed": true
+    },
+    {
+      "name": "기준/26/CO2e",
+      "actual": 5802939.185180684,
+      "expected": 5802939.185180684,
+      "passed": true
+    },
+    {
+      "name": "기준/26/OPEX",
+      "actual": 10175368.790397879,
+      "expected": 10175368.79039788,
+      "passed": true
+    },
+    {
+      "name": "기준/26/NPV",
+      "actual": 10850078.679582445,
+      "expected": 10850078.679582445,
+      "passed": true
+    },
+    {
+      "name": "기준/27/CO2e",
+      "actual": 5606443.6709886845,
+      "expected": 5606443.6709886845,
+      "passed": true
+    },
+    {
+      "name": "기준/27/OPEX",
+      "actual": 8975103.14133655,
+      "expected": 8975103.141336551,
+      "passed": true
+    },
+    {
+      "name": "기준/27/NPV",
+      "actual": 17293182.844026294,
+      "expected": 17293182.84402629,
+      "passed": true
+    },
+    {
+      "name": "기준/28/CO2e",
+      "actual": 5383176.472309517,
+      "expected": 5383176.472309517,
+      "passed": true
+    },
+    {
+      "name": "기준/28/OPEX",
+      "actual": 9979525.755427938,
+      "expected": 9979525.75542794,
+      "passed": true
+    },
+    {
+      "name": "기준/28/NPV",
+      "actual": 11901376.844433688,
+      "expected": 11901376.844433675,
+      "passed": true
+    },
+    {
+      "name": "기준/29/CO2e",
+      "actual": 5849298.850299502,
+      "expected": 5849298.850299502,
+      "passed": true
+    },
+    {
+      "name": "기준/29/OPEX",
+      "actual": 9999299.067063663,
+      "expected": 9999299.067063663,
+      "passed": true
+    },
+    {
+      "name": "기준/29/NPV",
+      "actual": 11795232.419951806,
+      "expected": 11795232.419951804,
+      "passed": true
+    },
+    {
+      "name": "기준/30/CO2e",
+      "actual": 6676642.539006275,
+      "expected": 6676642.539006275,
+      "passed": true
+    },
+    {
+      "name": "기준/30/OPEX",
+      "actual": 10560609.480278496,
+      "expected": 10560609.480278498,
+      "passed": true
+    },
+    {
+      "name": "기준/30/NPV",
+      "actual": 8782081.569755817,
+      "expected": 8782081.569755808,
+      "passed": true
+    },
+    {
+      "name": "기준/31/CO2e",
+      "actual": 5093239.114287829,
+      "expected": 5093239.114287829,
+      "passed": true
+    },
+    {
+      "name": "기준/31/OPEX",
+      "actual": 10048623.220225023,
+      "expected": 10048623.220225023,
+      "passed": true
+    },
+    {
+      "name": "기준/31/NPV",
+      "actual": 11530457.153834533,
+      "expected": 11530457.153834539,
+      "passed": true
+    },
+    {
+      "name": "기준/32/CO2e",
+      "actual": 6741994.4839559235,
+      "expected": 6741994.4839559235,
+      "passed": true
+    },
+    {
+      "name": "기준/32/OPEX",
+      "actual": 10361191.160798347,
+      "expected": 10361191.160798347,
+      "passed": true
+    },
+    {
+      "name": "기준/32/NPV",
+      "actual": 9852572.09467734,
+      "expected": 9852572.094677346,
+      "passed": true
+    },
+    {
+      "name": "기준/33/CO2e",
+      "actual": 5551042.004710183,
+      "expected": 5551042.004710183,
+      "passed": true
+    },
+    {
+      "name": "기준/33/OPEX",
+      "actual": 10501323.022521613,
+      "expected": 10501323.022521613,
+      "passed": true
+    },
+    {
+      "name": "기준/33/NPV",
+      "actual": 9100335.135678677,
+      "expected": 9100335.135678686,
+      "passed": true
+    },
+    {
+      "name": "기준/34/CO2e",
+      "actual": 5422991.288462426,
+      "expected": 5422991.288462426,
+      "passed": true
+    },
+    {
+      "name": "기준/34/OPEX",
+      "actual": 9162890.081813736,
+      "expected": 9162890.081813736,
+      "passed": true
+    },
+    {
+      "name": "기준/34/NPV",
+      "actual": 16285130.31901821,
+      "expected": 16285130.319018224,
+      "passed": true
+    },
+    {
+      "name": "기준/35/CO2e",
+      "actual": 6815218.603435363,
+      "expected": 6815218.603435363,
+      "passed": true
+    },
+    {
+      "name": "기준/35/OPEX",
+      "actual": 10620685.35787272,
+      "expected": 10620685.35787272,
+      "passed": true
+    },
+    {
+      "name": "기준/35/NPV",
+      "actual": 8459590.34673974,
+      "expected": 8459590.346739745,
+      "passed": true
+    },
+    {
+      "name": "기준/36/CO2e",
+      "actual": 4762462.57738699,
+      "expected": 4762462.57738699,
+      "passed": true
+    },
+    {
+      "name": "기준/36/OPEX",
+      "actual": 9527975.186640225,
+      "expected": 9527975.186640227,
+      "passed": true
+    },
+    {
+      "name": "기준/36/NPV",
+      "actual": 14325329.702276776,
+      "expected": 14325329.702276763,
+      "passed": true
+    },
+    {
+      "name": "기준/37/CO2e",
+      "actual": 5396828.168996158,
+      "expected": 5396828.168996158,
+      "passed": true
+    },
+    {
+      "name": "기준/37/OPEX",
+      "actual": 9344586.99241752,
+      "expected": 9344586.992417522,
+      "passed": true
+    },
+    {
+      "name": "기준/37/NPV",
+      "actual": 15309769.470948145,
+      "expected": 15309769.47094815,
+      "passed": true
+    },
+    {
+      "name": "기준/38/CO2e",
+      "actual": 6893936.537405166,
+      "expected": 6893936.537405166,
+      "passed": true
+    },
+    {
+      "name": "기준/38/OPEX",
+      "actual": 9779107.831734667,
+      "expected": 9779107.831734668,
+      "passed": true
+    },
+    {
+      "name": "기준/38/NPV",
+      "actual": 12977233.30986464,
+      "expected": 12977233.309864623,
+      "passed": true
+    },
+    {
+      "name": "기준/39/CO2e",
+      "actual": 6794304.471777881,
+      "expected": 6794304.471777881,
+      "passed": true
+    },
+    {
+      "name": "기준/39/OPEX",
+      "actual": 10016116.523294078,
+      "expected": 10016116.523294078,
+      "passed": true
+    },
+    {
+      "name": "기준/39/NPV",
+      "actual": 11704955.219768424,
+      "expected": 11704955.21976843,
+      "passed": true
+    }
+  ],
+  "native_conditions": 5,
+  "samples_per_condition": 40,
+  "common_draws_verified": true,
+  "reused_count": 5,
+  "study_id": "4ad33e20-f7d4-4eab-a4ad-0c848b0434e7",
+  "plan_id": "6044ec60-4c56-4cdd-9455-b80fe3c5a4fe",
+  "run_id": "6969e6b7-ebcb-4740-8890-6c4bf04a3363"
+}

@@ -1,0 +1,20 @@
+{
+  "annual_operating_hours": 8000,
+  "consumers": [
+    {
+      "tag": "P1",
+      "utility": "electricity",
+      "dimension": "power",
+      "demand": {
+        "value": 1,
+        "unit": "kW"
+      }
+    },
+    {
+      "tag": "N1",
+      "utility": "nitrogen",
+      "dimension": "mass_flow",
+      "demand": 0.01
+    }
+  ]
+}

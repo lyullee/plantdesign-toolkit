@@ -1,0 +1,74 @@
+{
+  "values": {
+    "cycle_time": 3600.0,
+    "completed_batches_per_vessel": 10,
+    "completed_batches": 20,
+    "annual_product_mass": 200.0,
+    "longest_step": "process",
+    "required_parallel_vessels": 2
+  },
+  "units": {
+    "cycle_time": "s",
+    "completed_batches": "1",
+    "completed_batches_per_vessel": "1",
+    "annual_product_mass": "kg",
+    "required_parallel_vessels": "1"
+  },
+  "normalized_inputs": {
+    "batch_product_mass": 10.0,
+    "annual_operating_hours": 10.0,
+    "availability": 1.0,
+    "parallel_vessels": 2,
+    "steps": [
+      {
+        "name": "fill",
+        "duration": 900.0
+      },
+      {
+        "name": "process",
+        "duration": 2700.0
+      }
+    ],
+    "target_annual_mass": 200.0
+  },
+  "input_units": {
+    "batch_product_mass": "kg",
+    "availability": "1",
+    "target_annual_mass": "kg"
+  },
+  "warnings": [],
+  "assumptions": [
+    "같은 용기에서 모든 단계를 순차 수행",
+    "동일 레시피의 독립 병렬 용기; 용기 간 공유 자원·세척 간섭 없음",
+    "연간 운전시간에 availability를 적용한 뒤 완성 배치만 산정"
+  ],
+  "checks": {
+    "target_satisfied": true
+  },
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "batch.capacity",
+    "name": "배치 사이클·생산능력",
+    "module_ids": [
+      "P06"
+    ],
+    "required_inputs": [
+      "batch_product_mass",
+      "annual_operating_hours",
+      "steps"
+    ],
+    "optional_inputs": [
+      "availability",
+      "parallel_vessels",
+      "target_annual_mass"
+    ],
+    "scope": "독립 병렬 용기·순차 레시피·완성 배치 기준",
+    "equations": [
+      "cycle=sum(step times)",
+      "annual=mass_per_batch*floor(available_time/cycle)*vessels"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

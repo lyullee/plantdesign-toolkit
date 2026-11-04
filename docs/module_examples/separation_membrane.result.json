@@ -1,0 +1,66 @@
+{
+  "values": {
+    "permeate_flow": 0.005,
+    "retentate_flow": 0.005,
+    "membrane_area": 499.99999999999994,
+    "permeate_concentration": 0.09999999999999998,
+    "retentate_concentration": 1.9,
+    "performance_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+  },
+  "units": {
+    "permeate_flow": "m3/s",
+    "retentate_flow": "m3/s",
+    "membrane_area": "m2",
+    "permeate_concentration": "kg/m3",
+    "retentate_concentration": "kg/m3"
+  },
+  "normalized_inputs": {
+    "feed_volume_flow": 0.01,
+    "water_recovery": 0.5,
+    "solute_rejection": 0.9,
+    "feed_concentration_kg_m3": 1.0,
+    "hydraulic_permeability_m_Pa_s": 1e-10,
+    "pressure_difference": 200000.0,
+    "osmotic_pressure_difference": 100000.0,
+    "performance_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+  },
+  "input_units": {
+    "feed_volume_flow": "m3/s",
+    "water_recovery": "1",
+    "solute_rejection": "1",
+    "pressure_difference": "Pa",
+    "osmotic_pressure_difference": "Pa"
+  },
+  "warnings": [],
+  "assumptions": [
+    "지정 투과도·배제율 일정; 용매 부피수지·용질 질량수지",
+    "농도분극·오염·막 수명·축방향 압력손실 별도"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "separation.membrane",
+    "name": "막분리 투과량·면적·물질수지",
+    "module_ids": [
+      "E15"
+    ],
+    "required_inputs": [
+      "feed_volume_flow",
+      "water_recovery",
+      "solute_rejection",
+      "feed_concentration_kg_m3",
+      "hydraulic_permeability_m_Pa_s",
+      "pressure_difference",
+      "osmotic_pressure_difference",
+      "performance_source"
+    ],
+    "optional_inputs": [],
+    "scope": "지정 투과도·배제율 일정",
+    "equations": [
+      "J=Lp(deltaP-deltaPi); A=Qp/J"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

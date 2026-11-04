@@ -1,0 +1,28 @@
+{
+  "scenarios": [
+    {
+      "name": "유량 20% 증가",
+      "parameters": {
+        "flow": {
+          "value": 43.2,
+          "unit": "m3/h"
+        }
+      }
+    },
+    {
+      "name": "양정 여유 증가",
+      "parameters": {
+        "head_margin": 0.2
+      }
+    },
+    {
+      "name": "스팀 단가 증가",
+      "parameters": {
+        "steam_price": {
+          "value": 0.04,
+          "unit": "USD/kg"
+        }
+      }
+    }
+  ]
+}

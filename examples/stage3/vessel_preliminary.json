@@ -1,0 +1,13 @@
+{
+  "design_pressure_difference": 1000000.0,
+  "inside_diameter": 1,
+  "straight_length": 3,
+  "allowable_stress": 100000000.0,
+  "joint_efficiency": 0.85,
+  "corrosion_allowance": 0.002,
+  "minimum_fabrication_thickness": 0.005,
+  "material_density": 7850,
+  "code_basis": "문헌 예비 내압식; 실제 코드 검토 별도",
+  "code_edition": "Towler/Sinnott 2판 2013; 인증 규격 아님",
+  "stress_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+}

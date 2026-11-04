@@ -1,0 +1,10 @@
+{
+  "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님",
+  "drying_flux": 0.5,
+  "inlet_humidity_ratio": 0.01,
+  "inlet_moisture_fraction": 0.5,
+  "latent_heat": 1000,
+  "outlet_humidity_ratio": 0.11,
+  "outlet_moisture_fraction": 0,
+  "wet_feed_mass_flow": 10
+}

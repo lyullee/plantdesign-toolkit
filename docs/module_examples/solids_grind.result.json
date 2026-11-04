@@ -1,0 +1,58 @@
+{
+  "values": {
+    "specific_grinding_energy": 35999.99999999996,
+    "shaft_power": 35999.99999999996,
+    "drive_power": 39999.999999999956
+  },
+  "units": {
+    "specific_grinding_energy": "J/kg",
+    "shaft_power": "W",
+    "drive_power": "W"
+  },
+  "normalized_inputs": {
+    "mass_flow": 1.0,
+    "feed_p80": 9.999999999999999e-05,
+    "product_p80": 2.4999999999999998e-05,
+    "bond_work_index": 36000.0,
+    "drive_efficiency": 0.9,
+    "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+  },
+  "input_units": {
+    "mass_flow": "kg/s",
+    "feed_p80": "m",
+    "product_p80": "m",
+    "bond_work_index": "J/kg",
+    "drive_efficiency": "1"
+  },
+  "warnings": [],
+  "assumptions": [
+    "Bond 80% 통과입도 식, 원식 입도 단위 um·일지수 kWh/t",
+    "시험으로 확보한 Bond 일지수 사용; 습식·폐회로 보정은 별도"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "solids.grind",
+    "name": "Bond 분쇄 동력",
+    "module_ids": [
+      "E16"
+    ],
+    "required_inputs": [
+      "mass_flow",
+      "feed_p80",
+      "product_p80",
+      "bond_work_index",
+      "coefficient_source"
+    ],
+    "optional_inputs": [
+      "drive_efficiency"
+    ],
+    "scope": "시험 일지수와 80% 통과입도, 원식 입도 um",
+    "equations": [
+      "W=10*Wi*(1/sqrt(P80_um)-1/sqrt(F80_um))"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "mode": "vapor_liquid",
+  "continuous_volume_flow": 0.1,
+  "light_density": 2,
+  "heavy_density": 1000,
+  "residence_time": 120,
+  "working_fraction": 0.7,
+  "souders_brown_coefficient": 0.1,
+  "liquid_volume_flow": 0.001
+}

@@ -1,0 +1,71 @@
+{
+  "values": {
+    "mixed_temperature": 295.15,
+    "mixed_concentrations_kg_m3": {
+      "A": 0.002
+    },
+    "thermal_discharge": 84000000.0,
+    "mixing_basis": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+  },
+  "units": {
+    "mixed_temperature": "K",
+    "mixed_concentrations_kg_m3": "kg/m3",
+    "thermal_discharge": "W"
+  },
+  "normalized_inputs": {
+    "receiving_volume_flow": 9.0,
+    "effluent_volume_flow": 1.0,
+    "receiving_temperature": 293.15,
+    "effluent_temperature": 313.15,
+    "density": 1000.0,
+    "heat_capacity": 4200.0,
+    "mixing_basis": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+    "receiving_concentrations_kg_m3": {
+      "A": 0.001
+    },
+    "effluent_concentrations_kg_m3": {
+      "A": 0.011
+    }
+  },
+  "input_units": {
+    "receiving_volume_flow": "m3/s",
+    "effluent_volume_flow": "m3/s",
+    "receiving_temperature": "K",
+    "effluent_temperature": "K",
+    "density": "kg/m3",
+    "heat_capacity": "J/(kg*K)"
+  },
+  "warnings": [],
+  "assumptions": [
+    "정상 완전 혼합·동일 밀도/비열·무반응·외부 열교환 없음",
+    "열오염 예비 부하와 희석 수지이며 혼합대·수생태 영향·방류 허가 모델 아님"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "environment.receiving_water",
+    "name": "방류 수질·열오염 완전혼합 수지",
+    "module_ids": [
+      "S05"
+    ],
+    "required_inputs": [
+      "receiving_volume_flow",
+      "effluent_volume_flow",
+      "receiving_temperature",
+      "effluent_temperature",
+      "density",
+      "heat_capacity",
+      "mixing_basis",
+      "receiving_concentrations_kg_m3",
+      "effluent_concentrations_kg_m3"
+    ],
+    "optional_inputs": [],
+    "scope": "단순 완전혼합·열부하; 방류 허가 모델 아님",
+    "equations": [
+      "Cmix=sum(Q*C)/sum(Q); heat=Q*rho*Cp*dT"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

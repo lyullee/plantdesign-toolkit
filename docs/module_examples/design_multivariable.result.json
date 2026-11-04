@@ -1,0 +1,166 @@
+{
+  "values": {
+    "best": {
+      "inputs": {
+        "area": 15,
+        "total_fouling_resistance_m2_K_W": 0
+      },
+      "objective": 60000.0,
+      "feasible": true,
+      "violations": []
+    },
+    "evaluations": [
+      {
+        "inputs": {
+          "area": 5,
+          "total_fouling_resistance_m2_K_W": 0
+        },
+        "objective": 33333.33333333333,
+        "feasible": true,
+        "violations": []
+      },
+      {
+        "inputs": {
+          "area": 5,
+          "total_fouling_resistance_m2_K_W": 0.001
+        },
+        "objective": 31250.000000000007,
+        "feasible": true,
+        "violations": []
+      },
+      {
+        "inputs": {
+          "area": 5,
+          "total_fouling_resistance_m2_K_W": 0.002
+        },
+        "objective": 29411.764705882353,
+        "feasible": true,
+        "violations": []
+      },
+      {
+        "inputs": {
+          "area": 10,
+          "total_fouling_resistance_m2_K_W": 0
+        },
+        "objective": 50000.0,
+        "feasible": true,
+        "violations": []
+      },
+      {
+        "inputs": {
+          "area": 10,
+          "total_fouling_resistance_m2_K_W": 0.001
+        },
+        "objective": 47619.047619047626,
+        "feasible": true,
+        "violations": []
+      },
+      {
+        "inputs": {
+          "area": 10,
+          "total_fouling_resistance_m2_K_W": 0.002
+        },
+        "objective": 45454.54545454545,
+        "feasible": true,
+        "violations": []
+      },
+      {
+        "inputs": {
+          "area": 15,
+          "total_fouling_resistance_m2_K_W": 0
+        },
+        "objective": 60000.0,
+        "feasible": true,
+        "violations": []
+      },
+      {
+        "inputs": {
+          "area": 15,
+          "total_fouling_resistance_m2_K_W": 0.001
+        },
+        "objective": 57692.3076923077,
+        "feasible": true,
+        "violations": []
+      },
+      {
+        "inputs": {
+          "area": 15,
+          "total_fouling_resistance_m2_K_W": 0.002
+        },
+        "objective": 55555.555555555555,
+        "feasible": true,
+        "violations": []
+      }
+    ],
+    "feasible_count": 9,
+    "evaluated_count": 9
+  },
+  "units": {},
+  "normalized_inputs": {
+    "method": "thermal.exchanger_rating",
+    "base_inputs": {
+      "arrangement": "countercurrent",
+      "hot_inlet_temperature": 400,
+      "cold_inlet_temperature": 300,
+      "hot_mass_flow": 1,
+      "cold_mass_flow": 1,
+      "hot_heat_capacity": 1000,
+      "cold_heat_capacity": 1000,
+      "clean_overall_coefficient": 100,
+      "total_fouling_resistance_m2_K_W": 0.001,
+      "area": 10,
+      "coefficient_source": "고도화 검증용 가정값. 실측 속도상수·열전달·시장 분포·상관 자료 아님."
+    },
+    "variables": {
+      "area": [
+        5,
+        10,
+        15
+      ],
+      "total_fouling_resistance_m2_K_W": [
+        0,
+        0.001,
+        0.002
+      ]
+    },
+    "objective": "heat_duty",
+    "direction": "max",
+    "constraints": {
+      "cold_outlet_temperature": {
+        "maximum": 360
+      }
+    }
+  },
+  "input_units": {},
+  "warnings": [],
+  "assumptions": [
+    "유한 후보 조합 전수 탐색·제약 검사; 연속/전역 최적성 보장 없음",
+    "입력값·단위·각 계산기의 물리 유효범위를 유지하며 실패 조합을 별도 기록"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "design.multivariable",
+    "name": "다변수 제약 조합 탐색",
+    "module_ids": [
+      "C06"
+    ],
+    "required_inputs": [
+      "method",
+      "base_inputs",
+      "variables",
+      "objective",
+      "direction"
+    ],
+    "optional_inputs": [
+      "constraints"
+    ],
+    "scope": "1~4변수·2500개 유한 조합 내 최선; 연속 전역 최적성 보장 없음",
+    "equations": [
+      "feasible Cartesian grid argmin/argmax"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "values": {
+    "receiver_level_dBA": 62.01820131641885,
+    "sources": [
+      {
+        "name": "P1",
+        "receiver_dBA": 59.00790135977904
+      },
+      {
+        "name": "P2",
+        "receiver_dBA": 59.00790135977904
+      }
+    ],
+    "acoustic_basis": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+  },
+  "units": {
+    "receiver_level_dBA": "dBA"
+  },
+  "normalized_inputs": {
+    "acoustic_basis": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+    "sources": [
+      {
+        "name": "P1",
+        "sound_power_dBA": 90,
+        "distance": 10,
+        "directivity_factor": 1,
+        "additional_attenuation_dB": 0
+      },
+      {
+        "name": "P2",
+        "sound_power_dBA": 90,
+        "distance": 10,
+        "directivity_factor": 1,
+        "additional_attenuation_dB": 0
+      }
+    ]
+  },
+  "input_units": {},
+  "warnings": [],
+  "assumptions": [
+    "독립 점음원·자유음장 기하 감쇠와 지정 지향성/추가 감쇠; 대수 합산",
+    "A 가중 음향파워 입력; 반사·회절·기상·주파수별 전파·법적 소음 적합 판정 별도"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "environment.noise",
+    "name": "복수 음원 예비 소음 합산",
+    "module_ids": [
+      "S05"
+    ],
+    "required_inputs": [
+      "acoustic_basis",
+      "sources"
+    ],
+    "optional_inputs": [],
+    "scope": "독립 점음원 자유음장·지정 감쇠; 법적 적합 판정 별도",
+    "equations": [
+      "Lp=Lw+10log(Qdirectivity/(4pi*r^2)); total=10log(sum(10^(Lp/10)))"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

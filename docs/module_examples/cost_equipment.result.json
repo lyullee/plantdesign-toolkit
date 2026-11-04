@@ -1,0 +1,90 @@
+{
+  "values": {
+    "scaled_base_cost": 11.774100225154749,
+    "index_factor": 1,
+    "corrected_unit_cost": 11.774100225154749,
+    "total_purchase_cost": 11.774100225154749,
+    "currency": "USD",
+    "basis_date": "2026-11-04",
+    "target_date": "2026-11-04",
+    "basis_note": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+  },
+  "units": {
+    "scaled_base_cost": "USD",
+    "index_factor": "1",
+    "corrected_unit_cost": "USD",
+    "total_purchase_cost": "USD"
+  },
+  "normalized_inputs": {
+    "capacity_dimension": "area",
+    "capacity": 0.13862943611198905,
+    "reference_capacity": 10.0,
+    "scaling_exponent": 0.5,
+    "base_currency": "USD",
+    "base_cost": 100.0,
+    "target_currency": "USD",
+    "basis_date": "2026-11-04",
+    "target_date": "2026-11-04",
+    "basis_note": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님",
+    "material_factor": 1.0,
+    "pressure_factor": 1.0,
+    "location_factor": 1.0,
+    "quantity": 1,
+    "exchange_rate": 1.0,
+    "allow_extrapolation": false
+  },
+  "input_units": {
+    "capacity": "m2",
+    "reference_capacity": "m2",
+    "base_cost": "USD"
+  },
+  "warnings": [],
+  "assumptions": [
+    "사용자가 제공한 기준비용·용량지수·보정계수 사용",
+    "환율은 기준통화 1단위당 목표통화",
+    "용량 지수를 0.6으로 자동 가정하지 않음",
+    "계산식의 문헌 출처와 기준 견적의 출처는 별도 관리"
+  ],
+  "checks": {
+    "within_capacity_range": true
+  },
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "cost.equipment",
+    "name": "장치 구매비·보정",
+    "module_ids": [
+      "C01"
+    ],
+    "required_inputs": [
+      "capacity_dimension",
+      "capacity",
+      "reference_capacity",
+      "base_cost",
+      "scaling_exponent",
+      "base_currency",
+      "basis_date",
+      "target_date",
+      "basis_note"
+    ],
+    "optional_inputs": [
+      "target_currency",
+      "material_factor",
+      "pressure_factor",
+      "location_factor",
+      "quantity",
+      "base_index",
+      "target_index",
+      "exchange_rate",
+      "minimum_capacity",
+      "maximum_capacity",
+      "allow_extrapolation"
+    ],
+    "scope": "사용자 제공 기준비용·지수; 통화 변경은 환율 필수, 날짜 변경은 비용지수 필수",
+    "equations": [
+      "C=Cref*(S/Sref)^n*material*pressure*location*(I/Iref)*fx"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

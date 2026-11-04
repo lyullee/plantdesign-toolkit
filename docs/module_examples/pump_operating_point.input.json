@@ -1,0 +1,17 @@
+{
+  "static_head": 10,
+  "system_resistance_s2_m5": 100000,
+  "density": 1000,
+  "pump_efficiency": 0.8,
+  "curve_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+  "curve": [
+    {
+      "volume_flow": 0,
+      "head": 30
+    },
+    {
+      "volume_flow": 0.02,
+      "head": 10
+    }
+  ]
+}

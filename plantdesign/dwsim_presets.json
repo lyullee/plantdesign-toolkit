@@ -1,0 +1,549 @@
+[
+  {
+    "id": "pump",
+    "name": "펌프",
+    "model_origin": "package",
+    "model": "models/water_pump.dwxml",
+    "description": "물 / IAPWS-IF97 · 20°C, 10 kg/s, 승압 300 kPa 기준. 축동력과 기존 예비 선정 결과를 함께 확인합니다.",
+    "controls": [
+      {
+        "key": "feed_mass",
+        "label": "공급 질량 유량",
+        "tag": "FEED",
+        "property": "PROP_MS_2",
+        "default": {
+          "value": 10,
+          "unit": "kg/s"
+        },
+        "minimum": 0.001,
+        "maximum": 1000
+      },
+      {
+        "key": "pressure_rise",
+        "label": "펌프 승압",
+        "tag": "P-101",
+        "property": "PROP_PU_0",
+        "default": {
+          "value": 300000,
+          "unit": "Pa"
+        },
+        "minimum": 100,
+        "maximum": 10000000.0
+      },
+      {
+        "key": "efficiency",
+        "label": "펌프 효율",
+        "tag": "P-101",
+        "property": "PROP_PU_1",
+        "default": {
+          "value": 75,
+          "unit": "%"
+        },
+        "minimum": 1,
+        "maximum": 100
+      }
+    ],
+    "outputs": [
+      {
+        "key": "feed_mass",
+        "tag": "FEED",
+        "property": "PROP_MS_2"
+      },
+      {
+        "key": "feed_temperature",
+        "tag": "FEED",
+        "property": "PROP_MS_0"
+      },
+      {
+        "key": "feed_pressure",
+        "tag": "FEED",
+        "property": "PROP_MS_1"
+      },
+      {
+        "key": "feed_enthalpy",
+        "tag": "FEED",
+        "property": "PROP_MS_7"
+      },
+      {
+        "key": "product_mass",
+        "tag": "PRODUCT",
+        "property": "PROP_MS_2"
+      },
+      {
+        "key": "product_temperature",
+        "tag": "PRODUCT",
+        "property": "PROP_MS_0"
+      },
+      {
+        "key": "product_pressure",
+        "tag": "PRODUCT",
+        "property": "PROP_MS_1"
+      },
+      {
+        "key": "product_enthalpy",
+        "tag": "PRODUCT",
+        "property": "PROP_MS_7"
+      },
+      {
+        "key": "volume_flow",
+        "tag": "FEED",
+        "property": "PROP_MS_4"
+      },
+      {
+        "key": "density",
+        "tag": "FEED",
+        "property": "PROP_MS_5"
+      },
+      {
+        "key": "pump_efficiency",
+        "tag": "P-101",
+        "property": "PROP_PU_1"
+      },
+      {
+        "key": "shaft_power",
+        "tag": "P-101",
+        "property": "PROP_PU_3"
+      }
+    ],
+    "mapping": {
+      "method": "pump.size",
+      "inputs": {
+        "motor_efficiency": 0.9
+      },
+      "bindings": {
+        "volume_flow": "volume_flow",
+        "density": "density",
+        "source_pressure": "feed_pressure",
+        "destination_pressure": "product_pressure",
+        "pump_efficiency": "pump_efficiency"
+      }
+    },
+    "assumptions": [
+      "물 단상 펌프 기준 모델. 모터 효율 0.9는 설계 모듈 가정이며 DWSIM 축동력과 전기 동력을 구분합니다.",
+      "DWSIM Classic 펌프 효율 getter/setter의 0~100 값을 %로 명시합니다."
+    ]
+  },
+  {
+    "id": "exchanger",
+    "name": "열교환기",
+    "model_origin": "engine",
+    "model": "samples/Heat Exchanger Sizing and Design.dwxml",
+    "description": "DWSIM 배포 열교환기 예제 · 실제 열부하·온도·U·보정계수로 면적을 계산합니다.",
+    "controls": [
+      {
+        "key": "water_flow",
+        "label": "냉각측 물 질량 유량",
+        "tag": "water",
+        "property": "PROP_MS_2",
+        "default": {
+          "value": 155.047236194625,
+          "unit": "kg/s"
+        },
+        "minimum": 1,
+        "maximum": 1000
+      },
+      {
+        "key": "water_temperature",
+        "label": "물 입구 온도",
+        "tag": "water",
+        "property": "PROP_MS_0",
+        "default": {
+          "value": 304.261111,
+          "unit": "K"
+        },
+        "minimum": 280,
+        "maximum": 310
+      }
+    ],
+    "outputs": [
+      {
+        "key": "cold_in_mass",
+        "tag": "water",
+        "property": "PROP_MS_2"
+      },
+      {
+        "key": "cold_in_temperature",
+        "tag": "water",
+        "property": "PROP_MS_0"
+      },
+      {
+        "key": "cold_in_pressure",
+        "tag": "water",
+        "property": "PROP_MS_1"
+      },
+      {
+        "key": "cold_in_enthalpy",
+        "tag": "water",
+        "property": "PROP_MS_7"
+      },
+      {
+        "key": "cold_out_mass",
+        "tag": "water-out",
+        "property": "PROP_MS_2"
+      },
+      {
+        "key": "cold_out_temperature",
+        "tag": "water-out",
+        "property": "PROP_MS_0"
+      },
+      {
+        "key": "cold_out_pressure",
+        "tag": "water-out",
+        "property": "PROP_MS_1"
+      },
+      {
+        "key": "cold_out_enthalpy",
+        "tag": "water-out",
+        "property": "PROP_MS_7"
+      },
+      {
+        "key": "hot_in_mass",
+        "tag": "gasoline",
+        "property": "PROP_MS_2"
+      },
+      {
+        "key": "hot_in_temperature",
+        "tag": "gasoline",
+        "property": "PROP_MS_0"
+      },
+      {
+        "key": "hot_in_pressure",
+        "tag": "gasoline",
+        "property": "PROP_MS_1"
+      },
+      {
+        "key": "hot_in_enthalpy",
+        "tag": "gasoline",
+        "property": "PROP_MS_7"
+      },
+      {
+        "key": "hot_out_mass",
+        "tag": "gas-out",
+        "property": "PROP_MS_2"
+      },
+      {
+        "key": "hot_out_temperature",
+        "tag": "gas-out",
+        "property": "PROP_MS_0"
+      },
+      {
+        "key": "hot_out_pressure",
+        "tag": "gas-out",
+        "property": "PROP_MS_1"
+      },
+      {
+        "key": "hot_out_enthalpy",
+        "tag": "gas-out",
+        "property": "PROP_MS_7"
+      },
+      {
+        "key": "heat_duty",
+        "tag": "HE-000",
+        "property": "PROP_HX_2"
+      },
+      {
+        "key": "overall_coefficient",
+        "tag": "HE-000",
+        "property": "PROP_HX_0"
+      },
+      {
+        "key": "engine_area",
+        "tag": "HE-000",
+        "property": "PROP_HX_1"
+      },
+      {
+        "key": "correction_factor",
+        "tag": "HE-000",
+        "property": "PROP_HX_18"
+      }
+    ],
+    "mapping": {
+      "method": "thermal.exchanger",
+      "inputs": {
+        "area_margin_fraction": 0
+      },
+      "bindings": {
+        "heat_duty": "heat_duty",
+        "overall_coefficient": "overall_coefficient",
+        "correction_factor": "correction_factor",
+        "hot_inlet_temperature": "hot_in_temperature",
+        "hot_outlet_temperature": "hot_out_temperature",
+        "cold_inlet_temperature": "cold_in_temperature",
+        "cold_outlet_temperature": "cold_out_temperature"
+      }
+    },
+    "assumptions": [
+      "DWSIM 예제의 열교환기 형식·오염계수·물성 패키지를 유지합니다. 면적 여유율은 0으로 비교합니다."
+    ]
+  },
+  {
+    "id": "distillation",
+    "name": "증류",
+    "model_origin": "package",
+    "model": "models/methanol_column.dwxml",
+    "description": "메탄올·물 / Raoult 이상용액 · 8단 증류탑. 공급 조건·환류비에 따른 제품 순도와 열부하를 계산합니다.",
+    "controls": [
+      {
+        "key": "feed_flow",
+        "label": "증류 공급 질량 유량",
+        "tag": "preheated feed",
+        "property": "PROP_MS_2",
+        "default": {
+          "value": 1.3838832,
+          "unit": "kg/s"
+        },
+        "minimum": 0.1,
+        "maximum": 3
+      },
+      {
+        "key": "feed_temperature",
+        "label": "증류 공급 온도",
+        "tag": "preheated feed",
+        "property": "PROP_MS_0",
+        "default": {
+          "value": 325.15,
+          "unit": "K"
+        },
+        "minimum": 300,
+        "maximum": 355
+      },
+      {
+        "key": "reflux_ratio",
+        "label": "환류비",
+        "tag": "distillation column",
+        "property": "Condenser_Specification_Value",
+        "default": {
+          "value": 2,
+          "unit": "1"
+        },
+        "minimum": 0.5,
+        "maximum": 6
+      }
+    ],
+    "outputs": [
+      {
+        "key": "feed_mass",
+        "tag": "preheated feed",
+        "property": "PROP_MS_2"
+      },
+      {
+        "key": "feed_temperature",
+        "tag": "preheated feed",
+        "property": "PROP_MS_0"
+      },
+      {
+        "key": "feed_pressure",
+        "tag": "preheated feed",
+        "property": "PROP_MS_1"
+      },
+      {
+        "key": "feed_enthalpy",
+        "tag": "preheated feed",
+        "property": "PROP_MS_7"
+      },
+      {
+        "key": "distillate_mass",
+        "tag": "distillate",
+        "property": "PROP_MS_2"
+      },
+      {
+        "key": "distillate_temperature",
+        "tag": "distillate",
+        "property": "PROP_MS_0"
+      },
+      {
+        "key": "distillate_pressure",
+        "tag": "distillate",
+        "property": "PROP_MS_1"
+      },
+      {
+        "key": "distillate_enthalpy",
+        "tag": "distillate",
+        "property": "PROP_MS_7"
+      },
+      {
+        "key": "bottoms_mass",
+        "tag": "bottoms",
+        "property": "PROP_MS_2"
+      },
+      {
+        "key": "bottoms_temperature",
+        "tag": "bottoms",
+        "property": "PROP_MS_0"
+      },
+      {
+        "key": "bottoms_pressure",
+        "tag": "bottoms",
+        "property": "PROP_MS_1"
+      },
+      {
+        "key": "bottoms_enthalpy",
+        "tag": "bottoms",
+        "property": "PROP_MS_7"
+      },
+      {
+        "key": "condenser_raw",
+        "tag": "distillation column",
+        "property": "PROP_DC_5"
+      },
+      {
+        "key": "reboiler_raw",
+        "tag": "distillation column",
+        "property": "PROP_DC_6"
+      },
+      {
+        "key": "stage_count",
+        "tag": "distillation column",
+        "property": "PROP_DC_7"
+      },
+      {
+        "key": "methanol_purity",
+        "tag": "distillate",
+        "property": "PROP_MS_102",
+        "compound": "Methanol"
+      },
+      {
+        "key": "bottoms_water_purity",
+        "tag": "bottoms",
+        "property": "PROP_MS_102",
+        "compound": "Water"
+      }
+    ],
+    "mapping": {
+      "method": "utilities.demand",
+      "inputs": {
+        "annual_operating_hours": 8000,
+        "steam_specific_energy": {
+          "value": 2100,
+          "unit": "kJ/kg"
+        },
+        "cooling_water_heat_capacity": {
+          "value": 4200,
+          "unit": "J/(kg*K)"
+        },
+        "cooling_water_temperature_rise": {
+          "value": 10,
+          "unit": "delta_K"
+        }
+      },
+      "bindings": {
+        "heating_duty": "reboiler_duty",
+        "cooling_duty": "condenser_duty"
+      }
+    },
+    "assumptions": [
+      "DWSIM 배포 MethanolDistillation 모델에서 보조 장치와 구형 외부 에너지 연결을 제거한 8단 증류탑입니다. 내부 재비기·응축기 계산은 유지합니다.",
+      "열부하는 내부 부호 규약의 절댓값으로 가열·냉각 소요량에 연결합니다. 스팀 2100 kJ/kg·냉각수 비열 4200 J/(kg K)·온도상승 10 K·연간 8000 h는 가정입니다."
+    ]
+  },
+  {
+    "id": "separator",
+    "name": "기액·액액 분리",
+    "model_origin": "engine",
+    "model": "samples/Three Phase Separator.dwxmz",
+    "description": "메탄·물·n-decane 평형 분리 · 기체·유기 액체·수상 유량과 성분 조성을 확인합니다. 조건에 따라 수상 유량은 0일 수 있습니다.",
+    "controls": [
+      {
+        "key": "feed_flow",
+        "label": "분리 공급 질량 유량",
+        "tag": "feed",
+        "property": "PROP_MS_2",
+        "default": {
+          "value": 32,
+          "unit": "kg/s"
+        },
+        "minimum": 0.1,
+        "maximum": 200
+      },
+      {
+        "key": "feed_temperature",
+        "label": "분리 공급 온도",
+        "tag": "feed",
+        "property": "PROP_MS_0",
+        "default": {
+          "value": 300,
+          "unit": "K"
+        },
+        "minimum": 280,
+        "maximum": 400
+      },
+      {
+        "key": "feed_pressure",
+        "label": "분리 공급 압력",
+        "tag": "feed",
+        "property": "PROP_MS_1",
+        "default": {
+          "value": 101325,
+          "unit": "Pa"
+        },
+        "minimum": 50000,
+        "maximum": 2000000.0
+      }
+    ],
+    "outputs": [
+      {
+        "key": "feed_mass",
+        "tag": "feed",
+        "property": "PROP_MS_2"
+      },
+      {
+        "key": "feed_temperature",
+        "tag": "feed",
+        "property": "PROP_MS_0"
+      },
+      {
+        "key": "feed_pressure",
+        "tag": "feed",
+        "property": "PROP_MS_1"
+      },
+      {
+        "key": "feed_enthalpy",
+        "tag": "feed",
+        "property": "PROP_MS_7"
+      },
+      {
+        "key": "gas_mass",
+        "tag": "gas",
+        "property": "PROP_MS_2"
+      },
+      {
+        "key": "oil_mass",
+        "tag": "oil",
+        "property": "PROP_MS_2"
+      },
+      {
+        "key": "water_mass",
+        "tag": "water",
+        "property": "PROP_MS_2"
+      },
+      {
+        "key": "oil_volume_flow",
+        "tag": "oil",
+        "property": "PROP_MS_4"
+      },
+      {
+        "key": "gas_methane_purity",
+        "tag": "gas",
+        "property": "PROP_MS_102",
+        "compound": "Methane"
+      }
+    ],
+    "mapping": {
+      "method": "tank.size",
+      "inputs": {
+        "storage_time": {
+          "value": 600,
+          "unit": "s"
+        },
+        "working_fraction": 0.8
+      },
+      "bindings": {
+        "volume_flow": "oil_volume_flow"
+      }
+    },
+    "assumptions": [
+      "평형 분리 예제이며 기계적 분리 효율·액적 크기·실제 분리기 용량 선정은 포함하지 않습니다.",
+      "후속 탱크는 유기 액체 600초 버퍼·유효 용량 비율 0.8 가정입니다."
+    ]
+  }
+]

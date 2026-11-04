@@ -1,0 +1,103 @@
+{
+  "values": {
+    "outlet_pollutant_mass_flows": {
+      "VOC": 0.0049999999999999975
+    },
+    "annual_outlet_pollutant_mass": {
+      "VOC": 143999.9999999999
+    },
+    "removed_loads": {
+      "VOC": 0.095
+    },
+    "electric_power": 1500.0,
+    "annual_electricity": 12000.0,
+    "stages": [
+      {
+        "name": "capture",
+        "removed_kg_s": {
+          "VOC": 0.09000000000000001
+        },
+        "remaining_kg_s": {
+          "VOC": 0.009999999999999995
+        },
+        "source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+      },
+      {
+        "name": "polish",
+        "removed_kg_s": {
+          "VOC": 0.0049999999999999975
+        },
+        "remaining_kg_s": {
+          "VOC": 0.0049999999999999975
+        },
+        "source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+      }
+    ],
+    "performance_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+  },
+  "units": {
+    "outlet_pollutant_mass_flows": "kg/s",
+    "annual_outlet_pollutant_mass": "kg/year",
+    "removed_loads": "kg/s",
+    "electric_power": "W",
+    "annual_electricity": "kWh/year"
+  },
+  "normalized_inputs": {
+    "annual_operating_hours": 8000.0,
+    "inlet_pollutant_mass_flows": {
+      "VOC": {
+        "value": 0.1,
+        "unit": "kg/s"
+      }
+    },
+    "performance_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+    "stages": [
+      {
+        "name": "capture",
+        "removal_fractions": {
+          "VOC": 0.9
+        },
+        "electric_power": 1000,
+        "coefficient_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+      },
+      {
+        "name": "polish",
+        "removal_fractions": {
+          "VOC": 0.5
+        },
+        "electric_power": 500,
+        "coefficient_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+      }
+    ]
+  },
+  "input_units": {},
+  "warnings": [],
+  "assumptions": [
+    "제공 제거율의 직렬 처리단계 대안 모델; 물질별 제거 부하를 별도로 기록",
+    "제거량은 소멸을 의미하지 않으며 포집물·슬러지·전환 생성물의 후속 수지는 별도",
+    "대기 확산·독성·수질 기준·허가 적합 판정 별도"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "environment.treatment",
+    "name": "대기·폐수·폐기물 처리단계 부하 비교",
+    "module_ids": [
+      "S05"
+    ],
+    "required_inputs": [
+      "annual_operating_hours",
+      "inlet_pollutant_mass_flows",
+      "performance_source",
+      "stages"
+    ],
+    "optional_inputs": [],
+    "scope": "제공 물질별 제거율·직렬 처리 단계; 제거=소멸 아님",
+    "equations": [
+      "outlet=inlet*product(1-removal_fraction)"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

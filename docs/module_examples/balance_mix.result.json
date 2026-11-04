@@ -1,0 +1,67 @@
+{
+  "values": {
+    "mass_flow": 0.4166666666666667,
+    "component_mass_flows": {
+      "A": 0.23611111111111113,
+      "B": 0.18055555555555555
+    },
+    "composition": {
+      "A": 0.5666666666666667,
+      "B": 0.4333333333333333
+    },
+    "mass_balance_residual": 0.0
+  },
+  "units": {
+    "mass_flow": "kg/s",
+    "component_mass_flows": "kg/s",
+    "composition": "mass_fraction",
+    "mass_balance_residual": "kg/s"
+  },
+  "normalized_inputs": {
+    "streams": [
+      {
+        "name": "원료 1",
+        "mass_flow": 0.2777777777777778,
+        "composition": {
+          "A": 0.8,
+          "B": 0.2
+        }
+      },
+      {
+        "name": "원료 2",
+        "mass_flow": 0.1388888888888889,
+        "composition": {
+          "A": 0.1,
+          "B": 0.9
+        }
+      }
+    ]
+  },
+  "input_units": {},
+  "warnings": [],
+  "assumptions": [
+    "정상상태·비반응 혼합",
+    "조성은 질량분율",
+    "온도·엔탈피 혼합은 별도 열수지 필요"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "balance.mix",
+    "name": "질량기준 혼합",
+    "module_ids": [
+      "P01"
+    ],
+    "required_inputs": [
+      "streams"
+    ],
+    "optional_inputs": [],
+    "scope": "비반응 정상 혼합; streams=[{name,mass_flow,composition}]",
+    "equations": [
+      "성분별 질량 보존"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

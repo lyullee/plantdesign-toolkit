@@ -1,0 +1,29 @@
+{
+  "weights": {
+    "cost": {
+      "weight": 0.5,
+      "direction": "min"
+    },
+    "CO2": {
+      "weight": 0.5,
+      "direction": "min",
+      "limit": 200
+    }
+  },
+  "alternatives": [
+    {
+      "name": "A",
+      "metrics": {
+        "cost": 100,
+        "CO2": 150
+      }
+    },
+    {
+      "name": "B",
+      "metrics": {
+        "cost": 120,
+        "CO2": 100
+      }
+    }
+  ]
+}

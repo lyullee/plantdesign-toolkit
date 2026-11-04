@@ -1,0 +1,167 @@
+{
+  "currency": "USD",
+  "annual_operating_hours": 8000,
+  "project_years": 10,
+  "discount_rate": 0.08,
+  "tax_rate": 0.2,
+  "cost_and_factor_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+  "basis_date": "2026-11-04",
+  "steam_specific_energy": {
+    "value": 2100,
+    "unit": "kJ/kg"
+  },
+  "cooling_water_heat_capacity": 4200,
+  "cooling_water_temperature_rise": 10,
+  "auxiliary_electric_power": {
+    "value": 5,
+    "unit": "kW"
+  },
+  "cooling_water_makeup_fraction": 0.02,
+  "water_density": 1000,
+  "water_consumption_fraction": 0.5,
+  "steam_price_per_kg": {
+    "value": 0.025,
+    "unit": "USD/kg"
+  },
+  "electricity_price_per_kWh": {
+    "value": 0.12,
+    "unit": "USD/kWh"
+  },
+  "hot_water_price_per_GJ": {
+    "value": 10,
+    "unit": "USD/GJ"
+  },
+  "makeup_water_price_per_m3": {
+    "value": 1,
+    "unit": "USD/m3"
+  },
+  "feed_price_per_kg": {
+    "value": 0.2,
+    "unit": "USD/kg"
+  },
+  "waste_treatment_price_per_kg": {
+    "value": 0.03,
+    "unit": "USD/kg"
+  },
+  "annual_fixed_operating_cost": {
+    "value": 100000,
+    "unit": "USD/year"
+  },
+  "working_capital": 100000,
+  "installed_cost_factor": 3,
+  "contingency_fraction": 0.15,
+  "carbon_price_per_tonne": {
+    "value": 30,
+    "unit": "USD/tCO2e"
+  },
+  "equipment_costs": [
+    {
+      "tag": "P-101",
+      "capacity_metric": "shaft_power",
+      "capacity_dimension": "power",
+      "reference_capacity": {
+        "value": 1000,
+        "unit": "W"
+      },
+      "reference_cost": 5000,
+      "scaling_exponent": 0.6,
+      "quote_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+    },
+    {
+      "tag": "E-101",
+      "capacity_metric": "engine_area",
+      "capacity_dimension": "area",
+      "reference_capacity": {
+        "value": 5,
+        "unit": "m2"
+      },
+      "reference_cost": 15000,
+      "scaling_exponent": 0.6,
+      "quote_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+    },
+    {
+      "tag": "T-101",
+      "capacity_metric": "feed_mass",
+      "capacity_dimension": "mass_flow",
+      "reference_capacity": {
+        "value": 1.3838832,
+        "unit": "kg/s"
+      },
+      "reference_cost": 200000,
+      "scaling_exponent": 0.6,
+      "quote_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+    },
+    {
+      "tag": "S-101",
+      "capacity_metric": "distillate_mass",
+      "capacity_dimension": "mass_flow",
+      "reference_capacity": {
+        "value": 0.71,
+        "unit": "kg/s"
+      },
+      "reference_cost": 20000,
+      "scaling_exponent": 0.6,
+      "quote_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+    }
+  ],
+  "stream_disposition": {
+    "GAS": {
+      "product": 1,
+      "air": 0,
+      "wastewater": 0,
+      "solid": 0,
+      "recycle": 0
+    },
+    "LIQUID": {
+      "product": 1,
+      "air": 0,
+      "wastewater": 0,
+      "solid": 0,
+      "recycle": 0
+    },
+    "BOTTOMS": {
+      "product": 0,
+      "air": 0,
+      "wastewater": 1,
+      "solid": 0,
+      "recycle": 0
+    }
+  },
+  "product_price_per_kg": {
+    "GAS": {
+      "value": 0.7,
+      "unit": "USD/kg"
+    },
+    "LIQUID": {
+      "value": 0.6,
+      "unit": "USD/kg"
+    },
+    "BOTTOMS": {
+      "value": 0,
+      "unit": "USD/kg"
+    }
+  },
+  "minimum_methanol_mass_fraction": {
+    "GAS": 0,
+    "LIQUID": 0,
+    "BOTTOMS": 0
+  },
+  "emission_factors": {
+    "electricity": {
+      "value": 0.4,
+      "unit": "kgCO2e/kWh",
+      "source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+    },
+    "steam": {
+      "value": 0.15,
+      "unit": "kgCO2e/kg",
+      "source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+    },
+    "hot_water": {
+      "value": 60,
+      "unit": "kgCO2e/GJ",
+      "source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+    }
+  },
+  "additional_emission_activities": []
+}

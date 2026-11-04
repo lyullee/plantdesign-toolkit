@@ -1,0 +1,79 @@
+{
+  "values": {
+    "required_area": 0.001785549731997008,
+    "choked": true,
+    "scenario": "사용자 지정 정상 단상 방출 부하",
+    "code_basis": "일반 단상 오리피스 식; 인증 아님",
+    "code_edition": "교재 2013 예비 모델",
+    "coefficient_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+  },
+  "units": {
+    "required_area": "m2"
+  },
+  "normalized_inputs": {
+    "fluid_model": "ideal_gas",
+    "relief_mass_flow": 1.0,
+    "relieving_absolute_pressure": 300000.0,
+    "back_absolute_pressure": 100000.0,
+    "discharge_coefficient": 0.8,
+    "combined_correction": 1.0,
+    "scenario": "사용자 지정 정상 단상 방출 부하",
+    "code_basis": "일반 단상 오리피스 식; 인증 아님",
+    "code_edition": "교재 2013 예비 모델",
+    "coefficient_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+    "heat_capacity_ratio": 1.4,
+    "molar_mass": 0.02897,
+    "temperature": 300.0,
+    "compressibility_factor": 1.0
+  },
+  "input_units": {
+    "relief_mass_flow": "kg/s",
+    "relieving_absolute_pressure": "Pa",
+    "back_absolute_pressure": "Pa",
+    "discharge_coefficient": "1",
+    "combined_correction": "1",
+    "molar_mass": "kg/mol",
+    "temperature": "K"
+  },
+  "warnings": [
+    "방출량·계수는 사용자 제공. 규격별 인증 용량 또는 최종 밸브 선정이 아닙니다."
+  ],
+  "assumptions": [
+    "정상 단상 오리피스 식; 2상·반응폭주·점성·액체 기화·배관 배압 해석 별도"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "safety.relief",
+    "name": "단상 방출 오리피스 예비 면적",
+    "module_ids": [
+      "S04"
+    ],
+    "required_inputs": [
+      "fluid_model",
+      "relief_mass_flow",
+      "relieving_absolute_pressure",
+      "back_absolute_pressure",
+      "discharge_coefficient",
+      "combined_correction",
+      "scenario",
+      "code_basis",
+      "code_edition",
+      "coefficient_source"
+    ],
+    "optional_inputs": [
+      "density",
+      "heat_capacity_ratio",
+      "molar_mass",
+      "temperature",
+      "compressibility_factor"
+    ],
+    "scope": "기체/비압축성 액체; 인증 용량·규격 적합 판정 아님",
+    "equations": [
+      "A=mass_flow/mass_flux"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

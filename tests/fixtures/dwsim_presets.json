@@ -1,0 +1,751 @@
+{
+  "pump": {
+    "configuration": {
+      "inputs": [
+        {
+          "property": "PROP_MS_2",
+          "tag": "FEED",
+          "unit": "kg/s",
+          "value": 10.0
+        },
+        {
+          "property": "PROP_PU_0",
+          "tag": "P-101",
+          "unit": "Pa",
+          "value": 300000.0
+        },
+        {
+          "property": "PROP_PU_1",
+          "tag": "P-101",
+          "unit": "%",
+          "value": 75.0
+        }
+      ],
+      "outputs": [
+        {
+          "key": "feed_mass",
+          "property": "PROP_MS_2",
+          "tag": "FEED"
+        },
+        {
+          "key": "feed_temperature",
+          "property": "PROP_MS_0",
+          "tag": "FEED"
+        },
+        {
+          "key": "feed_pressure",
+          "property": "PROP_MS_1",
+          "tag": "FEED"
+        },
+        {
+          "key": "feed_enthalpy",
+          "property": "PROP_MS_7",
+          "tag": "FEED"
+        },
+        {
+          "key": "product_mass",
+          "property": "PROP_MS_2",
+          "tag": "PRODUCT"
+        },
+        {
+          "key": "product_temperature",
+          "property": "PROP_MS_0",
+          "tag": "PRODUCT"
+        },
+        {
+          "key": "product_pressure",
+          "property": "PROP_MS_1",
+          "tag": "PRODUCT"
+        },
+        {
+          "key": "product_enthalpy",
+          "property": "PROP_MS_7",
+          "tag": "PRODUCT"
+        },
+        {
+          "key": "volume_flow",
+          "property": "PROP_MS_4",
+          "tag": "FEED"
+        },
+        {
+          "key": "density",
+          "property": "PROP_MS_5",
+          "tag": "FEED"
+        },
+        {
+          "key": "pump_efficiency",
+          "property": "PROP_PU_1",
+          "tag": "P-101"
+        },
+        {
+          "key": "shaft_power",
+          "property": "PROP_PU_3",
+          "tag": "P-101"
+        }
+      ],
+      "reported_units": {
+        "density": "kg/m3",
+        "feed_enthalpy": "kJ/kg",
+        "feed_mass": "kg/s",
+        "feed_pressure": "Pa",
+        "feed_temperature": "K",
+        "product_enthalpy": "kJ/kg",
+        "product_mass": "kg/s",
+        "product_pressure": "Pa",
+        "product_temperature": "K",
+        "pump_efficiency": "",
+        "shaft_power": "kW",
+        "volume_flow": "m3/s"
+      }
+    },
+    "created_at": "2026-11-04T07:27:35.419170+00:00",
+    "engine": {
+      "mode": "automation",
+      "name": "DWSIM",
+      "version": "contract-fixture-not-live-engine"
+    },
+    "model": {
+      "name": "water_pump.dwxml",
+      "sha256": "ed4f7ae78106c03cfffb3281db1419c5e4aa593c6362e93e1a43f04622667538"
+    },
+    "schema": "plantdesign.dwsim/1",
+    "status": "succeeded",
+    "values": {
+      "density": {
+        "unit": "kg/m3",
+        "value": 998.2060924679474
+      },
+      "feed_enthalpy": {
+        "unit": "kJ/kg",
+        "value": 84.0130581525964
+      },
+      "feed_mass": {
+        "unit": "kg/s",
+        "value": 10.0
+      },
+      "feed_pressure": {
+        "unit": "Pa",
+        "value": 101325.0
+      },
+      "feed_temperature": {
+        "unit": "K",
+        "value": 293.15
+      },
+      "product_enthalpy": {
+        "unit": "kJ/kg",
+        "value": 84.41377952626026
+      },
+      "product_mass": {
+        "unit": "kg/s",
+        "value": 10.0
+      },
+      "product_pressure": {
+        "unit": "Pa",
+        "value": 401325.0
+      },
+      "product_temperature": {
+        "unit": "K",
+        "value": 293.1783052005757
+      },
+      "pump_efficiency": {
+        "unit": "%",
+        "value": 75.0
+      },
+      "shaft_power": {
+        "unit": "kW",
+        "value": 4.007188525678569
+      },
+      "volume_flow": {
+        "unit": "m3/s",
+        "value": 0.010017971314196423
+      }
+    },
+    "warnings": []
+  },
+  "exchanger": {
+    "configuration": {
+      "inputs": [
+        {
+          "property": "PROP_MS_2",
+          "tag": "water",
+          "unit": "kg/s",
+          "value": 155.047236194625
+        },
+        {
+          "property": "PROP_MS_0",
+          "tag": "water",
+          "unit": "K",
+          "value": 304.261111
+        }
+      ],
+      "outputs": [
+        {
+          "key": "cold_in_mass",
+          "property": "PROP_MS_2",
+          "tag": "water"
+        },
+        {
+          "key": "cold_in_temperature",
+          "property": "PROP_MS_0",
+          "tag": "water"
+        },
+        {
+          "key": "cold_in_pressure",
+          "property": "PROP_MS_1",
+          "tag": "water"
+        },
+        {
+          "key": "cold_in_enthalpy",
+          "property": "PROP_MS_7",
+          "tag": "water"
+        },
+        {
+          "key": "cold_out_mass",
+          "property": "PROP_MS_2",
+          "tag": "water-out"
+        },
+        {
+          "key": "cold_out_temperature",
+          "property": "PROP_MS_0",
+          "tag": "water-out"
+        },
+        {
+          "key": "cold_out_pressure",
+          "property": "PROP_MS_1",
+          "tag": "water-out"
+        },
+        {
+          "key": "cold_out_enthalpy",
+          "property": "PROP_MS_7",
+          "tag": "water-out"
+        },
+        {
+          "key": "hot_in_mass",
+          "property": "PROP_MS_2",
+          "tag": "gasoline"
+        },
+        {
+          "key": "hot_in_temperature",
+          "property": "PROP_MS_0",
+          "tag": "gasoline"
+        },
+        {
+          "key": "hot_in_pressure",
+          "property": "PROP_MS_1",
+          "tag": "gasoline"
+        },
+        {
+          "key": "hot_in_enthalpy",
+          "property": "PROP_MS_7",
+          "tag": "gasoline"
+        },
+        {
+          "key": "hot_out_mass",
+          "property": "PROP_MS_2",
+          "tag": "gas-out"
+        },
+        {
+          "key": "hot_out_temperature",
+          "property": "PROP_MS_0",
+          "tag": "gas-out"
+        },
+        {
+          "key": "hot_out_pressure",
+          "property": "PROP_MS_1",
+          "tag": "gas-out"
+        },
+        {
+          "key": "hot_out_enthalpy",
+          "property": "PROP_MS_7",
+          "tag": "gas-out"
+        },
+        {
+          "key": "heat_duty",
+          "property": "PROP_HX_2",
+          "tag": "HE-000"
+        },
+        {
+          "key": "overall_coefficient",
+          "property": "PROP_HX_0",
+          "tag": "HE-000"
+        },
+        {
+          "key": "engine_area",
+          "property": "PROP_HX_1",
+          "tag": "HE-000"
+        },
+        {
+          "key": "correction_factor",
+          "property": "PROP_HX_18",
+          "tag": "HE-000"
+        }
+      ],
+      "reported_units": {
+        "cold_in_enthalpy": "kJ/kg",
+        "cold_in_mass": "kg/s",
+        "cold_in_pressure": "Pa",
+        "cold_in_temperature": "K",
+        "cold_out_enthalpy": "kJ/kg",
+        "cold_out_mass": "kg/s",
+        "cold_out_pressure": "Pa",
+        "cold_out_temperature": "K",
+        "correction_factor": "",
+        "engine_area": "m2",
+        "heat_duty": "kW",
+        "hot_in_enthalpy": "kJ/kg",
+        "hot_in_mass": "kg/s",
+        "hot_in_pressure": "Pa",
+        "hot_in_temperature": "K",
+        "hot_out_enthalpy": "kJ/kg",
+        "hot_out_mass": "kg/s",
+        "hot_out_pressure": "Pa",
+        "hot_out_temperature": "K",
+        "overall_coefficient": "W/[m2.K]"
+      }
+    },
+    "created_at": "2026-11-04T07:27:48.457632+00:00",
+    "engine": {
+      "mode": "automation",
+      "name": "DWSIM",
+      "version": "contract-fixture-not-live-engine"
+    },
+    "model": {
+      "name": "Heat Exchanger Sizing and Design.dwxml",
+      "sha256": "a72d7732db1309aa7d3b9673e1d81ccaddb5e14b31f36b13e4b6c2331c0617ee"
+    },
+    "schema": "plantdesign.dwsim/1",
+    "status": "succeeded",
+    "values": {
+      "cold_in_enthalpy": {
+        "unit": "kJ/kg",
+        "value": 130.93742468096357
+      },
+      "cold_in_mass": {
+        "unit": "kg/s",
+        "value": 155.047236194625
+      },
+      "cold_in_pressure": {
+        "unit": "Pa",
+        "value": 606737.544643
+      },
+      "cold_in_temperature": {
+        "unit": "K",
+        "value": 304.261111
+      },
+      "cold_out_enthalpy": {
+        "unit": "kJ/kg",
+        "value": 159.63403605739097
+      },
+      "cold_out_mass": {
+        "unit": "kg/s",
+        "value": 155.047236194625
+      },
+      "cold_out_pressure": {
+        "unit": "Pa",
+        "value": 580991.9271623107
+      },
+      "cold_out_temperature": {
+        "unit": "K",
+        "value": 311.13549748940835
+      },
+      "correction_factor": {
+        "unit": "1",
+        "value": 0.9717077671937228
+      },
+      "engine_area": {
+        "unit": "m2",
+        "value": 483.40914884170445
+      },
+      "heat_duty": {
+        "unit": "kW",
+        "value": 4449.330286217386
+      },
+      "hot_in_enthalpy": {
+        "unit": "kJ/kg",
+        "value": -170.796492745725
+      },
+      "hot_in_mass": {
+        "unit": "kg/s",
+        "value": 30.0
+      },
+      "hot_in_pressure": {
+        "unit": "Pa",
+        "value": 1116948.66173
+      },
+      "hot_in_temperature": {
+        "unit": "K",
+        "value": 377.038889
+      },
+      "hot_out_enthalpy": {
+        "unit": "kJ/kg",
+        "value": -319.1074129616069
+      },
+      "hot_out_mass": {
+        "unit": "kg/s",
+        "value": 30.0
+      },
+      "hot_out_pressure": {
+        "unit": "Pa",
+        "value": 1105856.070880533
+      },
+      "hot_out_temperature": {
+        "unit": "K",
+        "value": 312.04066854756996
+      },
+      "overall_coefficient": {
+        "unit": "W/(m2*K)",
+        "value": 347.86707806349233
+      }
+    },
+    "warnings": []
+  },
+  "distillation": {
+    "configuration": {
+      "inputs": [
+        {
+          "property": "PROP_MS_2",
+          "tag": "preheated feed",
+          "unit": "kg/s",
+          "value": 1.3838832
+        },
+        {
+          "property": "PROP_MS_0",
+          "tag": "preheated feed",
+          "unit": "K",
+          "value": 325.15
+        },
+        {
+          "property": "Condenser_Specification_Value",
+          "tag": "distillation column",
+          "unit": "1",
+          "value": 2.0
+        }
+      ],
+      "outputs": [
+        {
+          "key": "feed_mass",
+          "property": "PROP_MS_2",
+          "tag": "preheated feed"
+        },
+        {
+          "key": "feed_temperature",
+          "property": "PROP_MS_0",
+          "tag": "preheated feed"
+        },
+        {
+          "key": "feed_pressure",
+          "property": "PROP_MS_1",
+          "tag": "preheated feed"
+        },
+        {
+          "key": "feed_enthalpy",
+          "property": "PROP_MS_7",
+          "tag": "preheated feed"
+        },
+        {
+          "key": "distillate_mass",
+          "property": "PROP_MS_2",
+          "tag": "distillate"
+        },
+        {
+          "key": "distillate_temperature",
+          "property": "PROP_MS_0",
+          "tag": "distillate"
+        },
+        {
+          "key": "distillate_pressure",
+          "property": "PROP_MS_1",
+          "tag": "distillate"
+        },
+        {
+          "key": "distillate_enthalpy",
+          "property": "PROP_MS_7",
+          "tag": "distillate"
+        },
+        {
+          "key": "bottoms_mass",
+          "property": "PROP_MS_2",
+          "tag": "bottoms"
+        },
+        {
+          "key": "bottoms_temperature",
+          "property": "PROP_MS_0",
+          "tag": "bottoms"
+        },
+        {
+          "key": "bottoms_pressure",
+          "property": "PROP_MS_1",
+          "tag": "bottoms"
+        },
+        {
+          "key": "bottoms_enthalpy",
+          "property": "PROP_MS_7",
+          "tag": "bottoms"
+        },
+        {
+          "key": "condenser_raw",
+          "property": "PROP_DC_5",
+          "tag": "distillation column"
+        },
+        {
+          "key": "reboiler_raw",
+          "property": "PROP_DC_6",
+          "tag": "distillation column"
+        },
+        {
+          "key": "stage_count",
+          "property": "PROP_DC_7",
+          "tag": "distillation column"
+        },
+        {
+          "compound": "Methanol",
+          "key": "methanol_purity",
+          "property": "PROP_MS_102",
+          "tag": "distillate"
+        },
+        {
+          "compound": "Water",
+          "key": "bottoms_water_purity",
+          "property": "PROP_MS_102",
+          "tag": "bottoms"
+        }
+      ],
+      "reported_units": {
+        "bottoms_enthalpy": "kJ/kg",
+        "bottoms_mass": "kg/s",
+        "bottoms_pressure": "Pa",
+        "bottoms_temperature": "K",
+        "bottoms_water_purity": "",
+        "condenser_raw": "kW",
+        "distillate_enthalpy": "kJ/kg",
+        "distillate_mass": "kg/s",
+        "distillate_pressure": "Pa",
+        "distillate_temperature": "K",
+        "feed_enthalpy": "kJ/kg",
+        "feed_mass": "kg/s",
+        "feed_pressure": "Pa",
+        "feed_temperature": "K",
+        "methanol_purity": "",
+        "reboiler_raw": "kW",
+        "stage_count": ""
+      }
+    },
+    "created_at": "2026-11-04T07:28:04.136407+00:00",
+    "engine": {
+      "mode": "automation",
+      "name": "DWSIM",
+      "version": "contract-fixture-not-live-engine"
+    },
+    "model": {
+      "name": "methanol_column.dwxml",
+      "sha256": "4456c88e3c4064c9342f5df11fef6b85017e04f7ce0278f3cea2bdfaf2555393"
+    },
+    "schema": "plantdesign.dwsim/1",
+    "status": "succeeded",
+    "values": {
+      "bottoms_enthalpy": {
+        "unit": "kJ/kg",
+        "value": -2081.161480348287
+      },
+      "bottoms_mass": {
+        "unit": "kg/s",
+        "value": 0.6733247239500649
+      },
+      "bottoms_pressure": {
+        "unit": "Pa",
+        "value": 101325.0
+      },
+      "bottoms_temperature": {
+        "unit": "K",
+        "value": 371.6426637382646
+      },
+      "bottoms_water_purity": {
+        "unit": "1",
+        "value": 0.9780418008821421
+      },
+      "condenser_raw": {
+        "unit": "kW",
+        "value": 2528.356480257249
+      },
+      "distillate_enthalpy": {
+        "unit": "kJ/kg",
+        "value": -1117.481445557856
+      },
+      "distillate_mass": {
+        "unit": "kg/s",
+        "value": 0.7105594721411694
+      },
+      "distillate_pressure": {
+        "unit": "Pa",
+        "value": 101325.0
+      },
+      "distillate_temperature": {
+        "unit": "K",
+        "value": 339.8802020326116
+      },
+      "feed_enthalpy": {
+        "unit": "kJ/kg",
+        "value": -1710.359190721143
+      },
+      "feed_mass": {
+        "unit": "kg/s",
+        "value": 1.3838832
+      },
+      "feed_pressure": {
+        "unit": "Pa",
+        "value": 101325.0
+      },
+      "feed_temperature": {
+        "unit": "K",
+        "value": 325.15
+      },
+      "methanol_purity": {
+        "unit": "1",
+        "value": 0.8942333981531334
+      },
+      "reboiler_raw": {
+        "unit": "kW",
+        "value": -2699.9525444903907
+      },
+      "stage_count": {
+        "unit": "1",
+        "value": 8.0
+      }
+    },
+    "warnings": []
+  },
+  "separator": {
+    "configuration": {
+      "inputs": [
+        {
+          "property": "PROP_MS_2",
+          "tag": "feed",
+          "unit": "kg/s",
+          "value": 32.0
+        },
+        {
+          "property": "PROP_MS_0",
+          "tag": "feed",
+          "unit": "K",
+          "value": 300.0
+        },
+        {
+          "property": "PROP_MS_1",
+          "tag": "feed",
+          "unit": "Pa",
+          "value": 101325.0
+        }
+      ],
+      "outputs": [
+        {
+          "key": "feed_mass",
+          "property": "PROP_MS_2",
+          "tag": "feed"
+        },
+        {
+          "key": "feed_temperature",
+          "property": "PROP_MS_0",
+          "tag": "feed"
+        },
+        {
+          "key": "feed_pressure",
+          "property": "PROP_MS_1",
+          "tag": "feed"
+        },
+        {
+          "key": "feed_enthalpy",
+          "property": "PROP_MS_7",
+          "tag": "feed"
+        },
+        {
+          "key": "gas_mass",
+          "property": "PROP_MS_2",
+          "tag": "gas"
+        },
+        {
+          "key": "oil_mass",
+          "property": "PROP_MS_2",
+          "tag": "oil"
+        },
+        {
+          "key": "water_mass",
+          "property": "PROP_MS_2",
+          "tag": "water"
+        },
+        {
+          "key": "oil_volume_flow",
+          "property": "PROP_MS_4",
+          "tag": "oil"
+        },
+        {
+          "compound": "Methane",
+          "key": "gas_methane_purity",
+          "property": "PROP_MS_102",
+          "tag": "gas"
+        }
+      ],
+      "reported_units": {
+        "feed_enthalpy": "kJ/kg",
+        "feed_mass": "kg/s",
+        "feed_pressure": "Pa",
+        "feed_temperature": "K",
+        "gas_mass": "kg/s",
+        "gas_methane_purity": "",
+        "oil_mass": "kg/s",
+        "oil_volume_flow": "m3/s",
+        "water_mass": "kg/s"
+      }
+    },
+    "created_at": "2026-11-04T07:28:18.417954+00:00",
+    "engine": {
+      "mode": "automation",
+      "name": "DWSIM",
+      "version": "contract-fixture-not-live-engine"
+    },
+    "model": {
+      "name": "Three Phase Separator.dwxmz",
+      "sha256": "82bd4a73bac117e02446d8ff9466b2588f46a9f436b7204afebbe3384800df19"
+    },
+    "schema": "plantdesign.dwsim/1",
+    "status": "succeeded",
+    "values": {
+      "feed_enthalpy": {
+        "unit": "kJ/kg",
+        "value": -341.20601990815356
+      },
+      "feed_mass": {
+        "unit": "kg/s",
+        "value": 32.0
+      },
+      "feed_pressure": {
+        "unit": "Pa",
+        "value": 101325.0
+      },
+      "feed_temperature": {
+        "unit": "K",
+        "value": 300.0
+      },
+      "gas_mass": {
+        "unit": "kg/s",
+        "value": 2.9856283108211605
+      },
+      "gas_methane_purity": {
+        "unit": "1",
+        "value": 0.9847857991087273
+      },
+      "oil_mass": {
+        "unit": "kg/s",
+        "value": 29.01438122448512
+      },
+      "oil_volume_flow": {
+        "unit": "m3/s",
+        "value": 0.034490239938692185
+      },
+      "water_mass": {
+        "unit": "kg/s",
+        "value": 0.0
+      }
+    },
+    "warnings": []
+  }
+}

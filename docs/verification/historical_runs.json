@@ -1,0 +1,1181 @@
+[
+  {
+    "label": "api_hardening_release",
+    "version": "0.10.1",
+    "tests_run": 362,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T14:38:24.994337+00:00",
+    "seconds": 44.25339339999482,
+    "phases": {
+      "입력 검사": {
+        "passed": 100
+      },
+      "계산식 확인": {
+        "passed": 86
+      },
+      "극단적인 값 확인": {
+        "passed": 72
+      },
+      "모듈 연결 확인": {
+        "passed": 50
+      },
+      "기존 기능 재확인": {
+        "passed": 35
+      },
+      "전체 계산 실행": {
+        "passed": 19
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "api_only_release",
+    "version": "0.10.0",
+    "tests_run": 354,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T14:31:30.814589+00:00",
+    "seconds": 39.9778877000208,
+    "phases": {
+      "입력 검사": {
+        "passed": 98
+      },
+      "계산식 확인": {
+        "passed": 84
+      },
+      "극단적인 값 확인": {
+        "passed": 71
+      },
+      "모듈 연결 확인": {
+        "passed": 48
+      },
+      "기존 기능 재확인": {
+        "passed": 35
+      },
+      "전체 계산 실행": {
+        "passed": 18
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "baseline",
+    "version": null,
+    "tests_run": 99,
+    "successful": false,
+    "generated_at_utc": "2026-11-03T23:09:49.245777+00:00",
+    "seconds": 3.245328300021356,
+    "phases": {
+      "입력 검사": {
+        "passed": 34,
+        "failed": 2
+      },
+      "계산식 확인": {
+        "passed": 23
+      },
+      "극단적인 값 확인": {
+        "failed": 6,
+        "passed": 8,
+        "error": 2
+      },
+      "모듈 연결 확인": {
+        "passed": 8,
+        "failed": 4
+      },
+      "기존 기능 재확인": {
+        "passed": 8
+      },
+      "전체 계산 실행": {
+        "passed": 4
+      }
+    },
+    "failed_tests": [
+      {
+        "test": "tests.test_extreme.ExtremeValueTests.test_cost_intermediate_ratio_underflow",
+        "status": "failed",
+        "error": "Traceback (most recent call last):\n  File \"<workspace>\\tests\\test_extreme.py\", line 55, in test_cost_intermediate_ratio_underflow\n    self.close(result[\"total_purchase_cost\"], 1e-300, rel=1e-10, abs_tol=0)\n  File \"<workspace>\\tests\\support.py\", line 45, in close\n    self.assertTrue(math.isclose(actual, expected, rel_tol=rel, abs_tol=abs_tol),\nAssertionError: False is not true : value: actual=0.0, expected=1e-300\n"
+      },
+      {
+        "test": "tests.test_extreme.ExtremeValueTests.test_integer_does_not_round",
+        "status": "failed",
+        "error": "Traceback (most recent call last):\n  File \"<workspace>\\tests\\test_extreme.py\", line 63, in test_integer_does_not_round\n    self.assertEqual(result[\"values\"][\"tank_count\"], original)\nAssertionError: 9007199254740992 != 9007199254740993\n"
+      },
+      {
+        "test": "tests.test_extreme.ExtremeValueTests.test_intermediate_underflow_recovered",
+        "status": "failed",
+        "error": "Traceback (most recent call last):\n  File \"<workspace>\\tests\\test_extreme.py\", line 31, in test_intermediate_underflow_recovered\n    self.close(result[\"values\"][\"total_heat_duty\"], 1e-100, abs_tol=0)\n  File \"<workspace>\\tests\\support.py\", line 45, in close\n    self.assertTrue(math.isclose(actual, expected, rel_tol=rel, abs_tol=abs_tol),\nAssertionError: False is not true : value: actual=0.0, expected=1e-100\n"
+      },
+      {
+        "test": "tests.test_extreme.ExtremeValueTests.test_large_lmtd_avoids_average_overflow",
+        "status": "error",
+        "error": "Traceback (most recent call last):\n  File \"<workspace>\\plantdesign\\registry.py\", line 100, in calculate\n    json.dumps(result, ensure_ascii=False, allow_nan=False)\n  File \"C:\\Users\\lyullee\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\json\\__init__.py\", line 238, in dumps\n    **kw).encode(obj)\n          ^^^^^^^^^^^\n  File \"C:\\Users\\lyullee\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\json\\encoder.py\", line 200, in encode\n    chunks = self.iterencode(o, _one_shot=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\lyullee\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\json\\encoder.py\", line 258, in iterencode\n    return _iterencode(o, 0)\n           ^^^^^^^^^^^^^^^^^\nValueError: Out of range float values are not JSON compliant: inf\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"<workspace>\\tests\\test_extreme.py\", line 46, in test_large_lmtd_avoids_average_overflow\n    result = calculate(\"thermal.exchanger\", changed(HX, heat_duty=1e307, overall_coefficient=1,\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<workspace>\\plantdesign\\registry.py\", line 102, in calculate\n    raise DesignError(\"계산이 수치 범위를 벗어났습니다. 입력값과 단위를 확인하세요.\", code=\"numeric_range_error\", details={\"reason\": str(exc)}) from exc\nplantdesign.errors.DesignError: 계산이 수치 범위를 벗어났습니다. 입력값과 단위를 확인하세요.\n"
+      },
+      {
+        "test": "tests.test_extreme.ExtremeValueTests.test_large_tank_geometry_remains_finite",
+        "status": "error",
+        "error": "Traceback (most recent call last):\n  File \"<workspace>\\plantdesign\\registry.py\", line 100, in calculate\n    json.dumps(result, ensure_ascii=False, allow_nan=False)\n  File \"C:\\Users\\lyullee\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\json\\__init__.py\", line 238, in dumps\n    **kw).encode(obj)\n          ^^^^^^^^^^^\n  File \"C:\\Users\\lyullee\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\json\\encoder.py\", line 200, in encode\n    chunks = self.iterencode(o, _one_shot=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\lyullee\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\json\\encoder.py\", line 258, in iterencode\n    return _iterencode(o, 0)\n           ^^^^^^^^^^^^^^^^^\nValueError: Out of range float values are not JSON compliant: inf\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"<workspace>\\tests\\test_extreme.py\", line 42, in test_large_tank_geometry_remains_finite\n    result = calculate(\"tank.size\", changed(TANK, required_liquid_volume=1e308, working_fraction=1))[\"values\"]\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<workspace>\\plantdesign\\registry.py\", line 102, in calculate\n    raise DesignError(\"계산이 수치 범위를 벗어났습니다. 입력값과 단위를 확인하세요.\", code=\"numeric_range_error\", details={\"reason\": str(exc)}) from exc\nplantdesign.errors.DesignError: 계산이 수치 범위를 벗어났습니다. 입력값과 단위를 확인하세요.\n"
+      },
+      {
+        "test": "tests.test_extreme.ExtremeValueTests.test_negative_available_npsh_is_flagged",
+        "status": "failed",
+        "error": "Traceback (most recent call last):\n  File \"<workspace>\\tests\\test_extreme.py\", line 88, in test_negative_available_npsh_is_flagged\n    self.assertTrue(result[\"warnings\"])\nAssertionError: [] is not true\n"
+      },
+      {
+        "test": "tests.test_extreme.ExtremeValueTests.test_nonzero_underflow_is_error",
+        "status": "failed",
+        "error": "Traceback (most recent call last):\n  File \"<workspace>\\tests\\test_extreme.py\", line 21, in test_nonzero_underflow_is_error\n    with self.assertRaises(DesignError) as caught:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: DesignError not raised\n"
+      },
+      {
+        "test": "tests.test_extreme.ExtremeValueTests.test_tiny_pipe_does_not_silently_become_zero",
+        "status": "failed",
+        "error": "Traceback (most recent call last):\n  File \"<workspace>\\tests\\test_extreme.py\", line 39, in test_tiny_pipe_does_not_silently_become_zero\n    self.assertGreater(result[\"values\"][\"total_pressure_drop\"], 0)\nAssertionError: 0.0 not greater than 0\n"
+      },
+      {
+        "test": "tests.test_input.InputValidationTests.test_compact_date_format",
+        "status": "failed",
+        "error": "Traceback (most recent call last):\n  File \"<workspace>\\tests\\test_input.py\", line 60, in test\n    with self.assertRaises(DesignError) as caught:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: DesignError not raised\n"
+      },
+      {
+        "test": "tests.test_input.InputValidationTests.test_roughness_exceeds_diameter_laminar",
+        "status": "failed",
+        "error": "Traceback (most recent call last):\n  File \"<workspace>\\tests\\test_input.py\", line 60, in test\n    with self.assertRaises(DesignError) as caught:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: DesignError not raised\n"
+      },
+      {
+        "test": "tests.test_integration.IntegrationTests.test_cross_currency_reference_rejected",
+        "status": "failed",
+        "error": "Traceback (most recent call last):\n  File \"<workspace>\\tests\\test_integration.py\", line 43, in test_cross_currency_reference_rejected\n    self.assertEqual(runs[\"capital\"][\"status\"], \"failed\")\nAssertionError: 'succeeded' != 'failed'\n- succeeded\n+ failed\n\n"
+      },
+      {
+        "test": "tests.test_integration.IntegrationTests.test_nested_reference_preserves_dimension",
+        "status": "failed",
+        "error": "Traceback (most recent call last):\n  File \"<workspace>\\tests\\test_integration.py\", line 36, in test_nested_reference_preserves_dimension\n    self.assertEqual(runs[\"hx\"][\"status\"], \"failed\")\nAssertionError: 'succeeded' != 'failed'\n- succeeded\n+ failed\n\n"
+      },
+      {
+        "test": "tests.test_integration.IntegrationTests.test_percent_reference_preserves_scale",
+        "status": "failed",
+        "error": "Traceback (most recent call last):\n  File \"<workspace>\\tests\\test_integration.py\", line 22, in test_percent_reference_preserves_scale\n    self.assertEqual(workflow[\"status\"], \"succeeded\")\nAssertionError: 'failed' != 'succeeded'\n- failed\n+ succeeded\n\n"
+      },
+      {
+        "test": "tests.test_integration.IntegrationTests.test_source_run_ids_preserved",
+        "status": "failed",
+        "error": "Traceback (most recent call last):\n  File \"<workspace>\\tests\\test_integration.py\", line 52, in test_source_run_ids_preserved\n    self.assertEqual(runs[\"pump\"][\"provenance\"].get(\"upstream_runs\", {}).get(\"pipe\"), runs[\"pipe\"][\"id\"])\nAssertionError: None != '0f42c838-dba7-44b6-aa96-70f438547be8'\n"
+      }
+    ]
+  },
+  {
+    "label": "closed_loop_final",
+    "version": "0.3.1",
+    "tests_run": 248,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T05:08:19.597193+00:00",
+    "seconds": 47.46132750000106,
+    "phases": {
+      "입력 검사": {
+        "passed": 73
+      },
+      "계산식 확인": {
+        "passed": 64
+      },
+      "극단적인 값 확인": {
+        "passed": 56
+      },
+      "모듈 연결 확인": {
+        "passed": 27
+      },
+      "기존 기능 재확인": {
+        "passed": 17
+      },
+      "전체 계산 실행": {
+        "passed": 11
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "closed_loop_initial",
+    "version": "0.3.1",
+    "tests_run": 248,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T05:06:07.144762+00:00",
+    "seconds": 36.51289369998267,
+    "phases": {
+      "입력 검사": {
+        "passed": 73
+      },
+      "계산식 확인": {
+        "passed": 64
+      },
+      "극단적인 값 확인": {
+        "passed": 56
+      },
+      "모듈 연결 확인": {
+        "passed": 27
+      },
+      "기존 기능 재확인": {
+        "passed": 17
+      },
+      "전체 계산 실행": {
+        "passed": 11
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "db_optimization_checks",
+    "version": "0.3.2",
+    "tests_run": 254,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T05:20:52.616733+00:00",
+    "seconds": 24.4529368999938,
+    "phases": {
+      "입력 검사": {
+        "passed": 73
+      },
+      "계산식 확인": {
+        "passed": 64
+      },
+      "극단적인 값 확인": {
+        "passed": 56
+      },
+      "모듈 연결 확인": {
+        "passed": 29
+      },
+      "기존 기능 재확인": {
+        "passed": 21
+      },
+      "전체 계산 실행": {
+        "passed": 11
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "db_optimization_final",
+    "version": "0.3.2",
+    "tests_run": 254,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T05:25:28.156600+00:00",
+    "seconds": 29.299477900000056,
+    "phases": {
+      "입력 검사": {
+        "passed": 73
+      },
+      "계산식 확인": {
+        "passed": 64
+      },
+      "극단적인 값 확인": {
+        "passed": 56
+      },
+      "모듈 연결 확인": {
+        "passed": 29
+      },
+      "기존 기능 재확인": {
+        "passed": 21
+      },
+      "전체 계산 실행": {
+        "passed": 11
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "db_optimization_initial",
+    "version": "0.3.1",
+    "tests_run": 248,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T05:19:35.328260+00:00",
+    "seconds": 25.780566700006602,
+    "phases": {
+      "입력 검사": {
+        "passed": 73
+      },
+      "계산식 확인": {
+        "passed": 64
+      },
+      "극단적인 값 확인": {
+        "passed": 56
+      },
+      "모듈 연결 확인": {
+        "passed": 27
+      },
+      "기존 기능 재확인": {
+        "passed": 17
+      },
+      "전체 계산 실행": {
+        "passed": 11
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "dwsim_checks",
+    "version": "0.5.0",
+    "tests_run": 279,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T07:03:15.970251+00:00",
+    "seconds": 40.65007039997727,
+    "phases": {
+      "입력 검사": {
+        "passed": 83
+      },
+      "계산식 확인": {
+        "passed": 65
+      },
+      "극단적인 값 확인": {
+        "passed": 58
+      },
+      "모듈 연결 확인": {
+        "passed": 35
+      },
+      "기존 기능 재확인": {
+        "passed": 25
+      },
+      "전체 계산 실행": {
+        "passed": 13
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "dwsim_equipment_checks",
+    "version": "0.6.0",
+    "tests_run": 294,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T07:37:16.963469+00:00",
+    "seconds": 45.684363500011386,
+    "phases": {
+      "입력 검사": {
+        "passed": 86
+      },
+      "계산식 확인": {
+        "passed": 68
+      },
+      "극단적인 값 확인": {
+        "passed": 61
+      },
+      "모듈 연결 확인": {
+        "passed": 38
+      },
+      "기존 기능 재확인": {
+        "passed": 27
+      },
+      "전체 계산 실행": {
+        "passed": 14
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "dwsim_equipment_final",
+    "version": "0.6.0",
+    "tests_run": 294,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T07:48:43.356475+00:00",
+    "seconds": 58.707513400004245,
+    "phases": {
+      "입력 검사": {
+        "passed": 86
+      },
+      "계산식 확인": {
+        "passed": 68
+      },
+      "극단적인 값 확인": {
+        "passed": 61
+      },
+      "모듈 연결 확인": {
+        "passed": 38
+      },
+      "기존 기능 재확인": {
+        "passed": 27
+      },
+      "전체 계산 실행": {
+        "passed": 14
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "dwsim_final",
+    "version": "0.5.0",
+    "tests_run": 279,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T07:04:59.424117+00:00",
+    "seconds": 32.88803500001086,
+    "phases": {
+      "입력 검사": {
+        "passed": 83
+      },
+      "계산식 확인": {
+        "passed": 65
+      },
+      "극단적인 값 확인": {
+        "passed": 58
+      },
+      "모듈 연결 확인": {
+        "passed": 35
+      },
+      "기존 기능 재확인": {
+        "passed": 25
+      },
+      "전체 계산 실행": {
+        "passed": 13
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "dwsim_process_checks",
+    "version": "0.7.0",
+    "tests_run": 308,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T08:18:33.920443+00:00",
+    "seconds": 136.69301670001005,
+    "phases": {
+      "입력 검사": {
+        "passed": 90
+      },
+      "계산식 확인": {
+        "passed": 70
+      },
+      "극단적인 값 확인": {
+        "passed": 63
+      },
+      "모듈 연결 확인": {
+        "passed": 41
+      },
+      "기존 기능 재확인": {
+        "passed": 29
+      },
+      "전체 계산 실행": {
+        "passed": 15
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "dwsim_process_final",
+    "version": "0.7.0",
+    "tests_run": 308,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T10:37:39.087670+00:00",
+    "seconds": 113.69329319999088,
+    "phases": {
+      "입력 검사": {
+        "passed": 90
+      },
+      "계산식 확인": {
+        "passed": 70
+      },
+      "극단적인 값 확인": {
+        "passed": 63
+      },
+      "모듈 연결 확인": {
+        "passed": 41
+      },
+      "기존 기능 재확인": {
+        "passed": 29
+      },
+      "전체 계산 실행": {
+        "passed": 15
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "dwsim_process_precise_final",
+    "version": "0.7.0",
+    "tests_run": 308,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T10:43:35.127688+00:00",
+    "seconds": 105.17599749998772,
+    "phases": {
+      "입력 검사": {
+        "passed": 90
+      },
+      "계산식 확인": {
+        "passed": 70
+      },
+      "극단적인 값 확인": {
+        "passed": 63
+      },
+      "모듈 연결 확인": {
+        "passed": 41
+      },
+      "기존 기능 재확인": {
+        "passed": 29
+      },
+      "전체 계산 실행": {
+        "passed": 15
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "final",
+    "version": "0.1.1",
+    "tests_run": 107,
+    "successful": true,
+    "generated_at_utc": "2026-11-03T23:16:09.678289+00:00",
+    "seconds": 3.8036563000059687,
+    "phases": {
+      "입력 검사": {
+        "passed": 36
+      },
+      "계산식 확인": {
+        "passed": 23
+      },
+      "극단적인 값 확인": {
+        "passed": 24
+      },
+      "모듈 연결 확인": {
+        "passed": 12
+      },
+      "기존 기능 재확인": {
+        "passed": 8
+      },
+      "전체 계산 실행": {
+        "passed": 4
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "integration_final",
+    "version": "0.3.0",
+    "tests_run": 244,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T00:34:26.158858+00:00",
+    "seconds": 21.802227700012736,
+    "phases": {
+      "입력 검사": {
+        "passed": 72
+      },
+      "계산식 확인": {
+        "passed": 63
+      },
+      "극단적인 값 확인": {
+        "passed": 55
+      },
+      "모듈 연결 확인": {
+        "passed": 26
+      },
+      "기존 기능 재확인": {
+        "passed": 17
+      },
+      "전체 계산 실행": {
+        "passed": 11
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "integration_initial",
+    "version": "0.3.0",
+    "tests_run": 243,
+    "successful": false,
+    "generated_at_utc": "2026-11-04T00:28:53.867955+00:00",
+    "seconds": 21.895049999991897,
+    "phases": {
+      "입력 검사": {
+        "passed": 72
+      },
+      "계산식 확인": {
+        "passed": 63
+      },
+      "극단적인 값 확인": {
+        "passed": 55
+      },
+      "모듈 연결 확인": {
+        "passed": 26
+      },
+      "기존 기능 재확인": {
+        "error": 1,
+        "passed": 15
+      },
+      "전체 계산 실행": {
+        "passed": 11
+      }
+    },
+    "failed_tests": [
+      {
+        "test": "tests.test_design_system.DesignRegressionTests.test_existing_case_schema_migrates_without_losing_project",
+        "status": "error",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\lyullee\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\shutil.py\", line 633, in _rmtree_unsafe\n    os.unlink(fullname)\nPermissionError: [WinError 32] 다른 프로세스가 파일을 사용 중이기 때문에 프로세스가 액세스 할 수 없습니다: '<workspace>\\\\tmp\\\\verification\\\\tmpgal3tedf\\\\legacy.sqlite3'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\lyullee\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\tempfile.py\", line 954, in cleanup\n    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)\n  File \"C:\\Users\\lyullee\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\tempfile.py\", line 934, in _rmtree\n    _shutil.rmtree(name, onexc=onexc)\n  File \"C:\\Users\\lyullee\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\shutil.py\", line 781, in rmtree\n    return _rmtree_unsafe(path, onexc)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\lyullee\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\shutil.py\", line 635, in _rmtree_unsafe\n    onexc(os.unlink, fullname, err)\n  File \"C:\\Users\\lyullee\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\tempfile.py\", line 909, in onexc\n    _os.unlink(path)\nPermissionError: [WinError 32] 다른 프로세스가 파일을 사용 중이기 때문에 프로세스가 액세스 할 수 없습니다: '<workspace>\\\\tmp\\\\verification\\\\tmpgal3tedf\\\\legacy.sqlite3'\n"
+      }
+    ]
+  },
+  {
+    "label": "integration_recheck_20261104_135212",
+    "version": "0.3.0",
+    "tests_run": 244,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T04:53:02.873277+00:00",
+    "seconds": 48.75439470002311,
+    "phases": {
+      "입력 검사": {
+        "passed": 72
+      },
+      "계산식 확인": {
+        "passed": 63
+      },
+      "극단적인 값 확인": {
+        "passed": 55
+      },
+      "모듈 연결 확인": {
+        "passed": 26
+      },
+      "기존 기능 재확인": {
+        "passed": 17
+      },
+      "전체 계산 실행": {
+        "passed": 11
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "public_acceptance_frozen",
+    "version": "0.11.0",
+    "tests_run": 363,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T15:14:04.491841+00:00",
+    "seconds": 116.52729629998794,
+    "phases": {
+      "입력 검사": {
+        "passed": 100
+      },
+      "계산식 확인": {
+        "passed": 86
+      },
+      "극단적인 값 확인": {
+        "passed": 72
+      },
+      "모듈 연결 확인": {
+        "passed": 50
+      },
+      "기존 기능 재확인": {
+        "passed": 36
+      },
+      "전체 계산 실행": {
+        "passed": 19
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "public_release",
+    "version": "0.11.0",
+    "tests_run": 363,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T15:07:46.334847+00:00",
+    "seconds": 51.314792999997735,
+    "phases": {
+      "입력 검사": {
+        "passed": 100
+      },
+      "계산식 확인": {
+        "passed": 86
+      },
+      "극단적인 값 확인": {
+        "passed": 72
+      },
+      "모듈 연결 확인": {
+        "passed": 50
+      },
+      "기존 기능 재확인": {
+        "passed": 36
+      },
+      "전체 계산 실행": {
+        "passed": 19
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "public_release_final",
+    "version": "0.11.0",
+    "tests_run": 363,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T15:10:45.044780+00:00",
+    "seconds": 93.07742919999873,
+    "phases": {
+      "입력 검사": {
+        "passed": 100
+      },
+      "계산식 확인": {
+        "passed": 86
+      },
+      "극단적인 값 확인": {
+        "passed": 72
+      },
+      "모듈 연결 확인": {
+        "passed": 50
+      },
+      "기존 기능 재확인": {
+        "passed": 36
+      },
+      "전체 계산 실행": {
+        "passed": 19
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "refinement_checks",
+    "version": "0.9.0",
+    "tests_run": 347,
+    "successful": false,
+    "generated_at_utc": "2026-11-04T14:09:25.018217+00:00",
+    "seconds": 37.33528099997784,
+    "phases": {
+      "입력 검사": {
+        "passed": 97
+      },
+      "계산식 확인": {
+        "passed": 83
+      },
+      "극단적인 값 확인": {
+        "passed": 70
+      },
+      "모듈 연결 확인": {
+        "passed": 47
+      },
+      "기존 기능 재확인": {
+        "passed": 33
+      },
+      "전체 계산 실행": {
+        "error": 1,
+        "passed": 16
+      }
+    },
+    "failed_tests": [
+      {
+        "test": "tests.test_design_system.DesignEndToEndTests.test_all_registered_methods_through_saved_plan",
+        "status": "error",
+        "error": "Traceback (most recent call last):\n  File \"<workspace>\\tests\\test_design_system.py\", line 402, in test_all_registered_methods_through_saved_plan\n    imported = self.integration.import_blueprint(blueprint)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<workspace>\\plantdesign\\integration.py\", line 328, in import_blueprint\n    return import_blueprint(self, data)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<workspace>\\plantdesign\\blueprints.py\", line 102, in import_blueprint\n    plan = integration.create_plan({**alias(plan_data), \"case_id\": case[\"id\"]})\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<workspace>\\plantdesign\\integration.py\", line 34, in create_plan\n    PlanCompiler(self.db, case, definition).compile()\n  File \"<workspace>\\plantdesign\\bindings.py\", line 152, in compile\n    _, _, by_id, order = prepare({\"case_id\": self.case[\"id\"], \"steps\": steps})\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<workspace>\\plantdesign\\workflow.py\", line 67, in prepare\n    raise DesignError(\"한 워크플로의 최대 단계 수는 64개입니다.\")\nplantdesign.errors.DesignError: 한 워크플로의 최대 단계 수는 64개입니다.\n"
+      }
+    ]
+  },
+  {
+    "label": "refinement_release",
+    "version": "0.9.0",
+    "tests_run": 348,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T14:13:38.149048+00:00",
+    "seconds": 48.73160949998419,
+    "phases": {
+      "입력 검사": {
+        "passed": 97
+      },
+      "계산식 확인": {
+        "passed": 83
+      },
+      "극단적인 값 확인": {
+        "passed": 71
+      },
+      "모듈 연결 확인": {
+        "passed": 47
+      },
+      "기존 기능 재확인": {
+        "passed": 33
+      },
+      "전체 계산 실행": {
+        "passed": 17
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "regression",
+    "version": null,
+    "tests_run": 107,
+    "successful": true,
+    "generated_at_utc": "2026-11-03T23:13:50.383402+00:00",
+    "seconds": 3.935687899996992,
+    "phases": {
+      "입력 검사": {
+        "passed": 36
+      },
+      "계산식 확인": {
+        "passed": 23
+      },
+      "극단적인 값 확인": {
+        "passed": 24
+      },
+      "모듈 연결 확인": {
+        "passed": 12
+      },
+      "기존 기능 재확인": {
+        "passed": 8
+      },
+      "전체 계산 실행": {
+        "passed": 4
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "six_phase_recheck_20261104",
+    "version": "0.7.0",
+    "tests_run": 308,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T11:29:02.151465+00:00",
+    "seconds": 44.61130210000556,
+    "phases": {
+      "입력 검사": {
+        "passed": 90
+      },
+      "계산식 확인": {
+        "passed": 70
+      },
+      "극단적인 값 확인": {
+        "passed": 63
+      },
+      "모듈 연결 확인": {
+        "passed": 41
+      },
+      "기존 기능 재확인": {
+        "passed": 29
+      },
+      "전체 계산 실행": {
+        "passed": 15
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "stage2_final",
+    "version": "0.2.0",
+    "tests_run": 200,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T00:01:25.370897+00:00",
+    "seconds": 7.9588197999983095,
+    "phases": {
+      "입력 검사": {
+        "passed": 59
+      },
+      "계산식 확인": {
+        "passed": 59
+      },
+      "극단적인 값 확인": {
+        "passed": 47
+      },
+      "모듈 연결 확인": {
+        "passed": 17
+      },
+      "기존 기능 재확인": {
+        "passed": 11
+      },
+      "전체 계산 실행": {
+        "passed": 7
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "stage2_initial",
+    "version": "0.2.0",
+    "tests_run": 196,
+    "successful": false,
+    "generated_at_utc": "2026-11-03T23:54:46.353206+00:00",
+    "seconds": 7.906224900012603,
+    "phases": {
+      "입력 검사": {
+        "passed": 59
+      },
+      "계산식 확인": {
+        "passed": 58
+      },
+      "극단적인 값 확인": {
+        "passed": 41,
+        "failed": 3
+      },
+      "모듈 연결 확인": {
+        "passed": 17
+      },
+      "기존 기능 재확인": {
+        "passed": 11
+      },
+      "전체 계산 실행": {
+        "passed": 7
+      }
+    },
+    "failed_tests": [
+      {
+        "test": "tests.test_stage2.Stage2ExtremeTests.test_cyclone_tail_must_not_silently_underflow",
+        "status": "failed",
+        "error": "Traceback (most recent call last):\n  File \"<workspace>\\tests\\test_stage2.py\", line 229, in test_cyclone_tail_must_not_silently_underflow\n    with self.assertRaises(DesignError) as caught:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: DesignError not raised\n"
+      },
+      {
+        "test": "tests.test_stage2.Stage2ExtremeTests.test_dryer_trace_moisture_is_not_lost",
+        "status": "failed",
+        "error": "Traceback (most recent call last):\n  File \"<workspace>\\tests\\test_stage2.py\", line 235, in test_dryer_trace_moisture_is_not_lost\n    self.close(values[\"evaporation_mass_flow\"], 1e-19, abs_tol=0)\n  File \"<workspace>\\tests\\support.py\", line 45, in close\n    self.assertTrue(math.isclose(actual, expected, rel_tol=rel, abs_tol=abs_tol),\nAssertionError: False is not true : value: actual=0.0, expected=1e-19\n"
+      },
+      {
+        "test": "tests.test_stage2.Stage2ExtremeTests.test_flash_extreme_k_must_balance_or_reject",
+        "status": "failed",
+        "error": "Traceback (most recent call last):\n  File \"<workspace>\\tests\\test_stage2.py\", line 164, in test_flash_extreme_k_must_balance_or_reject\n    self.close(sum(result[\"vapor_composition\"].values()), 1, rel=1e-8)\n  File \"<workspace>\\tests\\support.py\", line 45, in close\n    self.assertTrue(math.isclose(actual, expected, rel_tol=rel, abs_tol=abs_tol),\nAssertionError: False is not true : value: actual=1.0000176811406403, expected=1\n"
+      }
+    ]
+  },
+  {
+    "label": "stage2_regression",
+    "version": "0.2.0",
+    "tests_run": 200,
+    "successful": true,
+    "generated_at_utc": "2026-11-03T23:56:35.189565+00:00",
+    "seconds": 7.4970129999856,
+    "phases": {
+      "입력 검사": {
+        "passed": 59
+      },
+      "계산식 확인": {
+        "passed": 59
+      },
+      "극단적인 값 확인": {
+        "passed": 47
+      },
+      "모듈 연결 확인": {
+        "passed": 17
+      },
+      "기존 기능 재확인": {
+        "passed": 11
+      },
+      "전체 계산 실행": {
+        "passed": 7
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "stage3_checks",
+    "version": "0.8.0",
+    "tests_run": 330,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T11:57:53.062931+00:00",
+    "seconds": 117.440194899973,
+    "phases": {
+      "입력 검사": {
+        "passed": 94
+      },
+      "계산식 확인": {
+        "passed": 78
+      },
+      "극단적인 값 확인": {
+        "passed": 67
+      },
+      "모듈 연결 확인": {
+        "passed": 44
+      },
+      "기존 기능 재확인": {
+        "passed": 31
+      },
+      "전체 계산 실행": {
+        "passed": 16
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "stage3_complete",
+    "version": "0.8.0",
+    "tests_run": 331,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T12:08:27.700425+00:00",
+    "seconds": 104.11388160000206,
+    "phases": {
+      "입력 검사": {
+        "passed": 94
+      },
+      "계산식 확인": {
+        "passed": 78
+      },
+      "극단적인 값 확인": {
+        "passed": 67
+      },
+      "모듈 연결 확인": {
+        "passed": 45
+      },
+      "기존 기능 재확인": {
+        "passed": 31
+      },
+      "전체 계산 실행": {
+        "passed": 16
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "stage3_final",
+    "version": "0.8.0",
+    "tests_run": 330,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T12:03:09.141874+00:00",
+    "seconds": 117.35203040001215,
+    "phases": {
+      "입력 검사": {
+        "passed": 94
+      },
+      "계산식 확인": {
+        "passed": 78
+      },
+      "극단적인 값 확인": {
+        "passed": 67
+      },
+      "모듈 연결 확인": {
+        "passed": 44
+      },
+      "기존 기능 재확인": {
+        "passed": 31
+      },
+      "전체 계산 실행": {
+        "passed": 16
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "stage3_release",
+    "version": "0.8.0",
+    "tests_run": 331,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T12:11:42.409733+00:00",
+    "seconds": 101.70617359998869,
+    "phases": {
+      "입력 검사": {
+        "passed": 94
+      },
+      "계산식 확인": {
+        "passed": 78
+      },
+      "극단적인 값 확인": {
+        "passed": 67
+      },
+      "모듈 연결 확인": {
+        "passed": 45
+      },
+      "기존 기능 재확인": {
+        "passed": 31
+      },
+      "전체 계산 실행": {
+        "passed": 16
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "ui_click_checks",
+    "version": "0.4.1",
+    "tests_run": 269,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T06:20:55.231892+00:00",
+    "seconds": 30.07632469999953,
+    "phases": {
+      "입력 검사": {
+        "passed": 79
+      },
+      "계산식 확인": {
+        "passed": 64
+      },
+      "극단적인 값 확인": {
+        "passed": 56
+      },
+      "모듈 연결 확인": {
+        "passed": 34
+      },
+      "기존 기능 재확인": {
+        "passed": 24
+      },
+      "전체 계산 실행": {
+        "passed": 12
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "ui_click_final",
+    "version": "0.4.1",
+    "tests_run": 269,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T06:39:15.349075+00:00",
+    "seconds": 44.77890239999397,
+    "phases": {
+      "입력 검사": {
+        "passed": 79
+      },
+      "계산식 확인": {
+        "passed": 64
+      },
+      "극단적인 값 확인": {
+        "passed": 56
+      },
+      "모듈 연결 확인": {
+        "passed": 34
+      },
+      "기존 기능 재확인": {
+        "passed": 24
+      },
+      "전체 계산 실행": {
+        "passed": 12
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "ui_final",
+    "version": "0.4.0",
+    "tests_run": 266,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T06:02:06.133677+00:00",
+    "seconds": 30.569598800007952,
+    "phases": {
+      "입력 검사": {
+        "passed": 78
+      },
+      "계산식 확인": {
+        "passed": 64
+      },
+      "극단적인 값 확인": {
+        "passed": 56
+      },
+      "모듈 연결 확인": {
+        "passed": 32
+      },
+      "기존 기능 재확인": {
+        "passed": 24
+      },
+      "전체 계산 실행": {
+        "passed": 12
+      }
+    },
+    "failed_tests": []
+  },
+  {
+    "label": "ui_initial",
+    "version": "0.4.0",
+    "tests_run": 264,
+    "successful": true,
+    "generated_at_utc": "2026-11-04T05:52:21.230237+00:00",
+    "seconds": 30.03880909999134,
+    "phases": {
+      "입력 검사": {
+        "passed": 77
+      },
+      "계산식 확인": {
+        "passed": 64
+      },
+      "극단적인 값 확인": {
+        "passed": 56
+      },
+      "모듈 연결 확인": {
+        "passed": 31
+      },
+      "기존 기능 재확인": {
+        "passed": 24
+      },
+      "전체 계산 실행": {
+        "passed": 12
+      }
+    },
+    "failed_tests": []
+  }
+]

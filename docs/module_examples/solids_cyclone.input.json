@@ -1,0 +1,12 @@
+{
+  "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님",
+  "effective_turns": 1,
+  "gas_density": 1,
+  "gas_viscosity": 1e-05,
+  "gas_volume_flow": 0.1,
+  "inlet_height": 0.1,
+  "inlet_width": 0.1,
+  "particle_density": 1001,
+  "particle_diameter": 1.196826841204298e-05,
+  "pressure_loss_coefficient": 2
+}

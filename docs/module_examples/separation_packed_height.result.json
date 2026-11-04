@@ -1,0 +1,59 @@
+{
+  "values": {
+    "ntu": 0.6931471805599453,
+    "packed_height": 1.3862943611198906,
+    "log_mean_driving_force": 0.07213475204444818
+  },
+  "units": {
+    "ntu": "1",
+    "packed_height": "m",
+    "log_mean_driving_force": "1"
+  },
+  "normalized_inputs": {
+    "inlet_solute_fraction": 0.1,
+    "outlet_solute_fraction": 0.05,
+    "equilibrium_fraction_at_inlet": 0.0,
+    "equilibrium_fraction_at_outlet": 0.0,
+    "htu": 2.0,
+    "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+  },
+  "input_units": {
+    "inlet_solute_fraction": "1",
+    "outlet_solute_fraction": "1",
+    "equilibrium_fraction_at_inlet": "1",
+    "equilibrium_fraction_at_outlet": "1",
+    "htu": "m"
+  },
+  "warnings": [],
+  "assumptions": [
+    "선형 평형·운전선에서 구동력이 선형 변화",
+    "제공된 총괄 HTU 사용, 일정 carrier 유량"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "separation.packed_height",
+    "name": "HTU/NTU 충전높이",
+    "module_ids": [
+      "E14"
+    ],
+    "required_inputs": [
+      "inlet_solute_fraction",
+      "outlet_solute_fraction",
+      "htu",
+      "coefficient_source"
+    ],
+    "optional_inputs": [
+      "equilibrium_fraction_at_inlet",
+      "equilibrium_fraction_at_outlet"
+    ],
+    "scope": "선형 구동력 변화·제공된 총괄 HTU",
+    "equations": [
+      "NTU=(y_in-y_out)/log_mean_driving_force",
+      "Z=HTU*NTU"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

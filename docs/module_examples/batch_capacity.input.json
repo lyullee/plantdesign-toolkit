@@ -1,0 +1,22 @@
+{
+  "annual_operating_hours": 10,
+  "batch_product_mass": 10,
+  "parallel_vessels": 2,
+  "steps": [
+    {
+      "duration": {
+        "unit": "h",
+        "value": 0.25
+      },
+      "name": "fill"
+    },
+    {
+      "duration": {
+        "unit": "h",
+        "value": 0.75
+      },
+      "name": "process"
+    }
+  ],
+  "target_annual_mass": 200
+}

@@ -1,0 +1,87 @@
+{
+  "values": {
+    "purchased_equipment_cost": 11.774100225154749,
+    "installed_isbl_cost": 23.548200450309498,
+    "offsite_cost": 50.0,
+    "total_direct_cost": 73.5482004503095,
+    "indirect_cost": 7.35482004503095,
+    "contingency": 16.180604099068088,
+    "fixed_capital": 97.08362459440853,
+    "working_capital": 30.0,
+    "land_cost": 0.0,
+    "total_capital": 127.08362459440853,
+    "currency": "USD",
+    "basis_date": "2026-11-04"
+  },
+  "units": {
+    "purchased_equipment_cost": "USD",
+    "installed_isbl_cost": "USD",
+    "offsite_cost": "USD",
+    "total_direct_cost": "USD",
+    "indirect_cost": "USD",
+    "contingency": "USD",
+    "fixed_capital": "USD",
+    "working_capital": "USD",
+    "land_cost": "USD",
+    "total_capital": "USD"
+  },
+  "normalized_inputs": {
+    "currency": "USD",
+    "purchased_equipment": [
+      {
+        "name": "가상 응축기",
+        "cost": 11.774100225154749,
+        "currency": "USD"
+      }
+    ],
+    "basis_date": "2026-11-04",
+    "installation_factor": 2.0,
+    "indirect_fraction": 0.1,
+    "contingency_fraction": 0.2,
+    "offsite_cost": 50.0,
+    "working_capital": 30.0,
+    "land_cost": 0.0
+  },
+  "input_units": {
+    "offsite_cost": "USD",
+    "working_capital": "USD",
+    "land_cost": "USD"
+  },
+  "warnings": [],
+  "assumptions": [
+    "설치계수는 ISBL 구매비를 포함하며 OSBL·간접비·예비비는 포함하지 않음",
+    "간접비는 ISBL 설치비 + OSBL 비용 기준",
+    "예비비는 직접비 + 간접비 기준",
+    "토지비·운전자본은 고정자본과 별도로 합산",
+    "입력 구매비는 동일 기준일로 보정된 값"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "cost.capex",
+    "name": "설치비·총투자비",
+    "module_ids": [
+      "C02"
+    ],
+    "required_inputs": [
+      "currency",
+      "basis_date",
+      "purchased_equipment",
+      "installation_factor"
+    ],
+    "optional_inputs": [
+      "indirect_fraction",
+      "contingency_fraction",
+      "offsite_cost",
+      "working_capital",
+      "land_cost"
+    ],
+    "scope": "설치계수에 구매비 포함; 간접비·OSBL·예비비 별도 집계",
+    "equations": [
+      "TCI=fixed_capital+working_capital+land"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

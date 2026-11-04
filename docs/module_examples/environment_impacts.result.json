@@ -1,0 +1,83 @@
+{
+  "values": {
+    "impacts": {
+      "GWP_example": {
+        "value": 150.0,
+        "unit": "kgCO2e/year"
+      }
+    },
+    "contributions": [
+      {
+        "flow": "CO2",
+        "category": "GWP_example",
+        "impact": 100.0,
+        "unit": "kgCO2e/year"
+      },
+      {
+        "flow": "CH4",
+        "category": "GWP_example",
+        "impact": 50.0,
+        "unit": "kgCO2e/year"
+      }
+    ],
+    "characterization_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+  },
+  "units": {},
+  "normalized_inputs": {
+    "inventory": {
+      "CO2": {
+        "value": 100,
+        "unit": "kg/year"
+      },
+      "CH4": {
+        "value": 2,
+        "unit": "kg/year"
+      }
+    },
+    "characterization_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+    "characterization_factors": [
+      {
+        "flow": "CO2",
+        "category": "GWP_example",
+        "inventory_unit": "kg/year",
+        "impact_unit": "kgCO2e/year",
+        "factor": 1
+      },
+      {
+        "flow": "CH4",
+        "category": "GWP_example",
+        "inventory_unit": "kg/year",
+        "impact_unit": "kgCO2e/year",
+        "factor": 25
+      }
+    ]
+  },
+  "input_units": {},
+  "warnings": [],
+  "assumptions": [
+    "사용자 인벤토리×방법/연도별 특성화계수; 영향 범주별 합산",
+    "서로 다른 범주를 임의 합산/가중하지 않음; 누락 인벤토리·시스템 경계·공급망 데이터와 ISO LCA 검토 별도"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "environment.impacts",
+    "name": "인벤토리 영향범주 특성화",
+    "module_ids": [
+      "S05"
+    ],
+    "required_inputs": [
+      "inventory",
+      "characterization_source",
+      "characterization_factors"
+    ],
+    "optional_inputs": [],
+    "scope": "사용자 방법/연도별 특성화계수·범주별 합산; LCA 인증 아님",
+    "equations": [
+      "impact_category=sum(inventory*characterization_factor)"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

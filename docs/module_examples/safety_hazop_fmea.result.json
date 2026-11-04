@@ -1,0 +1,77 @@
+{
+  "values": {
+    "reviews": [
+      {
+        "id": "R1",
+        "node": "T-101",
+        "deviation": "고압",
+        "cause": "응축 냉각 상실",
+        "consequence": "용기 과압",
+        "safeguards": [
+          "압력 알람"
+        ],
+        "recommendation": "방출 시나리오 전문 검토",
+        "owner": "공정 검토자",
+        "status": "open",
+        "closure_evidence": "pending",
+        "rpn": 96
+      }
+    ],
+    "open_actions": 1,
+    "maximum_rpn": 96
+  },
+  "units": {
+    "maximum_rpn": "1"
+  },
+  "normalized_inputs": {
+    "node_tags": [
+      "T-101"
+    ],
+    "reviews": [
+      {
+        "id": "R1",
+        "node": "T-101",
+        "deviation": "고압",
+        "cause": "응축 냉각 상실",
+        "consequence": "용기 과압",
+        "severity": 8,
+        "occurrence": 3,
+        "detection": 4,
+        "safeguards": [
+          "압력 알람"
+        ],
+        "recommendation": "방출 시나리오 전문 검토",
+        "owner": "공정 검토자",
+        "status": "open"
+      }
+    ]
+  },
+  "input_units": {},
+  "warnings": [
+    "RPN은 사용자 상대 척도이며 허용 위험·SIL·법규 적합 판정이 아닙니다."
+  ],
+  "assumptions": [
+    "사용자가 작성한 HAZOP/FMEA 검토 기록·권고·담당·종결 근거 보존; 자동 위험 발견을 보장하지 않음"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "safety.hazop_fmea",
+    "name": "HAZOP·FMEA·조치 검토 기록",
+    "module_ids": [
+      "S03"
+    ],
+    "required_inputs": [
+      "node_tags",
+      "reviews"
+    ],
+    "optional_inputs": [],
+    "scope": "사용자 위험 기록·담당·종결 근거; 자동 안전 승인 아님",
+    "equations": [
+      "RPN=S*O*D"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

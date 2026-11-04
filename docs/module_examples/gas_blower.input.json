@@ -1,0 +1,6 @@
+{
+  "efficiency": 0.5,
+  "inlet_pressure": 100000,
+  "pressure_rise": 10000,
+  "volume_flow": 1
+}

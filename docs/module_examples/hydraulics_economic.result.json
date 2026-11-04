@@ -1,0 +1,90 @@
+{
+  "values": {
+    "candidates": [
+      {
+        "name": "50 mm",
+        "annualized_total_cost": 1006.4597004275181,
+        "annual_electricity_cost": 6.459700427518154,
+        "pressure_drop_Pa": 6459.7004275181525,
+        "electric_power_W": 8.074625534397692
+      },
+      {
+        "name": "80 mm",
+        "annualized_total_cost": 1500.6836204975891,
+        "annual_electricity_cost": 0.6836204975890126,
+        "pressure_drop_Pa": 683.6204975890125,
+        "electric_power_W": 0.8545256219862657
+      }
+    ],
+    "recommended": "50 mm",
+    "minimum_annualized_cost": 1006.4597004275181,
+    "cost_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+  },
+  "units": {
+    "minimum_annualized_cost": "USD/year"
+  },
+  "normalized_inputs": {
+    "hydraulic_inputs": {
+      "volume_flow": 0.001,
+      "density": 1000,
+      "viscosity": 0.001,
+      "length": 100,
+      "roughness": 1e-05
+    },
+    "currency": "USD",
+    "pump_efficiency": 0.8,
+    "electricity_price_per_kWh": 0.1,
+    "annual_operating_hours": 8000.0,
+    "annual_capital_charge_fraction": 0.1,
+    "cost_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+    "candidates": [
+      {
+        "name": "50 mm",
+        "diameter": 0.05,
+        "installed_cost": 10000
+      },
+      {
+        "name": "80 mm",
+        "diameter": 0.08,
+        "installed_cost": 15000
+      }
+    ]
+  },
+  "input_units": {
+    "pump_efficiency": "1",
+    "electricity_price_per_kWh": "USD/kWh"
+  },
+  "warnings": [],
+  "assumptions": [
+    "사용자 후보 관경·설치비의 연간 자본비+압력손실 전력비 비교; 정상 단상 비압축성",
+    "정수압·구매 펌프·유량 제어 비용은 별도; 실제 시장 가격 자동 가정 없음"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "hydraulics.economic",
+    "name": "경제 관경 대안 비교",
+    "module_ids": [
+      "E01",
+      "C03"
+    ],
+    "required_inputs": [
+      "hydraulic_inputs",
+      "currency",
+      "pump_efficiency",
+      "electricity_price_per_kWh",
+      "annual_operating_hours",
+      "annual_capital_charge_fraction",
+      "cost_source",
+      "candidates"
+    ],
+    "optional_inputs": [],
+    "scope": "동일 유량 후보 설치비+압손 전력비",
+    "equations": [
+      "annual_cost=capital*charge+Q deltaP/eff*hours*price"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

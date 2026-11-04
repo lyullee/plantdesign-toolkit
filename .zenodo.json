@@ -1,0 +1,11 @@
+{
+  "title": "PlantDesign Toolkit: Composable Process Plant Design, Economic and Environmental Calculations",
+  "upload_type": "software",
+  "description": "Research-alpha Python toolkit with 67 process/equipment, economic and environmental calculation methods, visible input/output contracts, assumed examples, SQLite histories, DAG execution and an optional external DWSIM bridge. Verification separates analytic checks, fixtures, installed distributions and native solves. Original PDFs, extracts, external engines and private DBs are excluded. GPL-3.0-only with DWSIM model attribution.",
+  "creators": [{"name": "Lee, Ugwiyeon"}],
+  "access_right": "open",
+  "license": "GPL-3.0-only",
+  "keywords": ["chemical engineering", "process plant design", "techno-economic analysis", "environmental assessment", "DWSIM", "reproducible research"],
+  "version": "0.11.0",
+  "related_identifiers": [{"identifier": "https://github.com/lyullee/plantdesign-toolkit", "relation": "isSupplementTo", "scheme": "url"}]
+}

@@ -1,0 +1,18 @@
+{
+  "reactor_type": "PFR",
+  "inlet_concentration_mol_m3": 100,
+  "inlet_temperature": 300,
+  "reference_temperature": 300,
+  "reference_rate_constant_SI": 0.1,
+  "activation_energy_J_mol": 50000,
+  "reaction_order": 1,
+  "reaction_enthalpy_J_mol": -10000,
+  "volumetric_heat_capacity_J_m3_K": 4000000,
+  "volumetric_heat_transfer_W_m3_K": 1000,
+  "coolant_temperature": 290,
+  "kinetics_and_heat_transfer_source": "고도화 검증용 가정값. 실측 속도상수·열전달·시장 분포·상관 자료 아님.",
+  "minimum_valid_temperature": 280,
+  "maximum_valid_temperature": 360,
+  "active_volume": 0.1,
+  "volume_flow": 0.01
+}

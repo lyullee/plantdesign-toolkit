@@ -1,0 +1,7 @@
+{
+  "volume_flow": {"value": 36, "unit": "m3/h"},
+  "storage_time": {"value": 2, "unit": "h"},
+  "working_fraction": 0.8,
+  "height_to_diameter_ratio": 1.2,
+  "tank_count": 1
+}

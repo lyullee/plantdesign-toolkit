@@ -1,0 +1,103 @@
+{
+  "values": {
+    "baseline_npv": 3031989.807179846,
+    "scenarios": [
+      {
+        "name": "매출",
+        "field": "annual_revenue",
+        "value": 800000,
+        "npv": 2425463.924074496,
+        "delta_npv": -606525.8831053497,
+        "irr": 5034.951476928127
+      },
+      {
+        "name": "매출",
+        "field": "annual_revenue",
+        "value": 1200000,
+        "npv": 3638515.690285199,
+        "delta_npv": 606525.883105353,
+        "irr": 7552.978492771094
+      }
+    ],
+    "ranking": [
+      {
+        "name": "매출",
+        "field": "annual_revenue",
+        "maximum_absolute_npv_change": 606525.883105353
+      }
+    ],
+    "break_even_annual_revenue": 210.90883826331424,
+    "currency": "USD"
+  },
+  "units": {
+    "baseline_npv": "USD",
+    "scenarios.npv": "USD",
+    "scenarios.delta_npv": "USD",
+    "scenarios.irr": "1",
+    "ranking.maximum_absolute_npv_change": "USD",
+    "break_even_annual_revenue": "USD/year"
+  },
+  "normalized_inputs": {
+    "base_inputs": {
+      "annual_operating_cost": {
+        "unit": "USD/year",
+        "value": 180.0
+      },
+      "annual_revenue": 1000000,
+      "currency": "USD",
+      "discount_rate": 0.1,
+      "initial_capital": {
+        "unit": "USD",
+        "value": 97.08362459440853
+      },
+      "project_years": 5,
+      "tax_rate": 0.2,
+      "working_capital": {
+        "unit": "USD",
+        "value": 30.0
+      }
+    },
+    "variations": [
+      {
+        "field": "annual_revenue",
+        "name": "매출",
+        "values": [
+          800000,
+          1200000
+        ]
+      }
+    ],
+    "solve_break_even_revenue": true
+  },
+  "input_units": {},
+  "warnings": [],
+  "assumptions": [
+    "한 번에 한 변수(OAT), 제공된 절대 시나리오 값",
+    "무차입 project NPV 기준 비교·손익분기",
+    "확률 분포·상관관계·Monte Carlo는 별도"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "economics.sensitivity",
+    "name": "시나리오·민감도·손익분기",
+    "module_ids": [
+      "C05"
+    ],
+    "required_inputs": [
+      "base_inputs",
+      "variations"
+    ],
+    "optional_inputs": [
+      "solve_break_even_revenue"
+    ],
+    "scope": "OAT 절대 시나리오, project NPV 기준 비교; 확률분석 별도",
+    "equations": [
+      "delta_NPV=NPV_scenario-NPV_base",
+      "break-even: project NPV(revenue)=0"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "volume_flow": 0.001,
+  "ionic_load_eq_m3": 2,
+  "service_time": 3600,
+  "resin_capacity_eq_m3": 1000,
+  "capacity_utilization": 0.8,
+  "regenerant_kg_per_eq": 0.1,
+  "performance_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+}

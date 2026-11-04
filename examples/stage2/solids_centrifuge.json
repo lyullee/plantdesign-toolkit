@@ -1,0 +1,10 @@
+{
+  "particle_diameter": 0.00001,
+  "particle_density": 2000,
+  "fluid_density": 1000,
+  "viscosity": 0.001,
+  "volume_flow": 0.001,
+  "equivalent_sigma_area": 100,
+  "sigma_efficiency": 0.5,
+  "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+}

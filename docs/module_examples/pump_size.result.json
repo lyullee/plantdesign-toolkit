@@ -1,0 +1,79 @@
+{
+  "values": {
+    "system_head": 31.45347289849235,
+    "design_head": 34.59882018834159,
+    "hydraulic_power": 3392.985200000001,
+    "shaft_power": 4712.479444444446,
+    "electric_power": 5236.08827160494
+  },
+  "units": {
+    "system_head": "m",
+    "design_head": "m",
+    "hydraulic_power": "W",
+    "shaft_power": "W",
+    "electric_power": "W"
+  },
+  "normalized_inputs": {
+    "volume_flow": 0.01,
+    "density": 1000.0,
+    "source_pressure": 100000.0,
+    "destination_pressure": 300000.0,
+    "elevation_difference": 8.0,
+    "pressure_losses": 30000.0,
+    "pump_efficiency": 0.72,
+    "motor_efficiency": 0.9,
+    "head_margin_fraction": 0.1
+  },
+  "input_units": {
+    "volume_flow": "m3/s",
+    "density": "kg/m3",
+    "source_pressure": "Pa",
+    "destination_pressure": "Pa",
+    "elevation_difference": "m",
+    "pressure_losses": "Pa",
+    "pump_efficiency": "1",
+    "motor_efficiency": "1"
+  },
+  "warnings": [],
+  "assumptions": [
+    "경계의 속도수두 차이는 무시",
+    "elevation_difference는 목적지 액면 높이 - 출발지 액면 높이",
+    "NPSH용 suction_absolute_pressure는 펌프 흡입 플랜지의 정압",
+    "효율·NPSH required는 사용자 또는 제조사 제공값"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "pump.size",
+    "name": "펌프 양정·동력",
+    "module_ids": [
+      "E02"
+    ],
+    "required_inputs": [
+      "volume_flow",
+      "density",
+      "source_pressure",
+      "destination_pressure",
+      "pump_efficiency"
+    ],
+    "optional_inputs": [
+      "elevation_difference",
+      "pressure_losses",
+      "motor_efficiency",
+      "head_margin_fraction",
+      "suction_absolute_pressure",
+      "vapor_pressure",
+      "suction_velocity",
+      "npsh_required",
+      "npsh_margin"
+    ],
+    "scope": "지정 효율의 예비 선정; NPSH는 흡입 플랜지 정압 기준",
+    "equations": [
+      "H=deltaP/(rho*g)+deltaZ+loss/(rho*g)",
+      "P=rho*g*Q*H/efficiency"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

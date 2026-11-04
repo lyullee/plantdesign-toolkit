@@ -1,0 +1,11 @@
+{
+  "mode": "area",
+  "viscosity": 1,
+  "specific_cake_resistance": 2,
+  "solids_per_filtrate_volume": 1,
+  "filtrate_volume": 1,
+  "pressure_difference": 1,
+  "medium_resistance": 1,
+  "filtration_time": 2,
+  "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+}

@@ -1,0 +1,119 @@
+{
+  "values": {
+    "eligible_candidates": [
+      {
+        "id": "M1",
+        "name": "가상재질1",
+        "eligible": true,
+        "rejection_reasons": [],
+        "required_corrosion_allowance": 0.001,
+        "corrosion_rate": 3.168808781402895e-11,
+        "source_note": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+      }
+    ],
+    "evaluated_candidates": [
+      {
+        "id": "M1",
+        "name": "가상재질1",
+        "eligible": true,
+        "rejection_reasons": [],
+        "required_corrosion_allowance": 0.001,
+        "corrosion_rate": 3.168808781402895e-11,
+        "source_note": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+      },
+      {
+        "id": "M2",
+        "name": "가상재질2",
+        "eligible": false,
+        "rejection_reasons": [
+          "corrosion_allowance_insufficient"
+        ],
+        "required_corrosion_allowance": 0.003,
+        "corrosion_rate": 9.506426344208685e-11,
+        "source_note": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+      }
+    ]
+  },
+  "units": {
+    "eligible_candidates.corrosion_rate": "m/s",
+    "eligible_candidates.required_corrosion_allowance": "m",
+    "evaluated_candidates.corrosion_rate": "m/s",
+    "evaluated_candidates.required_corrosion_allowance": "m"
+  },
+  "normalized_inputs": {
+    "fluid_name": "F",
+    "temperature": 300.0,
+    "concentration": 0.5,
+    "design_life": 31557600.0,
+    "corrosion_allowance": 0.002,
+    "candidates": [
+      {
+        "corrosion_rate": {
+          "unit": "mm/year",
+          "value": 1
+        },
+        "fluid_name": "F",
+        "id": "M1",
+        "maximum_concentration": 1,
+        "maximum_temperature": 310,
+        "minimum_concentration": 0,
+        "minimum_temperature": 290,
+        "name": "가상재질1",
+        "source_note": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+      },
+      {
+        "corrosion_rate": {
+          "unit": "mm/year",
+          "value": 3
+        },
+        "fluid_name": "F",
+        "id": "M2",
+        "maximum_concentration": 1,
+        "maximum_temperature": 310,
+        "minimum_concentration": 0,
+        "minimum_temperature": 290,
+        "name": "가상재질2",
+        "source_note": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+      }
+    ]
+  },
+  "input_units": {
+    "temperature": "K",
+    "concentration": "1",
+    "design_life": "s",
+    "corrosion_allowance": "m"
+  },
+  "warnings": [],
+  "assumptions": [
+    "제공된 매질·온도·농도 범위에서만 비교; 외삽하지 않음",
+    "균일 부식률*수명 기준, 피팅·응력부식·오염·기계강도는 별도",
+    "후보 순위는 부식률 기준이며 최종 재질 승인은 별도"
+  ],
+  "checks": {
+    "eligible_material_available": true
+  },
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "materials.select",
+    "name": "재질·균일 부식 검토",
+    "module_ids": [
+      "S01"
+    ],
+    "required_inputs": [
+      "fluid_name",
+      "temperature",
+      "concentration",
+      "design_life",
+      "corrosion_allowance",
+      "candidates"
+    ],
+    "optional_inputs": [],
+    "scope": "제공된 매질·온도·농도·부식률 데이터 범위 내 선별",
+    "equations": [
+      "required_corrosion_allowance=corrosion_rate*design_life"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

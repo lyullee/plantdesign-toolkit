@@ -1,0 +1,147 @@
+{
+  "values": {
+    "outlet_concentration_mol_m3": 36.592153921440136,
+    "outlet_temperature": 300.1333205306311,
+    "conversion": 0.6340784607855986,
+    "residence_or_reaction_time": 10.0,
+    "reaction_heat_released": 6340.784607855986,
+    "external_heat_removed": 1007.9633826121507,
+    "sensible_heat": 5332.82122524497,
+    "energy_residual": -1.1350493878126144e-09,
+    "accepted_steps": 8,
+    "attempts": 8,
+    "maximum_scaled_step_error": 0.5966973941330205,
+    "profile": [
+      {
+        "time_s": 0,
+        "concentration_mol_m3": 100.0,
+        "temperature_K": 300.0
+      },
+      {
+        "time_s": 0.5,
+        "concentration_mol_m3": 95.1211867861718,
+        "temperature_K": 300.01094634261204
+      },
+      {
+        "time_s": 1.5,
+        "concentration_mol_m3": 86.05700370150929,
+        "temperature_K": 300.031101497603
+      },
+      {
+        "time_s": 3.1327142423463488,
+        "concentration_mol_m3": 73.0569180596058,
+        "temperature_K": 300.0595012557556
+      },
+      {
+        "time_s": 4.765008156611599,
+        "concentration_mol_m3": 62.005712184493,
+        "temperature_K": 300.08301930332556
+      },
+      {
+        "time_s": 6.393891726194802,
+        "concentration_mol_m3": 52.631941067872404,
+        "temperature_K": 300.1023436508098
+      },
+      {
+        "time_s": 8.019964706907436,
+        "concentration_mol_m3": 44.67934688788397,
+        "temperature_K": 300.1181150337612
+      },
+      {
+        "time_s": 9.6437536350289,
+        "concentration_mol_m3": 37.931207787613864,
+        "temperature_K": 300.13087527761814
+      },
+      {
+        "time_s": 10.0,
+        "concentration_mol_m3": 36.592153921440136,
+        "temperature_K": 300.1333205306311
+      }
+    ]
+  },
+  "units": {
+    "outlet_concentration_mol_m3": "mol/m3",
+    "outlet_temperature": "K",
+    "conversion": "1",
+    "residence_or_reaction_time": "s",
+    "reaction_heat_released": "W",
+    "external_heat_removed": "W",
+    "sensible_heat": "W",
+    "energy_residual": "W"
+  },
+  "normalized_inputs": {
+    "reactor_type": "PFR",
+    "inlet_concentration_mol_m3": 100.0,
+    "inlet_temperature": 300.0,
+    "reference_temperature": 300.0,
+    "reference_rate_constant_SI": 0.1,
+    "activation_energy_J_mol": 50000.0,
+    "reaction_order": 1.0,
+    "reaction_enthalpy_J_mol": -10000.0,
+    "volumetric_heat_capacity_J_m3_K": 4000000.0,
+    "volumetric_heat_transfer_W_m3_K": 1000.0,
+    "coolant_temperature": 290.0,
+    "kinetics_and_heat_transfer_source": "고도화 검증용 가정값. 실측 속도상수·열전달·시장 분포·상관 자료 아님.",
+    "minimum_valid_temperature": 280.0,
+    "maximum_valid_temperature": 360.0,
+    "relative_tolerance": 1e-07,
+    "maximum_steps": 20000,
+    "active_volume": 0.1,
+    "volume_flow": 0.01
+  },
+  "input_units": {
+    "inlet_temperature": "K",
+    "reference_temperature": "K",
+    "coolant_temperature": "K",
+    "minimum_valid_temperature": "K",
+    "maximum_valid_temperature": "K",
+    "active_volume": "m3",
+    "volume_flow": "m3/s"
+  },
+  "warnings": [],
+  "assumptions": [
+    "단일 비가역 power-law·Arrhenius·일정 밀도/부피 열용량; PFR 체류좌표 또는 정용적 배치",
+    "RK4 두 반간격/한 전체간격 오차 제어; 지정 유효 온도 범위·단계 한계에서 실패 시 결과 미반환",
+    "양의 제거열은 냉각, 음수는 외부 가열; 강성 다중반응·안전 폭주 인증은 별도"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "reactor.nonisothermal",
+    "name": "비등온 PFR·배치 반응·냉각 연성",
+    "module_ids": [
+      "E09",
+      "P02"
+    ],
+    "required_inputs": [
+      "reactor_type",
+      "inlet_concentration_mol_m3",
+      "inlet_temperature",
+      "reference_temperature",
+      "reference_rate_constant_SI",
+      "activation_energy_J_mol",
+      "reaction_order",
+      "reaction_enthalpy_J_mol",
+      "volumetric_heat_capacity_J_m3_K",
+      "volumetric_heat_transfer_W_m3_K",
+      "coolant_temperature",
+      "kinetics_and_heat_transfer_source",
+      "minimum_valid_temperature",
+      "maximum_valid_temperature",
+      "active_volume"
+    ],
+    "optional_inputs": [
+      "volume_flow",
+      "reaction_time",
+      "relative_tolerance",
+      "maximum_steps"
+    ],
+    "scope": "단일 power-law·Arrhenius·일정 밀도/CP·적응 RK4; 강성 다중반응 제외",
+    "equations": [
+      "dC/dt=-k(T) C^n; rhoCp*dT/dt=-deltaH*r-UAvol*(T-Tc)"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

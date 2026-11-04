@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "version": "0.11.0",
+  "import_path": "<workspace>\\output\\verification\\public_package_frozen\\venv\\Lib\\site-packages\\plantdesign",
+  "pure_calculations": 67,
+  "http_calculations": 67,
+  "http_readbacks": 67,
+  "integrated_steps": 14,
+  "reused_steps": 14,
+  "packaged_model_hashes": {
+    "DWSIM-license.txt": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
+    "integrated_process.dwxml": "e77507caa9a763a115827a98c489ed5b5dc173fe0c12a7ae12a5f17b8bb0ca6a",
+    "methanol_column.dwxml": "164dc9fed173f0de592f2497378c406d000595a7d0112ed1c2c321632a3ca684",
+    "README.txt": "689b51f2883cbfc6961bba99b9748466b5801e92e01457fed40f6524794f17e2",
+    "water_pump.dwxml": "ed4f7ae78106c03cfffb3281db1419c5e4aa593c6362e93e1a43f04622667538"
+  },
+  "frontend_absent": true,
+  "preset_topology_loaded": true,
+  "wheel": "<workspace>\\output\\verification\\public_package_frozen\\wheel\\plantdesign_toolkit-0.11.0-py3-none-any.whl",
+  "wheel_sha256": "8bc47b4f9f577c574711c43944dbdc5f055d4711d883b8e9ce51898eb5e0c47f",
+  "generated_at_utc": "2026-11-04T15:12:58.905810+00:00",
+  "model_hashes_match_source": true
+}

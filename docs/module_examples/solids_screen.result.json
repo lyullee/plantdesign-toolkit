@@ -1,0 +1,55 @@
+{
+  "values": {
+    "undersize_mass_flow": 48.0,
+    "oversize_mass_flow": 52.0,
+    "undersize_fines_fraction": 0.75,
+    "oversize_fines_fraction": 0.0769230769230769,
+    "mass_balance_residual": 0.0
+  },
+  "units": {
+    "undersize_mass_flow": "kg/s",
+    "oversize_mass_flow": "kg/s",
+    "undersize_fines_fraction": "mass_fraction",
+    "oversize_fines_fraction": "mass_fraction",
+    "mass_balance_residual": "kg/s"
+  },
+  "normalized_inputs": {
+    "feed_mass_flow": 100.0,
+    "feed_fines_fraction": 0.4,
+    "fines_recovery_to_undersize": 0.9,
+    "coarse_recovery_to_oversize": 0.8
+  },
+  "input_units": {
+    "feed_mass_flow": "kg/s",
+    "feed_fines_fraction": "1",
+    "fines_recovery_to_undersize": "1",
+    "coarse_recovery_to_oversize": "1"
+  },
+  "warnings": [],
+  "assumptions": [
+    "건식 성분군 2개: 미립/조립, 지정 회수율 기반"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "solids.screen",
+    "name": "분급 회수율·물질수지",
+    "module_ids": [
+      "E16"
+    ],
+    "required_inputs": [
+      "feed_mass_flow",
+      "feed_fines_fraction",
+      "fines_recovery_to_undersize",
+      "coarse_recovery_to_oversize"
+    ],
+    "optional_inputs": [],
+    "scope": "미립/조립 2성분군, 제공된 회수율",
+    "equations": [
+      "undersize=m*(fine*fine_recovery+(1-fine)*(1-coarse_recovery))"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

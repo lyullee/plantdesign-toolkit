@@ -1,0 +1,88 @@
+{
+  "values": {
+    "shaft_power": 600000.0,
+    "electric_power": 600000.0,
+    "outlet_temperature": 900.0,
+    "stage_pressure_ratio": 4.000000000000001,
+    "stages": [
+      {
+        "stage": 1,
+        "inlet_temperature": 300.0,
+        "outlet_temperature": 900.0,
+        "outlet_pressure": 400000.0,
+        "shaft_power": 600000.0
+      }
+    ]
+  },
+  "units": {
+    "shaft_power": "W",
+    "electric_power": "W",
+    "outlet_temperature": "K",
+    "stage_pressure_ratio": "1",
+    "stages.inlet_temperature": "K",
+    "stages.outlet_temperature": "K",
+    "stages.outlet_pressure": "Pa",
+    "stages.shaft_power": "W"
+  },
+  "normalized_inputs": {
+    "mass_flow": 1.0,
+    "inlet_temperature": 300.0,
+    "inlet_pressure": 100000.0,
+    "outlet_pressure": 400000.0,
+    "heat_capacity": 1000.0,
+    "heat_capacity_ratio": 2.0,
+    "isentropic_efficiency": 0.5,
+    "motor_efficiency": 1.0,
+    "stages": 1,
+    "perfect_intercooling": true
+  },
+  "input_units": {
+    "mass_flow": "kg/s",
+    "inlet_temperature": "K",
+    "inlet_pressure": "Pa",
+    "outlet_pressure": "Pa",
+    "heat_capacity": "J/(kg*K)",
+    "isentropic_efficiency": "1",
+    "motor_efficiency": "1"
+  },
+  "warnings": [],
+  "assumptions": [
+    "이상기체·일정 비열·비열비",
+    "동일 단별 압력비·효율; 단간 압력손실 없음",
+    "완전 중간냉각 선택 시 각 단 입구를 최초 온도로 복귀"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "gas.compressor",
+    "name": "이상기체 다단 압축기",
+    "module_ids": [
+      "E03"
+    ],
+    "required_inputs": [
+      "mass_flow",
+      "inlet_temperature",
+      "inlet_pressure",
+      "outlet_pressure",
+      "heat_capacity",
+      "heat_capacity_ratio",
+      "isentropic_efficiency"
+    ],
+    "optional_inputs": [
+      "motor_efficiency",
+      "stages",
+      "perfect_intercooling",
+      "maximum_outlet_temperature"
+    ],
+    "scope": "일정 cp·gamma, 동일 단별 압력비, 완전 중간냉각 선택",
+    "equations": [
+      "dT=T*((P2/P1)^((gamma-1)/gamma)-1)/eta",
+      "P=m*cp*dT"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": [
+      "https://www.grc.nasa.gov/www/k-12/airplane/compth.html"
+    ]
+  }
+}

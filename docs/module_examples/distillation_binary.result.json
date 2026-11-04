@@ -1,0 +1,104 @@
+{
+  "values": {
+    "minimum_stages": 4.000000000000001,
+    "minimum_reflux_ratio": 0.8000000000000007,
+    "theoretical_stages": 6,
+    "feed_stage": 3,
+    "distillate_molar_flow": 49.99999999999999,
+    "bottoms_molar_flow": 50.00000000000001,
+    "stage_profile": [
+      {
+        "stage": 1,
+        "liquid_light_fraction": 0.6666666666666667,
+        "vapor_light_fraction": 0.8
+      },
+      {
+        "stage": 2,
+        "liquid_light_fraction": 0.5384615384615384,
+        "vapor_light_fraction": 0.7
+      },
+      {
+        "stage": 3,
+        "liquid_light_fraction": 0.4325068870523417,
+        "vapor_light_fraction": 0.6038461538461539
+      },
+      {
+        "stage": 4,
+        "liquid_light_fraction": 0.32505931739368504,
+        "vapor_light_fraction": 0.49063360881542706
+      },
+      {
+        "stage": 5,
+        "liquid_light_fraction": 0.21678492510299033,
+        "vapor_light_fraction": 0.3563241467421062
+      },
+      {
+        "stage": 6,
+        "liquid_light_fraction": 0.12421518589928039,
+        "vapor_light_fraction": 0.22098115637873791
+      }
+    ],
+    "light_component_balance_residual": -1.7763568394002505e-15
+  },
+  "units": {
+    "minimum_stages": "1",
+    "minimum_reflux_ratio": "1",
+    "theoretical_stages": "1",
+    "feed_stage": "1",
+    "distillate_molar_flow": "mol/s",
+    "bottoms_molar_flow": "mol/s",
+    "light_component_balance_residual": "mol/s",
+    "stage_profile.stage": "1",
+    "stage_profile.liquid_light_fraction": "mole_fraction",
+    "stage_profile.vapor_light_fraction": "mole_fraction"
+  },
+  "normalized_inputs": {
+    "feed_molar_flow": 100.0,
+    "feed_light_fraction": 0.5,
+    "distillate_light_fraction": 0.8,
+    "bottoms_light_fraction": 0.2,
+    "relative_volatility": 2.0,
+    "reflux_ratio": 3.0,
+    "equilibrium_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+  },
+  "input_units": {
+    "feed_molar_flow": "mol/s",
+    "feed_light_fraction": "1",
+    "distillate_light_fraction": "1",
+    "bottoms_light_fraction": "1"
+  },
+  "warnings": [],
+  "assumptions": [
+    "2성분·일정 상대휘발도·포화액 공급(q=1)·일정 몰유량",
+    "Fenske 최소단수; McCabe-Thiele 평형/운전선 계단법",
+    "이론단수는 리보일러 포함·전응축기 제외, 마지막 부분단은 1단으로 올림",
+    "공비·비이상계·트레이 효율은 별도"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "distillation.binary",
+    "name": "이성분 증류 단수·환류비",
+    "module_ids": [
+      "E12"
+    ],
+    "required_inputs": [
+      "feed_molar_flow",
+      "feed_light_fraction",
+      "distillate_light_fraction",
+      "bottoms_light_fraction",
+      "relative_volatility",
+      "reflux_ratio",
+      "equilibrium_source"
+    ],
+    "optional_inputs": [],
+    "scope": "이상계·일정 상대휘발도·포화액 feed(q=1), McCabe-Thiele 단수",
+    "equations": [
+      "Fenske Nmin",
+      "McCabe-Thiele equilibrium and operating lines"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

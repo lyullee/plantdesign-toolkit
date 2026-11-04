@@ -1,0 +1,18 @@
+{
+  "status": "no_nonbibliographic_12_word_matches",
+  "word_window": 12,
+  "documents": [
+    {
+      "id": 1,
+      "pages": 1436,
+      "sha256": "aa2ed9ec224aec02cedbe41b4ad52fa5533c2e3a11edf4cc0195b0bbaf5ce706"
+    },
+    {
+      "id": 2,
+      "pages": 1006,
+      "sha256": "516bb32c73fabc39418acb960f124632a1b42c66415a2d1be0d8556d7dd00f6e"
+    }
+  ],
+  "matches": [],
+  "limits": "Normalized English word-window screen; excludes mandatory license text and bundled GPL model files; not a legal originality determination or image/table comparison."
+}

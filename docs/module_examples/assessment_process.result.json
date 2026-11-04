@@ -1,0 +1,843 @@
+{
+  "values": {
+    "purchase_cost": 237914.69508322052,
+    "initial_capital": 820805.6980371107,
+    "annual_operating_cost": 9843448.974594066,
+    "annual_revenue": 12338987.885463644,
+    "annual_operating_margin": 2495538.910869578,
+    "npv": 12631882.492630666,
+    "irr": 2.1859449758227623,
+    "payback_years": 0.45746427176555166,
+    "annual_CO2e": 5865845.168936302,
+    "CO2e_per_kg_product": 0.2866011016083966,
+    "annual_water_withdrawal": 34672.528854561366,
+    "annual_water_consumption": 17336.264427280683,
+    "annual_waste_mass": 19388934.597392883,
+    "annual_air_mass": 0.0,
+    "annual_product_mass": 20466931.69013433,
+    "operating_cost_per_kg_product": 0.4809440478730332,
+    "annual_cost_breakdown": {
+      "feed": 7971167.232,
+      "steam": 935870.3296140764,
+      "electricity": 5231.158335553369,
+      "hot_water": 38864.3328,
+      "makeup_water": 34672.528854561366,
+      "waste_treatment": 581668.0379217864,
+      "fixed": 100000.0,
+      "carbon": 175975.35506808906
+    },
+    "equipment_costs": [
+      {
+        "tag": "P-101",
+        "capacity_metric": "shaft_power",
+        "purchase_cost": 2903.5869926040723,
+        "quote_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+      },
+      {
+        "tag": "E-101",
+        "capacity_metric": "engine_area",
+        "purchase_cost": 15000.000000000004,
+        "quote_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+      },
+      {
+        "tag": "T-101",
+        "capacity_metric": "feed_mass",
+        "purchase_cost": 200000.00000000006,
+        "quote_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+      },
+      {
+        "tag": "S-101",
+        "capacity_metric": "distillate_mass",
+        "purchase_cost": 20011.108090616377,
+        "quote_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+      }
+    ],
+    "environmental_inventory": {
+      "annual_disposition_kg": {
+        "product": 20466931.69013433,
+        "air": 0.0,
+        "wastewater": 19388934.597392883,
+        "solid": 0.0,
+        "recycle": 0.0
+      },
+      "annual_pollutants_kg": {
+        "air/methanol": 0.0,
+        "wastewater/methanol": 738187.3682913425,
+        "solid/methanol": 0.0
+      },
+      "annual_scope_CO2e_kg": {
+        "scope1": 0.0,
+        "scope2": 5865845.168936302,
+        "scope3": 0.0
+      },
+      "annual_CO2e": 5865845.168936302,
+      "annual_water_withdrawal": 34672.528854561366,
+      "annual_water_consumption": 17336.264427280683,
+      "CO2e_per_kg_product": 0.2866011016083966,
+      "streams": [
+        {
+          "tag": "GAS",
+          "annual_mass_kg": 588288.713830466,
+          "disposition": {
+            "product": 1.0,
+            "air": 0.0,
+            "wastewater": 0.0,
+            "solid": 0.0,
+            "recycle": 0.0
+          }
+        },
+        {
+          "tag": "LIQUID",
+          "annual_mass_kg": 19878642.976303864,
+          "disposition": {
+            "product": 1.0,
+            "air": 0.0,
+            "wastewater": 0.0,
+            "solid": 0.0,
+            "recycle": 0.0
+          }
+        },
+        {
+          "tag": "BOTTOMS",
+          "annual_mass_kg": 19388934.597392883,
+          "disposition": {
+            "product": 0.0,
+            "air": 0.0,
+            "wastewater": 1.0,
+            "solid": 0.0,
+            "recycle": 0.0
+          }
+        }
+      ],
+      "emission_activities": [
+        {
+          "name": "electricity",
+          "scope": "scope2",
+          "quantity": 43592.98612961141,
+          "activity_unit": "kWh",
+          "factor": 0.4,
+          "kg_CO2e": 17437.194451844563,
+          "source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+        },
+        {
+          "name": "steam",
+          "scope": "scope2",
+          "quantity": 37434813.184563056,
+          "activity_unit": "kg",
+          "factor": 0.15,
+          "kg_CO2e": 5615221.977684458,
+          "source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+        },
+        {
+          "name": "hot_water",
+          "scope": "scope2",
+          "quantity": 3886.4332799999997,
+          "activity_unit": "GJ",
+          "factor": 60.0,
+          "kg_CO2e": 233185.9968,
+          "source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+        }
+      ],
+      "boundary": "공정 출구 처분과 구매 전력·스팀·온수 및 명시한 추가 활동; 공급망 전체 LCA 별도",
+      "inventory_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+    },
+    "cash_flow_schedule": [
+      {
+        "year": 1,
+        "revenue": 12338987.885463644,
+        "operating_cost": 9843448.974594066,
+        "depreciation": 82080.56980371107,
+        "book_value": 738725.1282333997,
+        "loan_interest": 0.0,
+        "loan_repayment": 0.0,
+        "loan_balance": 0,
+        "project_tax": 482691.6682131734,
+        "equity_tax": 482691.6682131734,
+        "terminal_recovery": 0,
+        "project_cash_flow": 2012847.2426564046,
+        "equity_cash_flow": 2012847.2426564046
+      },
+      {
+        "year": 2,
+        "revenue": 12338987.885463644,
+        "operating_cost": 9843448.974594066,
+        "depreciation": 82080.56980371107,
+        "book_value": 656644.5584296887,
+        "loan_interest": 0.0,
+        "loan_repayment": 0,
+        "loan_balance": 0,
+        "project_tax": 482691.6682131734,
+        "equity_tax": 482691.6682131734,
+        "terminal_recovery": 0,
+        "project_cash_flow": 2012847.2426564046,
+        "equity_cash_flow": 2012847.2426564046
+      },
+      {
+        "year": 3,
+        "revenue": 12338987.885463644,
+        "operating_cost": 9843448.974594066,
+        "depreciation": 82080.56980371107,
+        "book_value": 574563.9886259777,
+        "loan_interest": 0.0,
+        "loan_repayment": 0,
+        "loan_balance": 0,
+        "project_tax": 482691.6682131734,
+        "equity_tax": 482691.6682131734,
+        "terminal_recovery": 0,
+        "project_cash_flow": 2012847.2426564046,
+        "equity_cash_flow": 2012847.2426564046
+      },
+      {
+        "year": 4,
+        "revenue": 12338987.885463644,
+        "operating_cost": 9843448.974594066,
+        "depreciation": 82080.56980371107,
+        "book_value": 492483.41882226657,
+        "loan_interest": 0.0,
+        "loan_repayment": 0,
+        "loan_balance": 0,
+        "project_tax": 482691.6682131734,
+        "equity_tax": 482691.6682131734,
+        "terminal_recovery": 0,
+        "project_cash_flow": 2012847.2426564046,
+        "equity_cash_flow": 2012847.2426564046
+      },
+      {
+        "year": 5,
+        "revenue": 12338987.885463644,
+        "operating_cost": 9843448.974594066,
+        "depreciation": 82080.56980371107,
+        "book_value": 410402.8490185555,
+        "loan_interest": 0.0,
+        "loan_repayment": 0,
+        "loan_balance": 0,
+        "project_tax": 482691.6682131734,
+        "equity_tax": 482691.6682131734,
+        "terminal_recovery": 0,
+        "project_cash_flow": 2012847.2426564046,
+        "equity_cash_flow": 2012847.2426564046
+      },
+      {
+        "year": 6,
+        "revenue": 12338987.885463644,
+        "operating_cost": 9843448.974594066,
+        "depreciation": 82080.56980371107,
+        "book_value": 328322.2792148444,
+        "loan_interest": 0.0,
+        "loan_repayment": 0,
+        "loan_balance": 0,
+        "project_tax": 482691.6682131734,
+        "equity_tax": 482691.6682131734,
+        "terminal_recovery": 0,
+        "project_cash_flow": 2012847.2426564046,
+        "equity_cash_flow": 2012847.2426564046
+      },
+      {
+        "year": 7,
+        "revenue": 12338987.885463644,
+        "operating_cost": 9843448.974594066,
+        "depreciation": 82080.56980371107,
+        "book_value": 246241.7094111333,
+        "loan_interest": 0.0,
+        "loan_repayment": 0,
+        "loan_balance": 0,
+        "project_tax": 482691.6682131734,
+        "equity_tax": 482691.6682131734,
+        "terminal_recovery": 0,
+        "project_cash_flow": 2012847.2426564046,
+        "equity_cash_flow": 2012847.2426564046
+      },
+      {
+        "year": 8,
+        "revenue": 12338987.885463644,
+        "operating_cost": 9843448.974594066,
+        "depreciation": 82080.56980371107,
+        "book_value": 164161.13960742223,
+        "loan_interest": 0.0,
+        "loan_repayment": 0,
+        "loan_balance": 0,
+        "project_tax": 482691.6682131734,
+        "equity_tax": 482691.6682131734,
+        "terminal_recovery": 0,
+        "project_cash_flow": 2012847.2426564046,
+        "equity_cash_flow": 2012847.2426564046
+      },
+      {
+        "year": 9,
+        "revenue": 12338987.885463644,
+        "operating_cost": 9843448.974594066,
+        "depreciation": 82080.56980371107,
+        "book_value": 82080.56980371116,
+        "loan_interest": 0.0,
+        "loan_repayment": 0,
+        "loan_balance": 0,
+        "project_tax": 482691.6682131734,
+        "equity_tax": 482691.6682131734,
+        "terminal_recovery": 0,
+        "project_cash_flow": 2012847.2426564046,
+        "equity_cash_flow": 2012847.2426564046
+      },
+      {
+        "year": 10,
+        "revenue": 12338987.885463644,
+        "operating_cost": 9843448.974594066,
+        "depreciation": 82080.56980371107,
+        "book_value": 8.731149137020111e-11,
+        "loan_interest": 0.0,
+        "loan_repayment": 0,
+        "loan_balance": 0,
+        "project_tax": 482691.6682131734,
+        "equity_tax": 482691.6682131734,
+        "terminal_recovery": 100000.0,
+        "project_cash_flow": 2112847.2426564046,
+        "equity_cash_flow": 2112847.2426564046
+      }
+    ],
+    "project_cash_flows": [
+      -920805.6980371107,
+      2012847.2426564046,
+      2012847.2426564046,
+      2012847.2426564046,
+      2012847.2426564046,
+      2012847.2426564046,
+      2012847.2426564046,
+      2012847.2426564046,
+      2012847.2426564046,
+      2012847.2426564046,
+      2112847.2426564046
+    ],
+    "basis_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+    "process_source": "가정 예제; 계약 fixture 기반 공정량, 현장 데이터 아님",
+    "basis_date": "2026-11-04"
+  },
+  "units": {
+    "purchase_cost": "USD",
+    "initial_capital": "USD",
+    "npv": "USD",
+    "annual_operating_cost": "USD/year",
+    "annual_revenue": "USD/year",
+    "annual_operating_margin": "USD/year",
+    "irr": "1",
+    "payback_years": "year",
+    "annual_CO2e": "kg CO2e/year",
+    "CO2e_per_kg_product": "kg CO2e/kg",
+    "annual_water_withdrawal": "m3/year",
+    "annual_water_consumption": "m3/year",
+    "annual_waste_mass": "kg/year",
+    "annual_air_mass": "kg/year",
+    "annual_product_mass": "kg/year",
+    "operating_cost_per_kg_product": "USD/kg"
+  },
+  "normalized_inputs": {
+    "process_metrics": {
+      "feed_mass": {
+        "value": 1.3838832,
+        "unit": "kg/s"
+      },
+      "feed_temperature": {
+        "value": 293.15,
+        "unit": "K"
+      },
+      "feed_pressure": {
+        "value": 101325.0,
+        "unit": "Pa"
+      },
+      "feed_enthalpy": {
+        "value": -1829.7033412351411,
+        "unit": "kJ/kg"
+      },
+      "feed_methanol_mass_fraction": {
+        "value": 0.5001196632779414,
+        "unit": "1"
+      },
+      "feed_water_mass_fraction": {
+        "value": 0.4998803367220586,
+        "unit": "1"
+      },
+      "pumped_mass": {
+        "value": 1.3838832,
+        "unit": "kg/s"
+      },
+      "pumped_temperature": {
+        "value": 293.1699670003287,
+        "unit": "K"
+      },
+      "pumped_pressure": {
+        "value": 301325.0,
+        "unit": "Pa"
+      },
+      "pumped_enthalpy": {
+        "value": -1829.4112559390717,
+        "unit": "kJ/kg"
+      },
+      "pumped_methanol_mass_fraction": {
+        "value": 0.5001196632779414,
+        "unit": "1"
+      },
+      "pumped_water_mass_fraction": {
+        "value": 0.4998803367220586,
+        "unit": "1"
+      },
+      "heated_mass": {
+        "value": 1.3838832,
+        "unit": "kg/s"
+      },
+      "heated_temperature": {
+        "value": 319.42640660747713,
+        "unit": "K"
+      },
+      "heated_pressure": {
+        "value": 281325.0,
+        "unit": "Pa"
+      },
+      "heated_enthalpy": {
+        "value": -1731.8989766316238,
+        "unit": "kJ/kg"
+      },
+      "heated_methanol_mass_fraction": {
+        "value": 0.5001196632779414,
+        "unit": "1"
+      },
+      "heated_water_mass_fraction": {
+        "value": 0.4998803367220586,
+        "unit": "1"
+      },
+      "column_feed_mass": {
+        "value": 1.3838832,
+        "unit": "kg/s"
+      },
+      "column_feed_temperature": {
+        "value": 319.4795128904956,
+        "unit": "K"
+      },
+      "column_feed_pressure": {
+        "value": 101325.0,
+        "unit": "Pa"
+      },
+      "column_feed_enthalpy": {
+        "value": -1731.8989394475432,
+        "unit": "kJ/kg"
+      },
+      "column_feed_methanol_mass_fraction": {
+        "value": 0.5001196632779414,
+        "unit": "1"
+      },
+      "column_feed_water_mass_fraction": {
+        "value": 0.4998803367220586,
+        "unit": "1"
+      },
+      "distillate_mass": {
+        "value": 0.7106573503632283,
+        "unit": "kg/s"
+      },
+      "distillate_temperature": {
+        "value": 339.8738838298527,
+        "unit": "K"
+      },
+      "distillate_pressure": {
+        "value": 101325.0,
+        "unit": "Pa"
+      },
+      "distillate_enthalpy": {
+        "value": -1117.2827787155925,
+        "unit": "kJ/kg"
+      },
+      "distillate_methanol_mass_fraction": {
+        "value": 0.9378332377048909,
+        "unit": "1"
+      },
+      "distillate_water_mass_fraction": {
+        "value": 0.06216676229510909,
+        "unit": "1"
+      },
+      "flash_feed_mass": {
+        "value": 0.7106573503632283,
+        "unit": "kg/s"
+      },
+      "flash_feed_temperature": {
+        "value": 330.710626368568,
+        "unit": "K"
+      },
+      "flash_feed_pressure": {
+        "value": 70000.0,
+        "unit": "Pa"
+      },
+      "flash_feed_enthalpy": {
+        "value": -1117.2827785628429,
+        "unit": "kJ/kg"
+      },
+      "flash_feed_methanol_mass_fraction": {
+        "value": 0.9378332377048909,
+        "unit": "1"
+      },
+      "flash_feed_water_mass_fraction": {
+        "value": 0.06216676229510909,
+        "unit": "1"
+      },
+      "gas_mass": {
+        "value": 0.020426691452446737,
+        "unit": "kg/s"
+      },
+      "gas_temperature": {
+        "value": 330.710626368568,
+        "unit": "K"
+      },
+      "gas_pressure": {
+        "value": 70000.0,
+        "unit": "Pa"
+      },
+      "gas_enthalpy": {
+        "value": 46.671510831617,
+        "unit": "kJ/kg"
+      },
+      "gas_methanol_mass_fraction": {
+        "value": 0.9843964489437684,
+        "unit": "1"
+      },
+      "gas_water_mass_fraction": {
+        "value": 0.01560355105623159,
+        "unit": "1"
+      },
+      "liquid_mass": {
+        "value": 0.6902306588994397,
+        "unit": "kg/s"
+      },
+      "liquid_temperature": {
+        "value": 330.710626368568,
+        "unit": "K"
+      },
+      "liquid_pressure": {
+        "value": 70000.0,
+        "unit": "Pa"
+      },
+      "liquid_enthalpy": {
+        "value": -1151.7288507963228,
+        "unit": "kJ/kg"
+      },
+      "liquid_methanol_mass_fraction": {
+        "value": 0.9364552456495976,
+        "unit": "1"
+      },
+      "liquid_water_mass_fraction": {
+        "value": 0.06354475435040237,
+        "unit": "1"
+      },
+      "bottoms_mass": {
+        "value": 0.6732268957428085,
+        "unit": "kg/s"
+      },
+      "bottoms_temperature": {
+        "value": 371.65525532191174,
+        "unit": "K"
+      },
+      "bottoms_pressure": {
+        "value": 101325.0,
+        "unit": "Pa"
+      },
+      "bottoms_enthalpy": {
+        "value": -2081.499268318897,
+        "unit": "kJ/kg"
+      },
+      "bottoms_methanol_mass_fraction": {
+        "value": 0.03807261118878612,
+        "unit": "1"
+      },
+      "bottoms_water_mass_fraction": {
+        "value": 0.9619273888112139,
+        "unit": "1"
+      },
+      "hot_in_mass": {
+        "value": 2.0,
+        "unit": "kg/s"
+      },
+      "hot_in_temperature": {
+        "value": 368.15,
+        "unit": "K"
+      },
+      "hot_in_pressure": {
+        "value": 300000.0,
+        "unit": "Pa"
+      },
+      "hot_in_enthalpy": {
+        "value": -2142.823991983974,
+        "unit": "kJ/kg"
+      },
+      "hot_out_mass": {
+        "value": 2.0,
+        "unit": "kg/s"
+      },
+      "hot_out_temperature": {
+        "value": 352.7677340571156,
+        "unit": "K"
+      },
+      "hot_out_pressure": {
+        "value": 290000.0,
+        "unit": "Pa"
+      },
+      "hot_out_enthalpy": {
+        "value": -2210.296802705594,
+        "unit": "kJ/kg"
+      },
+      "shaft_power": {
+        "value": 0.4042109395812837,
+        "unit": "kW"
+      },
+      "heat_duty": {
+        "value": 134.9456214428584,
+        "unit": "kW"
+      },
+      "engine_area": {
+        "value": 5.0,
+        "unit": "m2"
+      },
+      "reboiler_raw": {
+        "value": -2729.6217947077225,
+        "unit": "kW"
+      },
+      "condenser_raw": {
+        "value": 2528.205228978433,
+        "unit": "kW"
+      },
+      "stage_count": {
+        "value": 8.0,
+        "unit": "1"
+      },
+      "methanol_purity": {
+        "value": 0.8945334882210616,
+        "unit": "1"
+      },
+      "gas_methanol_purity": {
+        "value": 0.9725802062188924,
+        "unit": "1"
+      },
+      "liquid_methanol_purity": {
+        "value": 0.8923059262391173,
+        "unit": "1"
+      },
+      "reboiler_duty": {
+        "value": 2729.6217947077225,
+        "unit": "kW"
+      },
+      "condenser_duty": {
+        "value": 2528.205228978433,
+        "unit": "kW"
+      },
+      "electric_power": {
+        "value": 0.4491232662014263,
+        "unit": "kW"
+      },
+      "hot_water_duty": {
+        "value": 134945.6,
+        "unit": "W"
+      }
+    },
+    "basis": {
+      "currency": "USD",
+      "annual_operating_hours": 8000,
+      "project_years": 10,
+      "discount_rate": 0.08,
+      "tax_rate": 0.2,
+      "cost_and_factor_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님.",
+      "basis_date": "2026-11-04",
+      "steam_specific_energy": {
+        "value": 2100,
+        "unit": "kJ/kg"
+      },
+      "cooling_water_heat_capacity": 4200,
+      "cooling_water_temperature_rise": 10,
+      "auxiliary_electric_power": {
+        "value": 5,
+        "unit": "kW"
+      },
+      "cooling_water_makeup_fraction": 0.02,
+      "water_density": 1000,
+      "water_consumption_fraction": 0.5,
+      "steam_price_per_kg": {
+        "value": 0.025,
+        "unit": "USD/kg"
+      },
+      "electricity_price_per_kWh": {
+        "value": 0.12,
+        "unit": "USD/kWh"
+      },
+      "hot_water_price_per_GJ": {
+        "value": 10,
+        "unit": "USD/GJ"
+      },
+      "makeup_water_price_per_m3": {
+        "value": 1,
+        "unit": "USD/m3"
+      },
+      "feed_price_per_kg": {
+        "value": 0.2,
+        "unit": "USD/kg"
+      },
+      "waste_treatment_price_per_kg": {
+        "value": 0.03,
+        "unit": "USD/kg"
+      },
+      "annual_fixed_operating_cost": {
+        "value": 100000,
+        "unit": "USD/year"
+      },
+      "working_capital": 100000,
+      "installed_cost_factor": 3,
+      "contingency_fraction": 0.15,
+      "carbon_price_per_tonne": {
+        "value": 30,
+        "unit": "USD/tCO2e"
+      },
+      "equipment_costs": [
+        {
+          "tag": "P-101",
+          "capacity_metric": "shaft_power",
+          "capacity_dimension": "power",
+          "reference_capacity": {
+            "value": 1000,
+            "unit": "W"
+          },
+          "reference_cost": 5000,
+          "scaling_exponent": 0.6,
+          "quote_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+        },
+        {
+          "tag": "E-101",
+          "capacity_metric": "engine_area",
+          "capacity_dimension": "area",
+          "reference_capacity": {
+            "value": 5,
+            "unit": "m2"
+          },
+          "reference_cost": 15000,
+          "scaling_exponent": 0.6,
+          "quote_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+        },
+        {
+          "tag": "T-101",
+          "capacity_metric": "feed_mass",
+          "capacity_dimension": "mass_flow",
+          "reference_capacity": {
+            "value": 1.3838832,
+            "unit": "kg/s"
+          },
+          "reference_cost": 200000,
+          "scaling_exponent": 0.6,
+          "quote_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+        },
+        {
+          "tag": "S-101",
+          "capacity_metric": "distillate_mass",
+          "capacity_dimension": "mass_flow",
+          "reference_capacity": {
+            "value": 0.71,
+            "unit": "kg/s"
+          },
+          "reference_cost": 20000,
+          "scaling_exponent": 0.6,
+          "quote_source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+        }
+      ],
+      "stream_disposition": {
+        "GAS": {
+          "product": 1,
+          "air": 0,
+          "wastewater": 0,
+          "solid": 0,
+          "recycle": 0
+        },
+        "LIQUID": {
+          "product": 1,
+          "air": 0,
+          "wastewater": 0,
+          "solid": 0,
+          "recycle": 0
+        },
+        "BOTTOMS": {
+          "product": 0,
+          "air": 0,
+          "wastewater": 1,
+          "solid": 0,
+          "recycle": 0
+        }
+      },
+      "product_price_per_kg": {
+        "GAS": {
+          "value": 0.7,
+          "unit": "USD/kg"
+        },
+        "LIQUID": {
+          "value": 0.6,
+          "unit": "USD/kg"
+        },
+        "BOTTOMS": {
+          "value": 0,
+          "unit": "USD/kg"
+        }
+      },
+      "minimum_methanol_mass_fraction": {
+        "GAS": 0,
+        "LIQUID": 0,
+        "BOTTOMS": 0
+      },
+      "emission_factors": {
+        "electricity": {
+          "value": 0.4,
+          "unit": "kgCO2e/kWh",
+          "source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+        },
+        "steam": {
+          "value": 0.15,
+          "unit": "kgCO2e/kg",
+          "source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+        },
+        "hot_water": {
+          "value": 60,
+          "unit": "kgCO2e/GJ",
+          "source": "사용자 검토용 가정 예제. 실제 견적·배출계수·현장 성능 데이터 아님."
+        }
+      },
+      "additional_emission_activities": []
+    },
+    "process_source": "가정 예제; 계약 fixture 기반 공정량, 현장 데이터 아님"
+  },
+  "input_units": {},
+  "warnings": [],
+  "assumptions": [
+    "공급원별 비용/배출계수·설비 견적·설치계수는 사용자 입력; 현재 시장 가격 자동 조회 없음",
+    "계산된 스팀·온수 공급 열과 펌프 및 지정 보조 전력 포함; 장치 견적 목록의 범위는 입력 책임",
+    "냉각수 순환량×지정 보충률로 취수 산정; 배관/밸브 등 투자비는 설치계수 또는 견적에 포함해야 함",
+    "처분/판매 비율과 순도 기준 명시; 회수 제품의 재순환 공정은 자동 재수렴하지 않음",
+    "구매 에너지는 scope2로 분류; 현장 보일러는 추가 활동 및 경계 변경이 필요",
+    "가정 시나리오 경제성·환경성 평가이며 투자 수익·배출 허가·실제 성능 인증 아님"
+  ],
+  "checks": {
+    "product_quality_met": true
+  },
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "assessment.process",
+    "name": "공정 연계 경제성·환경성 종합 평가",
+    "module_ids": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "S05",
+      "P07"
+    ],
+    "required_inputs": [
+      "process_metrics",
+      "basis",
+      "process_source"
+    ],
+    "optional_inputs": [],
+    "scope": "명시 견적·단가·처분·배출계수·경계; 가정 예비 평가",
+    "equations": [
+      "process -> utilities -> CAPEX/OPEX/revenue -> NPV/IRR + inventory"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "base_inputs": {
+    "currency": "USD",
+    "project_years": 1,
+    "initial_capital": 100,
+    "annual_revenue": 110,
+    "annual_operating_cost": 0,
+    "discount_rate": 0.1
+  },
+  "variations": [
+    {
+      "name": "revenue",
+      "field": "annual_revenue",
+      "values": [
+        100,
+        120
+      ]
+    }
+  ]
+}

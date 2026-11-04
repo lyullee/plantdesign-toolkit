@@ -1,0 +1,491 @@
+{
+  "name": "2차 16개 모듈군·23개 신규 계산 연결",
+  "steps": [
+    {
+      "id": "phase_flash",
+      "method": "phase.flash",
+      "inputs": {
+        "feed_molar_flow": 100,
+        "temperature": 300,
+        "pressure": 100000,
+        "composition": {
+          "A": 0.5,
+          "B": 0.5
+        },
+        "k_values": {
+          "A": 2,
+          "B": 0.5
+        },
+        "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+      }
+    },
+    {
+      "id": "batch_capacity",
+      "method": "batch.capacity",
+      "inputs": {
+        "batch_product_mass": 10,
+        "annual_operating_hours": 10,
+        "parallel_vessels": 2,
+        "steps": [
+          {
+            "name": "fill",
+            "duration": {
+              "value": 0.25,
+              "unit": "h"
+            }
+          },
+          {
+            "name": "process",
+            "duration": {
+              "value": 0.75,
+              "unit": "h"
+            }
+          }
+        ],
+        "target_annual_mass": 200
+      }
+    },
+    {
+      "id": "gas_compressor",
+      "method": "gas.compressor",
+      "inputs": {
+        "mass_flow": 1,
+        "inlet_temperature": 300,
+        "inlet_pressure": 100000,
+        "outlet_pressure": 400000,
+        "heat_capacity": 1000,
+        "heat_capacity_ratio": 2,
+        "isentropic_efficiency": 0.5
+      }
+    },
+    {
+      "id": "gas_blower",
+      "method": "gas.blower",
+      "inputs": {
+        "volume_flow": 1,
+        "inlet_pressure": 100000,
+        "pressure_rise": 10000,
+        "efficiency": 0.5
+      }
+    },
+    {
+      "id": "valve_liquid",
+      "method": "valve.liquid",
+      "inputs": {
+        "volume_flow": {
+          "value": 1,
+          "unit": "m3/h"
+        },
+        "density": 1000,
+        "inlet_pressure": 300000,
+        "outlet_pressure": 200000,
+        "vapor_pressure": 1000,
+        "critical_pressure": 10000000,
+        "liquid_recovery_factor": 1
+      }
+    },
+    {
+      "id": "thermal_phase_change",
+      "method": "thermal.phase_change",
+      "inputs": {
+        "mode": "condenser",
+        "latent_heat": 1000,
+        "saturation_temperature": 400,
+        "utility_inlet_temperature": 300,
+        "utility_outlet_temperature": 350,
+        "overall_coefficient": 100,
+        "molar_flow": {
+          "$ref": "phase_flash#/values/vapor_molar_flow"
+        },
+        "molecular_weight": 0.02
+      }
+    },
+    {
+      "id": "mixing_power",
+      "method": "mixing.power",
+      "inputs": {
+        "density": 1000,
+        "viscosity": 0.001,
+        "rotation_frequency": 2,
+        "impeller_diameter": 1,
+        "tank_diameter": 2,
+        "regime": "turbulent",
+        "power_number": 5,
+        "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+      }
+    },
+    {
+      "id": "distillation_binary",
+      "method": "distillation.binary",
+      "inputs": {
+        "feed_molar_flow": 100,
+        "feed_light_fraction": 0.5,
+        "distillate_light_fraction": 0.8,
+        "bottoms_light_fraction": 0.2,
+        "relative_volatility": 2,
+        "reflux_ratio": 3,
+        "equilibrium_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+      }
+    },
+    {
+      "id": "column_hydraulics",
+      "method": "column.hydraulics",
+      "inputs": {
+        "kind": "packed",
+        "gas_volume_flow": 1,
+        "gas_density": 1,
+        "liquid_density": 101,
+        "capacity_factor": 0.1,
+        "fraction_of_flooding": 0.5,
+        "packed_height": {
+          "$ref": "separation_packed_height#/values/packed_height"
+        },
+        "pressure_drop_per_height": 100,
+        "additional_height": 1,
+        "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+      }
+    },
+    {
+      "id": "separation_stages",
+      "method": "separation.stages",
+      "inputs": {
+        "mode": "absorption",
+        "feed_carrier_flow": 1,
+        "solvent_carrier_flow": 2,
+        "equilibrium_slope": 1,
+        "equilibrium_stages": 2,
+        "inlet_solute_fraction": 0.09,
+        "equilibrium_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+      }
+    },
+    {
+      "id": "separation_packed_height",
+      "method": "separation.packed_height",
+      "inputs": {
+        "inlet_solute_fraction": 0.1,
+        "outlet_solute_fraction": 0.05,
+        "htu": 2,
+        "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+      }
+    },
+    {
+      "id": "solids_handling",
+      "method": "solids.handling",
+      "inputs": {
+        "mass_flow": 1,
+        "bulk_density": 100,
+        "storage_time": 10,
+        "working_fraction": 0.5,
+        "belt_speed": 2,
+        "belt_loading_area": 0.01,
+        "conveyor_length": 10,
+        "effective_resistance": 0.1,
+        "drive_efficiency": 0.5,
+        "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+      }
+    },
+    {
+      "id": "solids_screen",
+      "method": "solids.screen",
+      "inputs": {
+        "feed_mass_flow": 100,
+        "feed_fines_fraction": 0.4,
+        "fines_recovery_to_undersize": 0.9,
+        "coarse_recovery_to_oversize": 0.8
+      }
+    },
+    {
+      "id": "solids_grind",
+      "method": "solids.grind",
+      "inputs": {
+        "mass_flow": 1,
+        "feed_p80": {
+          "value": 100,
+          "unit": "um"
+        },
+        "product_p80": {
+          "value": 25,
+          "unit": "um"
+        },
+        "bond_work_index": {
+          "value": 10,
+          "unit": "kWh/t"
+        },
+        "drive_efficiency": 0.9,
+        "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+      }
+    },
+    {
+      "id": "solids_settling",
+      "method": "solids.settling",
+      "inputs": {
+        "particle_diameter": 0.00001,
+        "particle_density": 2000,
+        "fluid_density": 1000,
+        "viscosity": 0.001,
+        "volume_flow": 0.0001
+      }
+    },
+    {
+      "id": "solids_centrifuge",
+      "method": "solids.centrifuge",
+      "inputs": {
+        "particle_diameter": 0.00001,
+        "particle_density": 2000,
+        "fluid_density": 1000,
+        "viscosity": 0.001,
+        "volume_flow": 0.001,
+        "equivalent_sigma_area": 100,
+        "sigma_efficiency": 0.5,
+        "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+      }
+    },
+    {
+      "id": "solids_filter",
+      "method": "solids.filter",
+      "inputs": {
+        "mode": "area",
+        "viscosity": 1,
+        "specific_cake_resistance": 2,
+        "solids_per_filtrate_volume": 1,
+        "filtrate_volume": 1,
+        "pressure_difference": 1,
+        "medium_resistance": 1,
+        "filtration_time": 2,
+        "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+      }
+    },
+    {
+      "id": "solids_cyclone",
+      "method": "solids.cyclone",
+      "inputs": {
+        "gas_volume_flow": 0.1,
+        "inlet_width": 0.1,
+        "inlet_height": 0.1,
+        "gas_viscosity": 0.00001,
+        "gas_density": 1,
+        "particle_density": 1001,
+        "effective_turns": 1,
+        "pressure_loss_coefficient": 2,
+        "particle_diameter": 0.00001196826841204298,
+        "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+      }
+    },
+    {
+      "id": "solids_dryer",
+      "method": "solids.dryer",
+      "inputs": {
+        "wet_feed_mass_flow": 10,
+        "inlet_moisture_fraction": 0.5,
+        "outlet_moisture_fraction": 0,
+        "latent_heat": 1000,
+        "inlet_humidity_ratio": 0.01,
+        "outlet_humidity_ratio": 0.11,
+        "drying_flux": 0.5,
+        "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+      }
+    },
+    {
+      "id": "economics_project",
+      "method": "economics.project",
+      "inputs": {
+        "currency": "USD",
+        "project_years": 5,
+        "initial_capital": {
+          "$ref": "capital#/values/fixed_capital"
+        },
+        "working_capital": {
+          "$ref": "capital#/values/working_capital"
+        },
+        "annual_revenue": 1000000,
+        "annual_operating_cost": {
+          "$ref": "operating#/values/annual_operating_cost"
+        },
+        "discount_rate": 0.1,
+        "tax_rate": 0.2
+      }
+    },
+    {
+      "id": "economics_sensitivity",
+      "method": "economics.sensitivity",
+      "inputs": {
+        "base_inputs": {
+          "currency": "USD",
+          "project_years": 5,
+          "initial_capital": {
+            "$ref": "capital#/values/fixed_capital"
+          },
+          "working_capital": {
+            "$ref": "capital#/values/working_capital"
+          },
+          "annual_revenue": 1000000,
+          "annual_operating_cost": {
+            "$ref": "operating#/values/annual_operating_cost"
+          },
+          "discount_rate": 0.1,
+          "tax_rate": 0.2
+        },
+        "variations": [
+          {
+            "name": "매출",
+            "field": "annual_revenue",
+            "values": [
+              800000,
+              1200000
+            ]
+          }
+        ]
+      },
+      "depends_on": [
+        "economics_project"
+      ]
+    },
+    {
+      "id": "materials_select",
+      "method": "materials.select",
+      "inputs": {
+        "fluid_name": "F",
+        "temperature": 300,
+        "concentration": 0.5,
+        "design_life": {
+          "value": 1,
+          "unit": "year"
+        },
+        "corrosion_allowance": 0.002,
+        "candidates": [
+          {
+            "id": "M1",
+            "name": "가상재질1",
+            "fluid_name": "F",
+            "minimum_temperature": 290,
+            "maximum_temperature": 310,
+            "minimum_concentration": 0,
+            "maximum_concentration": 1,
+            "corrosion_rate": {
+              "value": 1,
+              "unit": "mm/year"
+            },
+            "source_note": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+          },
+          {
+            "id": "M2",
+            "name": "가상재질2",
+            "fluid_name": "F",
+            "minimum_temperature": 290,
+            "maximum_temperature": 310,
+            "minimum_concentration": 0,
+            "maximum_concentration": 1,
+            "corrosion_rate": {
+              "value": 3,
+              "unit": "mm/year"
+            },
+            "source_note": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+          }
+        ]
+      }
+    },
+    {
+      "id": "controls_review",
+      "method": "controls.review",
+      "inputs": {
+        "equipment_tags": [
+          "E-101"
+        ],
+        "loops": [
+          {
+            "loop_tag": "TIC-101",
+            "equipment_tag": "E-101",
+            "variable": "temperature",
+            "unit": "degC",
+            "minimum_value": 0,
+            "maximum_value": 100,
+            "setpoint": 50,
+            "low_alarm": 20,
+            "high_alarm": 80,
+            "low_trip": 10,
+            "high_trip": 90,
+            "low_trip_action": "사용자 지정 저온 정지",
+            "high_trip_action": "사용자 지정 고온 정지",
+            "measurement_tag": "TT-101",
+            "controller_tag": "TIC-101",
+            "final_element_tag": "TV-101"
+          }
+        ]
+      }
+    },
+    {
+      "id": "equipment_cost",
+      "method": "cost.equipment",
+      "inputs": {
+        "capacity_dimension": "area",
+        "capacity": {
+          "$ref": "thermal_phase_change#/values/design_area"
+        },
+        "reference_capacity": 10,
+        "base_cost": 100,
+        "scaling_exponent": 0.5,
+        "base_currency": "USD",
+        "basis_date": "2026-11-04",
+        "target_date": "2026-11-04",
+        "basis_note": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+      }
+    },
+    {
+      "id": "capital",
+      "method": "cost.capex",
+      "inputs": {
+        "currency": "USD",
+        "basis_date": "2026-11-04",
+        "purchased_equipment": [
+          {
+            "name": "가상 응축기",
+            "cost": {
+              "$ref": "equipment_cost#/values/total_purchase_cost"
+            }
+          }
+        ],
+        "installation_factor": 2,
+        "offsite_cost": 50,
+        "indirect_fraction": 0.1,
+        "contingency_fraction": 0.2,
+        "working_capital": 30
+      }
+    },
+    {
+      "id": "utility",
+      "method": "utilities.demand",
+      "inputs": {
+        "heating_duty": {
+          "$ref": "solids_dryer#/values/heat_duty"
+        },
+        "steam_specific_energy": 1000,
+        "annual_operating_hours": 1
+      }
+    },
+    {
+      "id": "operating",
+      "method": "cost.opex",
+      "inputs": {
+        "currency": "USD",
+        "basis_date": "2026-11-04",
+        "annual_production": {
+          "$ref": "batch_capacity#/values/annual_product_mass",
+          "quantity": false
+        },
+        "production_unit": "kg",
+        "items": [
+          {
+            "name": "가상 유틸리티 단가",
+            "category": "utility",
+            "annual_quantity": {
+              "$ref": "utility#/values/annual_steam_mass",
+              "quantity": false
+            },
+            "quantity_unit": "kg",
+            "unit_price": 0.01
+          }
+        ]
+      }
+    }
+  ]
+}

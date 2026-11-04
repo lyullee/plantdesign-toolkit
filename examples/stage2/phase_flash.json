@@ -1,0 +1,14 @@
+{
+  "feed_molar_flow": 100,
+  "temperature": 300,
+  "pressure": 100000,
+  "composition": {
+    "A": 0.5,
+    "B": 0.5
+  },
+  "k_values": {
+    "A": 2,
+    "B": 0.5
+  },
+  "coefficient_source": "설명·검증용 가정값; 실측 성능이나 실제 견적 아님"
+}

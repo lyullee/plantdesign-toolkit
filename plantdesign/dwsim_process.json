@@ -1,0 +1,548 @@
+{
+  "id": "integrated_process",
+  "name": "펌프·예열·증류·분리 통합 공정",
+  "model_origin": "package",
+  "model": "models/integrated_process.dwxml",
+  "capture_topology": true,
+  "description": "하나의 DWSIM 공정: 메탄올·물 공급 → 펌프 → 온수 열교환기 → 공급 감압 → 8단 증류 → 상부 제품 감압 → 기액 분리. 실제 스트림과 온수 경계를 함께 계산합니다.",
+  "controls": [
+    {
+      "key": "feed_flow",
+      "label": "공정 공급 질량 유량",
+      "tag": "FEED",
+      "property": "PROP_MS_2",
+      "default": {
+        "value": 1.3838832,
+        "unit": "kg/s"
+      },
+      "minimum": 0.8,
+      "maximum": 2
+    },
+    {
+      "key": "feed_temperature",
+      "label": "공정 공급 온도",
+      "tag": "FEED",
+      "property": "PROP_MS_0",
+      "default": {
+        "value": 293.15,
+        "unit": "K"
+      },
+      "minimum": 283.15,
+      "maximum": 313.15
+    },
+    {
+      "key": "pump_pressure",
+      "label": "공정 펌프 승압",
+      "tag": "P-101",
+      "property": "PROP_PU_0",
+      "default": {
+        "value": 200000,
+        "unit": "Pa"
+      },
+      "minimum": 50000,
+      "maximum": 500000
+    },
+    {
+      "key": "heat_area",
+      "label": "예열기 전열 면적",
+      "tag": "E-101",
+      "property": "PROP_HX_1",
+      "default": {
+        "value": 5,
+        "unit": "m2"
+      },
+      "minimum": 0.5,
+      "maximum": 10
+    },
+    {
+      "key": "hot_temperature",
+      "label": "온수 공급 온도",
+      "tag": "HOT-IN",
+      "property": "PROP_MS_0",
+      "default": {
+        "value": 368.15,
+        "unit": "K"
+      },
+      "minimum": 353.15,
+      "maximum": 373.15
+    },
+    {
+      "key": "reflux_ratio",
+      "label": "공정 증류 환류비",
+      "tag": "T-101",
+      "property": "Condenser_Specification_Value",
+      "default": {
+        "value": 2,
+        "unit": "1"
+      },
+      "minimum": 0.8,
+      "maximum": 4
+    },
+    {
+      "key": "flash_pressure",
+      "label": "제품 기액 분리 압력",
+      "tag": "V-102",
+      "property": "PROP_VA_2",
+      "default": {
+        "value": 70000,
+        "unit": "Pa"
+      },
+      "minimum": 40000,
+      "maximum": 95000
+    }
+  ],
+  "outputs": [
+    {
+      "key": "feed_mass",
+      "tag": "FEED",
+      "property": "PROP_MS_2"
+    },
+    {
+      "key": "feed_temperature",
+      "tag": "FEED",
+      "property": "PROP_MS_0"
+    },
+    {
+      "key": "feed_pressure",
+      "tag": "FEED",
+      "property": "PROP_MS_1"
+    },
+    {
+      "key": "feed_enthalpy",
+      "tag": "FEED",
+      "property": "PROP_MS_7"
+    },
+    {
+      "key": "feed_methanol_mass_fraction",
+      "tag": "FEED",
+      "property": "PROP_MS_103",
+      "compound": "Methanol"
+    },
+    {
+      "key": "feed_water_mass_fraction",
+      "tag": "FEED",
+      "property": "PROP_MS_103",
+      "compound": "Water"
+    },
+    {
+      "key": "pumped_mass",
+      "tag": "PUMP-OUT",
+      "property": "PROP_MS_2"
+    },
+    {
+      "key": "pumped_temperature",
+      "tag": "PUMP-OUT",
+      "property": "PROP_MS_0"
+    },
+    {
+      "key": "pumped_pressure",
+      "tag": "PUMP-OUT",
+      "property": "PROP_MS_1"
+    },
+    {
+      "key": "pumped_enthalpy",
+      "tag": "PUMP-OUT",
+      "property": "PROP_MS_7"
+    },
+    {
+      "key": "pumped_methanol_mass_fraction",
+      "tag": "PUMP-OUT",
+      "property": "PROP_MS_103",
+      "compound": "Methanol"
+    },
+    {
+      "key": "pumped_water_mass_fraction",
+      "tag": "PUMP-OUT",
+      "property": "PROP_MS_103",
+      "compound": "Water"
+    },
+    {
+      "key": "heated_mass",
+      "tag": "HX-OUT",
+      "property": "PROP_MS_2"
+    },
+    {
+      "key": "heated_temperature",
+      "tag": "HX-OUT",
+      "property": "PROP_MS_0"
+    },
+    {
+      "key": "heated_pressure",
+      "tag": "HX-OUT",
+      "property": "PROP_MS_1"
+    },
+    {
+      "key": "heated_enthalpy",
+      "tag": "HX-OUT",
+      "property": "PROP_MS_7"
+    },
+    {
+      "key": "heated_methanol_mass_fraction",
+      "tag": "HX-OUT",
+      "property": "PROP_MS_103",
+      "compound": "Methanol"
+    },
+    {
+      "key": "heated_water_mass_fraction",
+      "tag": "HX-OUT",
+      "property": "PROP_MS_103",
+      "compound": "Water"
+    },
+    {
+      "key": "column_feed_mass",
+      "tag": "COL-FEED",
+      "property": "PROP_MS_2"
+    },
+    {
+      "key": "column_feed_temperature",
+      "tag": "COL-FEED",
+      "property": "PROP_MS_0"
+    },
+    {
+      "key": "column_feed_pressure",
+      "tag": "COL-FEED",
+      "property": "PROP_MS_1"
+    },
+    {
+      "key": "column_feed_enthalpy",
+      "tag": "COL-FEED",
+      "property": "PROP_MS_7"
+    },
+    {
+      "key": "column_feed_methanol_mass_fraction",
+      "tag": "COL-FEED",
+      "property": "PROP_MS_103",
+      "compound": "Methanol"
+    },
+    {
+      "key": "column_feed_water_mass_fraction",
+      "tag": "COL-FEED",
+      "property": "PROP_MS_103",
+      "compound": "Water"
+    },
+    {
+      "key": "distillate_mass",
+      "tag": "DISTILLATE",
+      "property": "PROP_MS_2"
+    },
+    {
+      "key": "distillate_temperature",
+      "tag": "DISTILLATE",
+      "property": "PROP_MS_0"
+    },
+    {
+      "key": "distillate_pressure",
+      "tag": "DISTILLATE",
+      "property": "PROP_MS_1"
+    },
+    {
+      "key": "distillate_enthalpy",
+      "tag": "DISTILLATE",
+      "property": "PROP_MS_7"
+    },
+    {
+      "key": "distillate_methanol_mass_fraction",
+      "tag": "DISTILLATE",
+      "property": "PROP_MS_103",
+      "compound": "Methanol"
+    },
+    {
+      "key": "distillate_water_mass_fraction",
+      "tag": "DISTILLATE",
+      "property": "PROP_MS_103",
+      "compound": "Water"
+    },
+    {
+      "key": "flash_feed_mass",
+      "tag": "FLASH-FEED",
+      "property": "PROP_MS_2"
+    },
+    {
+      "key": "flash_feed_temperature",
+      "tag": "FLASH-FEED",
+      "property": "PROP_MS_0"
+    },
+    {
+      "key": "flash_feed_pressure",
+      "tag": "FLASH-FEED",
+      "property": "PROP_MS_1"
+    },
+    {
+      "key": "flash_feed_enthalpy",
+      "tag": "FLASH-FEED",
+      "property": "PROP_MS_7"
+    },
+    {
+      "key": "flash_feed_methanol_mass_fraction",
+      "tag": "FLASH-FEED",
+      "property": "PROP_MS_103",
+      "compound": "Methanol"
+    },
+    {
+      "key": "flash_feed_water_mass_fraction",
+      "tag": "FLASH-FEED",
+      "property": "PROP_MS_103",
+      "compound": "Water"
+    },
+    {
+      "key": "gas_mass",
+      "tag": "GAS",
+      "property": "PROP_MS_2"
+    },
+    {
+      "key": "gas_temperature",
+      "tag": "GAS",
+      "property": "PROP_MS_0"
+    },
+    {
+      "key": "gas_pressure",
+      "tag": "GAS",
+      "property": "PROP_MS_1"
+    },
+    {
+      "key": "gas_enthalpy",
+      "tag": "GAS",
+      "property": "PROP_MS_7"
+    },
+    {
+      "key": "gas_methanol_mass_fraction",
+      "tag": "GAS",
+      "property": "PROP_MS_103",
+      "compound": "Methanol"
+    },
+    {
+      "key": "gas_water_mass_fraction",
+      "tag": "GAS",
+      "property": "PROP_MS_103",
+      "compound": "Water"
+    },
+    {
+      "key": "liquid_mass",
+      "tag": "LIQUID",
+      "property": "PROP_MS_2"
+    },
+    {
+      "key": "liquid_temperature",
+      "tag": "LIQUID",
+      "property": "PROP_MS_0"
+    },
+    {
+      "key": "liquid_pressure",
+      "tag": "LIQUID",
+      "property": "PROP_MS_1"
+    },
+    {
+      "key": "liquid_enthalpy",
+      "tag": "LIQUID",
+      "property": "PROP_MS_7"
+    },
+    {
+      "key": "liquid_methanol_mass_fraction",
+      "tag": "LIQUID",
+      "property": "PROP_MS_103",
+      "compound": "Methanol"
+    },
+    {
+      "key": "liquid_water_mass_fraction",
+      "tag": "LIQUID",
+      "property": "PROP_MS_103",
+      "compound": "Water"
+    },
+    {
+      "key": "bottoms_mass",
+      "tag": "BOTTOMS",
+      "property": "PROP_MS_2"
+    },
+    {
+      "key": "bottoms_temperature",
+      "tag": "BOTTOMS",
+      "property": "PROP_MS_0"
+    },
+    {
+      "key": "bottoms_pressure",
+      "tag": "BOTTOMS",
+      "property": "PROP_MS_1"
+    },
+    {
+      "key": "bottoms_enthalpy",
+      "tag": "BOTTOMS",
+      "property": "PROP_MS_7"
+    },
+    {
+      "key": "bottoms_methanol_mass_fraction",
+      "tag": "BOTTOMS",
+      "property": "PROP_MS_103",
+      "compound": "Methanol"
+    },
+    {
+      "key": "bottoms_water_mass_fraction",
+      "tag": "BOTTOMS",
+      "property": "PROP_MS_103",
+      "compound": "Water"
+    },
+    {
+      "key": "hot_in_mass",
+      "tag": "HOT-IN",
+      "property": "PROP_MS_2"
+    },
+    {
+      "key": "hot_in_temperature",
+      "tag": "HOT-IN",
+      "property": "PROP_MS_0"
+    },
+    {
+      "key": "hot_in_pressure",
+      "tag": "HOT-IN",
+      "property": "PROP_MS_1"
+    },
+    {
+      "key": "hot_in_enthalpy",
+      "tag": "HOT-IN",
+      "property": "PROP_MS_7"
+    },
+    {
+      "key": "hot_out_mass",
+      "tag": "HOT-OUT",
+      "property": "PROP_MS_2"
+    },
+    {
+      "key": "hot_out_temperature",
+      "tag": "HOT-OUT",
+      "property": "PROP_MS_0"
+    },
+    {
+      "key": "hot_out_pressure",
+      "tag": "HOT-OUT",
+      "property": "PROP_MS_1"
+    },
+    {
+      "key": "hot_out_enthalpy",
+      "tag": "HOT-OUT",
+      "property": "PROP_MS_7"
+    },
+    {
+      "key": "shaft_power",
+      "tag": "P-101",
+      "property": "PROP_PU_3"
+    },
+    {
+      "key": "heat_duty",
+      "tag": "E-101",
+      "property": "PROP_HX_2"
+    },
+    {
+      "key": "engine_area",
+      "tag": "E-101",
+      "property": "PROP_HX_1"
+    },
+    {
+      "key": "reboiler_raw",
+      "tag": "T-101",
+      "property": "PROP_DC_6"
+    },
+    {
+      "key": "condenser_raw",
+      "tag": "T-101",
+      "property": "PROP_DC_5"
+    },
+    {
+      "key": "stage_count",
+      "tag": "T-101",
+      "property": "PROP_DC_7"
+    },
+    {
+      "key": "methanol_purity",
+      "tag": "DISTILLATE",
+      "property": "PROP_MS_102",
+      "compound": "Methanol"
+    },
+    {
+      "key": "gas_methanol_purity",
+      "tag": "GAS",
+      "property": "PROP_MS_102",
+      "compound": "Methanol"
+    },
+    {
+      "key": "liquid_methanol_purity",
+      "tag": "LIQUID",
+      "property": "PROP_MS_102",
+      "compound": "Methanol"
+    }
+  ],
+  "streams": [
+    {
+      "tag": "FEED",
+      "prefix": "feed"
+    },
+    {
+      "tag": "PUMP-OUT",
+      "prefix": "pumped"
+    },
+    {
+      "tag": "HX-OUT",
+      "prefix": "heated"
+    },
+    {
+      "tag": "COL-FEED",
+      "prefix": "column_feed"
+    },
+    {
+      "tag": "DISTILLATE",
+      "prefix": "distillate"
+    },
+    {
+      "tag": "FLASH-FEED",
+      "prefix": "flash_feed"
+    },
+    {
+      "tag": "GAS",
+      "prefix": "gas"
+    },
+    {
+      "tag": "LIQUID",
+      "prefix": "liquid"
+    },
+    {
+      "tag": "BOTTOMS",
+      "prefix": "bottoms"
+    },
+    {
+      "tag": "HOT-IN",
+      "prefix": "hot_in"
+    },
+    {
+      "tag": "HOT-OUT",
+      "prefix": "hot_out"
+    }
+  ],
+  "mapping": {
+    "method": "utilities.demand",
+    "inputs": {
+      "annual_operating_hours": 8000,
+      "steam_specific_energy": {
+        "value": 2100,
+        "unit": "kJ/kg"
+      },
+      "cooling_water_heat_capacity": {
+        "value": 4200,
+        "unit": "J/(kg*K)"
+      },
+      "cooling_water_temperature_rise": {
+        "value": 10,
+        "unit": "delta_K"
+      }
+    },
+    "bindings": {
+      "heating_duty": "reboiler_duty",
+      "cooling_duty": "condenser_duty",
+      "electric_power": "electric_power"
+    }
+  },
+  "assumptions": [
+    "정상상태 메탄올 36 mol%·물 64 mol%, Raoult 이상용액 예비설계 모델입니다. 실제 비이상 물성·제조사·현장 검증을 뜻하지 않습니다.",
+    "펌프 효율 75%, 온수 2 kg/s·300 kPa, 예열기 U=500 W/(m2 K)·고온/저온 압력손실 10/20 kPa 가정입니다.",
+    "공급 밸브가 101.325 kPa로 감압하며 증류탑은 8단·해당 압력입니다. 제품 감압밸브와 단열 기액 분리기를 모델에 포함합니다.",
+    "전체 열수지 경계에 온수 공급/회수·펌프 축동력·재비기·응축기 열을 포함합니다. 모터 효율 0.9·스팀 2100 kJ/kg·냉각수 상승 10 K·연간 8000 h는 후속 유틸리티 가정입니다.",
+    "플래시는 Inside-Out 방식이며 IO/NL 고속 모드를 끄고 PH/PT 내부·외부 반복 허용오차를 1e-9로 설정했습니다. 엔진 수렴 표시와 별도로 전체·성분·장치별 보존식을 상대 잔차 1e-5로 확인하며 초과 결과는 실패로 처리합니다."
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "values": {
+    "project_cash_flows": [
+      -127.08362459440853,
+      799859.8833449838,
+      799859.8833449838,
+      799859.8833449838,
+      799859.8833449838,
+      799889.8833449838
+    ],
+    "equity_cash_flows": [
+      -127.08362459440853,
+      799859.8833449838,
+      799859.8833449838,
+      799859.8833449838,
+      799859.8833449838,
+      799889.8833449838
+    ],
+    "schedule": [
+      {
+        "year": 1,
+        "revenue": 1000000.0,
+        "operating_cost": 180.0,
+        "depreciation": 19.416724918881705,
+        "book_value": 77.66689967552682,
+        "loan_interest": 0.0,
+        "loan_repayment": 0.0,
+        "loan_balance": 0,
+        "project_tax": 199960.11665501623,
+        "equity_tax": 199960.11665501623,
+        "terminal_recovery": 0,
+        "project_cash_flow": 799859.8833449838,
+        "equity_cash_flow": 799859.8833449838
+      },
+      {
+        "year": 2,
+        "revenue": 1000000.0,
+        "operating_cost": 180.0,
+        "depreciation": 19.416724918881705,
+        "book_value": 58.250174756645116,
+        "loan_interest": 0.0,
+        "loan_repayment": 0,
+        "loan_balance": 0,
+        "project_tax": 199960.11665501623,
+        "equity_tax": 199960.11665501623,
+        "terminal_recovery": 0,
+        "project_cash_flow": 799859.8833449838,
+        "equity_cash_flow": 799859.8833449838
+      },
+      {
+        "year": 3,
+        "revenue": 1000000.0,
+        "operating_cost": 180.0,
+        "depreciation": 19.416724918881705,
+        "book_value": 38.83344983776341,
+        "loan_interest": 0.0,
+        "loan_repayment": 0,
+        "loan_balance": 0,
+        "project_tax": 199960.11665501623,
+        "equity_tax": 199960.11665501623,
+        "terminal_recovery": 0,
+        "project_cash_flow": 799859.8833449838,
+        "equity_cash_flow": 799859.8833449838
+      },
+      {
+        "year": 4,
+        "revenue": 1000000.0,
+        "operating_cost": 180.0,
+        "depreciation": 19.416724918881705,
+        "book_value": 19.416724918881705,
+        "loan_interest": 0.0,
+        "loan_repayment": 0,
+        "loan_balance": 0,
+        "project_tax": 199960.11665501623,
+        "equity_tax": 199960.11665501623,
+        "terminal_recovery": 0,
+        "project_cash_flow": 799859.8833449838,
+        "equity_cash_flow": 799859.8833449838
+      },
+      {
+        "year": 5,
+        "revenue": 1000000.0,
+        "operating_cost": 180.0,
+        "depreciation": 19.416724918881705,
+        "book_value": 0.0,
+        "loan_interest": 0.0,
+        "loan_repayment": 0,
+        "loan_balance": 0,
+        "project_tax": 199960.11665501623,
+        "equity_tax": 199960.11665501623,
+        "terminal_recovery": 30.0,
+        "project_cash_flow": 799889.8833449838,
+        "equity_cash_flow": 799889.8833449838
+      }
+    ],
+    "npv": 3031989.807179846,
+    "irr": 6293.96498484979,
+    "irr_status": "unique_conventional",
+    "payback_years": 0.00015888235832374744,
+    "discounted_payback_years": 0.0001747705941561223,
+    "equity_npv": 3031989.807179846,
+    "equity_irr": 6293.96498484979,
+    "equity_irr_status": "unique_conventional",
+    "currency": "USD"
+  },
+  "units": {
+    "project_cash_flows": "USD",
+    "equity_cash_flows": "USD",
+    "npv": "USD",
+    "equity_npv": "USD",
+    "irr": "1",
+    "equity_irr": "1",
+    "payback_years": "year",
+    "discounted_payback_years": "year",
+    "schedule.revenue": "USD",
+    "schedule.operating_cost": "USD",
+    "schedule.depreciation": "USD",
+    "schedule.book_value": "USD",
+    "schedule.loan_interest": "USD",
+    "schedule.loan_repayment": "USD",
+    "schedule.loan_balance": "USD",
+    "schedule.project_tax": "USD",
+    "schedule.equity_tax": "USD",
+    "schedule.terminal_recovery": "USD",
+    "schedule.project_cash_flow": "USD",
+    "schedule.equity_cash_flow": "USD"
+  },
+  "normalized_inputs": {
+    "currency": "USD",
+    "project_years": 5,
+    "depreciation_years": 5,
+    "initial_capital": 97.08362459440853,
+    "working_capital": 30.0,
+    "depreciable_capital": 97.08362459440853,
+    "depreciation_residual": 0.0,
+    "salvage_value": 0.0,
+    "tax_rate": 0.2,
+    "discount_rate": 0.1,
+    "annual_revenue": [
+      1000000.0,
+      1000000.0,
+      1000000.0,
+      1000000.0,
+      1000000.0
+    ],
+    "annual_operating_cost": [
+      180.0,
+      180.0,
+      180.0,
+      180.0,
+      180.0
+    ],
+    "loan_principal": 0.0,
+    "loan_interest_rate": 0.0,
+    "loan_years": 5
+  },
+  "input_units": {
+    "initial_capital": "USD",
+    "working_capital": "USD",
+    "depreciable_capital": "USD",
+    "depreciation_residual": "USD",
+    "salvage_value": "USD",
+    "tax_rate": "1",
+    "annual_revenue": "USD/year",
+    "annual_operating_cost": "USD/year",
+    "loan_principal": "USD"
+  },
+  "warnings": [],
+  "assumptions": [
+    "t=0 투자, 연말 현금흐름·할인",
+    "정액 감가상각; 적자 세금/손실 이월 혜택 없음",
+    "최종 운전자본 전액 회수, 처분 이익만 과세; 처분 손실 공제 없음",
+    "차입금은 고정 금리 균등 원리금, 원금 말년 정산",
+    "project NPV/IRR은 무차입 기준, equity는 차입·이자세금효과 반영",
+    "다중 부호변화의 IRR은 임의의 근을 선택하지 않음"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "economics.project",
+    "name": "현금흐름·NPV·IRR·회수기간",
+    "module_ids": [
+      "C04"
+    ],
+    "required_inputs": [
+      "currency",
+      "project_years",
+      "initial_capital",
+      "annual_revenue",
+      "annual_operating_cost",
+      "discount_rate"
+    ],
+    "optional_inputs": [
+      "working_capital",
+      "depreciable_capital",
+      "depreciation_residual",
+      "depreciation_years",
+      "salvage_value",
+      "tax_rate",
+      "loan_principal",
+      "loan_interest_rate",
+      "loan_years"
+    ],
+    "scope": "연말 현금흐름·정액 감가상각·제공 세율·균등 원리금; 비전형 현금흐름 IRR 미선택",
+    "equations": [
+      "NPV=sum(CF_t/(1+r)^t)",
+      "after-tax annual project/equity cash flows"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}

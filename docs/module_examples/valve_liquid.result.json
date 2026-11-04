@@ -1,0 +1,72 @@
+{
+  "values": {
+    "required_kv": 1.0,
+    "required_cv": 1.1560992283536262,
+    "pressure_drop": 100000.0,
+    "choked_pressure_drop_limit": 299042.8
+  },
+  "units": {
+    "required_kv": "Kv",
+    "required_cv": "Cv",
+    "pressure_drop": "Pa",
+    "choked_pressure_drop_limit": "Pa"
+  },
+  "normalized_inputs": {
+    "volume_flow": 0.0002777777777777778,
+    "density": 1000.0,
+    "inlet_pressure": 300000.0,
+    "outlet_pressure": 200000.0,
+    "vapor_pressure": 1000.0,
+    "critical_pressure": 10000000.0,
+    "liquid_recovery_factor": 1.0
+  },
+  "input_units": {
+    "volume_flow": "m3/s",
+    "density": "kg/m3",
+    "inlet_pressure": "Pa",
+    "outlet_pressure": "Pa",
+    "vapor_pressure": "Pa",
+    "critical_pressure": "Pa",
+    "liquid_recovery_factor": "1"
+  },
+  "warnings": [],
+  "assumptions": [
+    "난류·비플래싱·비초크 액체, 배관 보정계수 Fp=1",
+    "FL은 제공된 밸브 성능값",
+    "캐비테이션 시작점·소음·점성 보정·최종 트림 선정은 별도"
+  ],
+  "checks": {
+    "nonchoked": true
+  },
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "valve.liquid",
+    "name": "비초크 액체 조절밸브",
+    "module_ids": [
+      "E04"
+    ],
+    "required_inputs": [
+      "volume_flow",
+      "density",
+      "inlet_pressure",
+      "outlet_pressure",
+      "vapor_pressure",
+      "critical_pressure",
+      "liquid_recovery_factor"
+    ],
+    "optional_inputs": [
+      "selected_kv"
+    ],
+    "scope": "난류·비초크·Fp=1; FL 제공, 플래싱/초크는 거부",
+    "equations": [
+      "Kv=Q_m3h*sqrt(SG/dP_bar)",
+      "FF=0.96-0.28*sqrt(Pv/Pc)",
+      "dP_limit=FL^2*(P1-FF*Pv)"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": [
+      "https://www.emerson.com/is/content/emerson/en/final-control/pressure-management/jt-valves/documents/guide-control-valve-sourcebook-oil-gas-fisher-en-135836.pdf"
+    ]
+  }
+}

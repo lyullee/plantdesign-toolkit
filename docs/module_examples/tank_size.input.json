@@ -1,0 +1,13 @@
+{
+  "height_to_diameter_ratio": 1.2,
+  "storage_time": {
+    "unit": "h",
+    "value": 2
+  },
+  "tank_count": 1,
+  "volume_flow": {
+    "unit": "m3/h",
+    "value": 36
+  },
+  "working_fraction": 0.8
+}

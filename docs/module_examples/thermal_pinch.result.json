@@ -1,0 +1,109 @@
+{
+  "values": {
+    "minimum_heating": 0,
+    "minimum_cooling": 0.0,
+    "maximum_heat_recovery": 10000.0,
+    "intervals": [
+      {
+        "high_K": 395.0,
+        "low_K": 295.0,
+        "hot_CP_W_K": 100.0,
+        "cold_CP_W_K": 100.0,
+        "net_heat_W": 0.0,
+        "raw_cascade_W": 0.0,
+        "adjusted_cascade_W": 0.0
+      }
+    ],
+    "pinch_temperatures": [
+      {
+        "hot_K": 400.0,
+        "cold_K": 390.0
+      },
+      {
+        "hot_K": 300.0,
+        "cold_K": 290.0
+      }
+    ],
+    "grand_composite_curve": [
+      {
+        "shifted_temperature_K": 395.0,
+        "heat_W": 0
+      },
+      {
+        "shifted_temperature_K": 295.0,
+        "heat_W": 0.0
+      }
+    ],
+    "hot_composite": [
+      {
+        "shifted_temperature_K": 295.0,
+        "heat_W": 0
+      },
+      {
+        "shifted_temperature_K": 395.0,
+        "heat_W": 10000.0
+      }
+    ],
+    "cold_composite": [
+      {
+        "shifted_temperature_K": 295.0,
+        "heat_W": 0
+      },
+      {
+        "shifted_temperature_K": 395.0,
+        "heat_W": 10000.0
+      }
+    ]
+  },
+  "units": {
+    "minimum_heating": "W",
+    "minimum_cooling": "W",
+    "maximum_heat_recovery": "W"
+  },
+  "normalized_inputs": {
+    "minimum_approach": 10.0,
+    "streams": [
+      {
+        "name": "hot",
+        "inlet_temperature": 400,
+        "outlet_temperature": 300,
+        "heat_capacity_flow_W_K": 100
+      },
+      {
+        "name": "cold",
+        "inlet_temperature": 290,
+        "outlet_temperature": 390,
+        "heat_capacity_flow_W_K": 100
+      }
+    ]
+  },
+  "input_units": {
+    "minimum_approach": "delta_K"
+  },
+  "warnings": [],
+  "assumptions": [
+    "정상상태 일정 열용량 유량; 등온 잠열 제외",
+    "온도 시프트 ±ΔTmin/2, 열 캐스케이드; 열교환망 배치 최적화는 별도"
+  ],
+  "checks": {},
+  "verification_status": "software_tested",
+  "method": {
+    "slug": "thermal.pinch",
+    "name": "핀치·복합곡선·최소 유틸리티",
+    "module_ids": [
+      "P05"
+    ],
+    "required_inputs": [
+      "minimum_approach",
+      "streams"
+    ],
+    "optional_inputs": [],
+    "scope": "일정 CP 현열 스트림 열 캐스케이드",
+    "equations": [
+      "shift ±DTmin/2; QHmin=-min(cascade)"
+    ],
+    "version": "0.11.0",
+    "verification_status": "software_tested",
+    "supplemental_references": []
+  }
+}
