@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-11-04T15:14:04.491841+00:00",
-  "label": "public_acceptance_frozen",
-  "tests_run": 363,
+  "generated_at_utc": "2026-11-04T15:26:46.665469+00:00",
+  "label": "public_crossplatform_fixed",
+  "tests_run": 364,
   "successful": true,
-  "seconds": 116.52729629998794,
+  "seconds": 43.438778100011405,
   "phases": {
     "입력 검사": {
-      "passed": 100
+      "passed": 101
     },
     "계산식 확인": {
       "passed": 86
@@ -1841,7 +1841,7 @@
     "plantdesign/errors.py": "e2818e0729f76087ded555c9b408ff8e84837216af8d37fb5ea4a5c362aa15c9",
     "plantdesign/inputs.py": "6f5b8bd6eacf686dcf0d4eabe5bf111c98da469ab5ddc6c16a92ed95e62f8108",
     "plantdesign/integration.py": "c388294bcef2b3ac4a97cbd1eaa95d7d2b630c546aaf6d80d790db5bf98dff62",
-    "plantdesign/jsonio.py": "a5c6611efd92a6761b94d034dd67f832460bd4ff04007b994d5ce8b567a19a3d",
+    "plantdesign/jsonio.py": "c72a53947f56b47b7d5629af5fa1c3300876a1bb1570c1f322bad6458a0207b5",
     "plantdesign/method_contracts.json": "fed070f50ceb305513a921d7801bcf4329c0cb174212ea854025a9926fa9048c",
     "plantdesign/models/DWSIM-license.txt": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
     "plantdesign/models/integrated_process.dwxml": "e77507caa9a763a115827a98c489ed5b5dc173fe0c12a7ae12a5f17b8bb0ca6a",
@@ -1861,7 +1861,7 @@
     "plantdesign/units.py": "3117d519a18d207ef962635ca87d142cff340dac73539f3636d0605a576ec264",
     "plantdesign/workflow.py": "0eaad40fa82f28bfe64e2d8a9333b8729bf6d876cde1ff22f59e7e3dc7acdae3",
     "pyproject.toml": "dc1d35fab5428222cecb624bd79449be52aaee6811585b0a0649104809b8fdaf",
-    "README.md": "86757a2b43932528dd82c3309cdef5e8af832da1f30e25f4ea18cef40c71c38b",
+    "README.md": "8cf634652c12f4251d10f0d8b89de0a56d1afe43190458bc3803c7f6e5c9381c",
     "run.ps1": "ab8ae0d58dffd7ac7322b35c80efd796e7bcbfddec6bb1cce3dc369bc2c6a35a",
     "start-api.ps1": "33fd75625cac55f757f409b4561045817ff1ff6b3b89ba5ad52f9c8dcb702c6b",
     "tests/__init__.py": "e41d40ef48aafcdc2bd00cfad27b9f26eefff23b079b8ed449b87f7a3834e3ea",
@@ -1879,7 +1879,7 @@
     "tests/test_e2e.py": "bf4ed994b987134642a541e66fd75dac356ecc92946a1c0f0b947b657ac17e34",
     "tests/test_extreme.py": "0c36f765f9d5538dc8703b109d44ee690a8995fec9310ee1d09fd5a4f229f26b",
     "tests/test_formula.py": "2e63f1612ba3037e659415a7b1f1c98a5de02d46c7790ffa0cb2afdd8623eb64",
-    "tests/test_input.py": "00aea6d6e2f9ad51c0d147b9dd9ab429fcfb3cee22941156cfbcf19125d8a05a",
+    "tests/test_input.py": "31ad1b8996af682732f69b8e7d7e4463abee13a784037c096d646251e581e562",
     "tests/test_integration.py": "3fcbb5c5ba0429cbeb9ddf8569b750b8b1e96f620e96a14067fa3bd3438705c6",
     "tests/test_refinement.py": "a0f8ef8a76b648c5b284bf60111de0d939af46809f4cc4cc6d8694bb40ca5124",
     "tests/test_regression.py": "b67c66e3013402722d3037c9de55f84afec89f0d88d2f295935cac2850ebe90a",
@@ -1901,7 +1901,7 @@
     "tools/build_stage4_examples.py": "3da52e8c347e28df4cbfe27bb8e92c612842890e0e316762b72cf88dbd70cf60",
     "tools/compare_performance.py": "a9886cb6cd04741d659fb2265812e5480231b0adb3c8fc140435ec0cafc0665e",
     "tools/export_api_catalog.py": "1a470a9a06a3b069a2a006c5ecbd1d74e749105ade324a2191176253e73d9f06",
-    "tools/prepare_public_release.py": "ea9e55492750bbc82d1851ebefb13361a0d57cd4b9cab83d794fbd9c013aa7a6",
+    "tools/prepare_public_release.py": "856b028189751aab1509e7fee5d0839842b7a38995f5c1fcd4722f67648fd143",
     "tools/remove_local_model_paths.py": "97cc2d72bcc31a3180868badd240ef1b1f20e03595abf7266a565cb9a629a447",
     "tools/verify.py": "69004af63e3775f586aa41c94270f719cbd8cf06ea81518975c41c832e9e5161",
     "tools/verify_dwsim_equipment.py": "6319239a28c4eeb89a55159123c1e18503e5b12e3da626a5469ef448e92f17a2",
@@ -1918,7 +1918,7 @@
       "test": "tests.test_api_hardening.EconomicEnvironmentalInvariantTests.test_annual_inventory_scales_with_hours_and_is_invariant_to_units",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.04797319998033345,
+      "seconds": 0.06727279999176972,
       "evidence": [
         {
           "label": "annual_CO2e",
@@ -1990,7 +1990,7 @@
       "test": "tests.test_api_hardening.EconomicEnvironmentalInvariantTests.test_carbon_price_changes_cost_and_npv_but_not_physical_emissions",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.046028399985516444,
+      "seconds": 0.04363670002203435,
       "evidence": [
         {
           "label": "value",
@@ -2020,7 +2020,7 @@
       "test": "tests.test_api_hardening.HTTPBoundaryExtremeTests.test_body_size_bounds_and_deep_json",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.04386730000260286,
+      "seconds": 0.08889270000508986,
       "evidence": [],
       "error": null
     },
@@ -2028,7 +2028,7 @@
       "test": "tests.test_api_hardening.HTTPBoundaryTests.test_invalid_bodies_rejected_before_any_workspace_write",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.04795670000021346,
+      "seconds": 0.051649399974849075,
       "evidence": [],
       "error": null
     },
@@ -2036,7 +2036,7 @@
       "test": "tests.test_api_hardening.HTTPBoundaryTests.test_truncated_valid_json_is_not_accepted_as_a_complete_request",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.04114129999652505,
+      "seconds": 0.04368959998828359,
       "evidence": [],
       "error": null
     },
@@ -2044,36 +2044,8 @@
       "test": "tests.test_api_hardening.HTTPConcurrentTests.test_parallel_success_and_failure_keep_inputs_cases_and_results_separate",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 1.1468975000025239,
+      "seconds": 1.3315987000241876,
       "evidence": [
-        {
-          "label": "value",
-          "actual": 2618.04413580247,
-          "expected": 2618.04413580247,
-          "rel_tol": 1e-09,
-          "abs_tol": 1e-12
-        },
-        {
-          "label": "value",
-          "actual": 3665.261790123458,
-          "expected": 3665.261790123458,
-          "rel_tol": 1e-09,
-          "abs_tol": 1e-12
-        },
-        {
-          "label": "value",
-          "actual": 2094.4353086419756,
-          "expected": 2094.4353086419756,
-          "rel_tol": 1e-09,
-          "abs_tol": 1e-12
-        },
-        {
-          "label": "value",
-          "actual": 1047.2176543209878,
-          "expected": 1047.2176543209878,
-          "rel_tol": 1e-09,
-          "abs_tol": 1e-12
-        },
         {
           "label": "value",
           "actual": 4188.870617283951,
@@ -2090,43 +2062,8 @@
         },
         {
           "label": "value",
-          "actual": 7854.132407407408,
-          "expected": 7854.132407407408,
-          "rel_tol": 1e-09,
-          "abs_tol": 1e-12
-        },
-        {
-          "label": "value",
-          "actual": 7330.523580246916,
-          "expected": 7330.523580246916,
-          "rel_tol": 1e-09,
-          "abs_tol": 1e-12
-        },
-        {
-          "label": "value",
-          "actual": 6806.914753086421,
-          "expected": 6806.914753086421,
-          "rel_tol": 1e-09,
-          "abs_tol": 1e-12
-        },
-        {
-          "label": "value",
-          "actual": 8901.350061728397,
-          "expected": 8901.350061728397,
-          "rel_tol": 1e-09,
-          "abs_tol": 1e-12
-        },
-        {
-          "label": "value",
-          "actual": 10472.17654320988,
-          "expected": 10472.17654320988,
-          "rel_tol": 1e-09,
-          "abs_tol": 1e-12
-        },
-        {
-          "label": "value",
-          "actual": 9424.95888888889,
-          "expected": 9424.95888888889,
+          "actual": 1047.2176543209878,
+          "expected": 1047.2176543209878,
           "rel_tol": 1e-09,
           "abs_tol": 1e-12
         },
@@ -2139,6 +2076,13 @@
         },
         {
           "label": "value",
+          "actual": 2094.4353086419756,
+          "expected": 2094.4353086419756,
+          "rel_tol": 1e-09,
+          "abs_tol": 1e-12
+        },
+        {
+          "label": "value",
           "actual": 5236.08827160494,
           "expected": 5236.08827160494,
           "rel_tol": 1e-09,
@@ -2146,8 +2090,71 @@
         },
         {
           "label": "value",
+          "actual": 3665.261790123458,
+          "expected": 3665.261790123458,
+          "rel_tol": 1e-09,
+          "abs_tol": 1e-12
+        },
+        {
+          "label": "value",
+          "actual": 6806.914753086421,
+          "expected": 6806.914753086421,
+          "rel_tol": 1e-09,
+          "abs_tol": 1e-12
+        },
+        {
+          "label": "value",
+          "actual": 6283.305925925927,
+          "expected": 6283.305925925927,
+          "rel_tol": 1e-09,
+          "abs_tol": 1e-12
+        },
+        {
+          "label": "value",
+          "actual": 7330.523580246916,
+          "expected": 7330.523580246916,
+          "rel_tol": 1e-09,
+          "abs_tol": 1e-12
+        },
+        {
+          "label": "value",
+          "actual": 7854.132407407408,
+          "expected": 7854.132407407408,
+          "rel_tol": 1e-09,
+          "abs_tol": 1e-12
+        },
+        {
+          "label": "value",
+          "actual": 9948.567716049383,
+          "expected": 9948.567716049383,
+          "rel_tol": 1e-09,
+          "abs_tol": 1e-12
+        },
+        {
+          "label": "value",
+          "actual": 8901.350061728397,
+          "expected": 8901.350061728397,
+          "rel_tol": 1e-09,
+          "abs_tol": 1e-12
+        },
+        {
+          "label": "value",
+          "actual": 9424.95888888889,
+          "expected": 9424.95888888889,
+          "rel_tol": 1e-09,
+          "abs_tol": 1e-12
+        },
+        {
+          "label": "value",
           "actual": 12043.00302469136,
           "expected": 12043.00302469136,
+          "rel_tol": 1e-09,
+          "abs_tol": 1e-12
+        },
+        {
+          "label": "value",
+          "actual": 10472.17654320988,
+          "expected": 10472.17654320988,
           "rel_tol": 1e-09,
           "abs_tol": 1e-12
         },
@@ -2167,15 +2174,8 @@
         },
         {
           "label": "value",
-          "actual": 9948.567716049383,
-          "expected": 9948.567716049383,
-          "rel_tol": 1e-09,
-          "abs_tol": 1e-12
-        },
-        {
-          "label": "value",
-          "actual": 6283.305925925927,
-          "expected": 6283.305925925927,
+          "actual": 2618.04413580247,
+          "expected": 2618.04413580247,
           "rel_tol": 1e-09,
           "abs_tol": 1e-12
         },
@@ -2192,7 +2192,7 @@
       "test": "tests.test_api_hardening.HTTPConcurrentTests.test_racing_revision_updates_have_one_winner",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.6011208000127226,
+      "seconds": 0.6007316999894101,
       "evidence": [],
       "error": null
     },
@@ -2200,7 +2200,7 @@
       "test": "tests.test_api_hardening.ProcessPersistenceTests.test_fresh_process_preserves_inputs_results_and_reuses_plan",
       "phase": "전체 계산 실행",
       "status": "passed",
-      "seconds": 0.45363750000251457,
+      "seconds": 0.426437399990391,
       "evidence": [
         {
           "new_process": true,
@@ -2214,7 +2214,7 @@
       "test": "tests.test_api_resources.APIEndToEndTests.test_report_package_zip_and_relative_links",
       "phase": "전체 계산 실행",
       "status": "passed",
-      "seconds": 0.961628799996106,
+      "seconds": 1.0148795999994036,
       "evidence": [],
       "error": null
     },
@@ -2222,7 +2222,7 @@
       "test": "tests.test_api_resources.APIInputTests.test_bad_module_input_returns_displayable_failed_record",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.6471091999846976,
+      "seconds": 0.5898793000087608,
       "evidence": [],
       "error": null
     },
@@ -2230,7 +2230,7 @@
       "test": "tests.test_api_resources.APIInputTests.test_invalid_case_name_does_not_leave_orphan_project",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.6200800999940839,
+      "seconds": 0.566507499985164,
       "evidence": [],
       "error": null
     },
@@ -2238,7 +2238,7 @@
       "test": "tests.test_api_resources.APIInputTests.test_package_get_does_not_create_package",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.7492640000127722,
+      "seconds": 0.6322707000072114,
       "evidence": [],
       "error": null
     },
@@ -2246,7 +2246,7 @@
       "test": "tests.test_api_resources.APIInputTests.test_quick_case_rejects_unknown_fields_without_creating_data",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.6653846999979578,
+      "seconds": 0.5680079000012483,
       "evidence": [],
       "error": null
     },
@@ -2254,7 +2254,7 @@
       "test": "tests.test_api_resources.APIInputTests.test_tampered_package_is_rejected_before_download",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.8924229000112973,
+      "seconds": 0.7535149999894202,
       "evidence": [],
       "error": null
     },
@@ -2262,7 +2262,7 @@
       "test": "tests.test_api_resources.APIInputTests.test_unknown_assets_and_traversal_are_not_served",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.6565642000059597,
+      "seconds": 0.6309066000103485,
       "evidence": [],
       "error": null
     },
@@ -2270,7 +2270,7 @@
       "test": "tests.test_api_resources.APIIntegrationTests.test_api_plan_preview_reuse_and_history_scoping",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 1.068237700004829,
+      "seconds": 0.8160633000079542,
       "evidence": [],
       "error": null
     },
@@ -2278,7 +2278,7 @@
       "test": "tests.test_api_resources.APIIntegrationTests.test_concurrent_requests_share_one_quick_case",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.5810641999996733,
+      "seconds": 0.5650883000053,
       "evidence": [],
       "error": null
     },
@@ -2286,7 +2286,7 @@
       "test": "tests.test_api_resources.APIIntegrationTests.test_project_and_case_creation_are_connected",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.6054695999773685,
+      "seconds": 0.5684524000098463,
       "evidence": [],
       "error": null
     },
@@ -2294,7 +2294,7 @@
       "test": "tests.test_api_resources.APIIntegrationTests.test_quick_case_is_reused_and_calculation_is_queryable",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.7610505000047851,
+      "seconds": 0.5996405000041705,
       "evidence": [],
       "error": null
     },
@@ -2302,7 +2302,7 @@
       "test": "tests.test_api_resources.APIIntegrationTests.test_scenarios_comparison_and_partial_errors_are_retained",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.6939203999936581,
+      "seconds": 0.6160104000009596,
       "evidence": [],
       "error": null
     },
@@ -2310,7 +2310,7 @@
       "test": "tests.test_api_resources.APIRegressionTests.test_all_bundled_samples_are_valid_independent_inputs",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 1.8476288999954704,
+      "seconds": 1.1845985999971163,
       "evidence": [],
       "error": null
     },
@@ -2318,7 +2318,7 @@
       "test": "tests.test_api_resources.APIRegressionTests.test_json_discovery_replaces_frontend_and_old_routes_are_removed",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 1.1048352000070736,
+      "seconds": 0.7313902000023518,
       "evidence": [],
       "error": null
     },
@@ -2326,7 +2326,7 @@
       "test": "tests.test_api_resources.APIRegressionTests.test_report_escapes_input_and_offers_print",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.7947135000140406,
+      "seconds": 0.6158147999958601,
       "evidence": [],
       "error": null
     },
@@ -2334,7 +2334,7 @@
       "test": "tests.test_circulation.CirculationExtremeTests.test_zero_pump_power_and_thermal_limit",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.0014885999844409525,
+      "seconds": 0.0002516999957151711,
       "evidence": [
         {
           "label": "value",
@@ -2350,7 +2350,7 @@
       "test": "tests.test_circulation.CirculationFormulaTests.test_closed_loop_hand_calculation",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0006170999840833247,
+      "seconds": 0.00022600000374950469,
       "evidence": [
         {
           "label": "value",
@@ -2415,7 +2415,7 @@
       "test": "tests.test_circulation.CirculationInputTests.test_infeasible_temperatures_and_power_rejected",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0013150000013411045,
+      "seconds": 0.000374099996406585,
       "evidence": [],
       "error": null
     },
@@ -2423,7 +2423,7 @@
       "test": "tests.test_circulation.CirculationIntegrationTests.test_pump_heat_and_cooling_recompute_with_flow",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 1.0402005000214558,
+      "seconds": 0.16944129997864366,
       "evidence": [
         {
           "label": "value",
@@ -2516,7 +2516,7 @@
       "test": "tests.test_db_sessions.SessionIntegrationTests.test_cached_terminal_insert_preserves_hash_and_lineage",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.14399969999794848,
+      "seconds": 0.08179460000246763,
       "evidence": [],
       "error": null
     },
@@ -2524,7 +2524,7 @@
       "test": "tests.test_db_sessions.SessionIntegrationTests.test_interrupted_step_retains_committed_prior_steps",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.1359387999982573,
+      "seconds": 0.09011929997359402,
       "evidence": [],
       "error": null
     },
@@ -2532,7 +2532,7 @@
       "test": "tests.test_db_sessions.SessionRegressionTests.test_integrity_error_rolls_back_and_session_remains_usable",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.08522859998629428,
+      "seconds": 0.05088870000327006,
       "evidence": [],
       "error": null
     },
@@ -2540,7 +2540,7 @@
       "test": "tests.test_db_sessions.SessionRegressionTests.test_nested_session_does_not_commit_outer_transaction",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.1373318000114523,
+      "seconds": 0.049793200014391914,
       "evidence": [],
       "error": null
     },
@@ -2548,7 +2548,7 @@
       "test": "tests.test_db_sessions.SessionRegressionTests.test_session_keeps_completed_transactions_after_later_rollback",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.2224203999794554,
+      "seconds": 0.05231369999819435,
       "evidence": [],
       "error": null
     },
@@ -2556,7 +2556,7 @@
       "test": "tests.test_db_sessions.SessionRegressionTests.test_thread_sessions_use_separate_connections_and_clean_up",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.2367833000025712,
+      "seconds": 0.05339730001287535,
       "evidence": [],
       "error": null
     },
@@ -2564,7 +2564,7 @@
       "test": "tests.test_design_system.DesignEndToEndTests.test_all_registered_methods_through_saved_plan",
       "phase": "전체 계산 실행",
       "status": "passed",
-      "seconds": 1.90180349998991,
+      "seconds": 0.4815958999970462,
       "evidence": [],
       "error": null
     },
@@ -2572,7 +2572,7 @@
       "test": "tests.test_design_system.DesignEndToEndTests.test_cli_import_run_preview_and_export",
       "phase": "전체 계산 실행",
       "status": "passed",
-      "seconds": 4.922313599992776,
+      "seconds": 1.8507715000014286,
       "evidence": [],
       "error": null
     },
@@ -2580,7 +2580,7 @@
       "test": "tests.test_design_system.DesignEndToEndTests.test_http_import_run_scenarios_status_and_report",
       "phase": "전체 계산 실행",
       "status": "passed",
-      "seconds": 2.591670800000429,
+      "seconds": 0.8571776000026148,
       "evidence": [],
       "error": null
     },
@@ -2588,27 +2588,27 @@
       "test": "tests.test_design_system.DesignEndToEndTests.test_persistent_acceptance_artifacts",
       "phase": "전체 계산 실행",
       "status": "passed",
-      "seconds": 2.9738245000189636,
+      "seconds": 0.5457139000063762,
       "evidence": [
         {
           "step_count": 14,
-          "report": "<workspace>\\output\\verification\\public_acceptance_frozen\\design_packages\\777629a6-a54f-4a3b-8966-afd1de620685\\index.html",
-          "database": "<workspace>\\output\\verification\\public_acceptance_frozen\\integrated_83745109.sqlite3",
-          "workflow_file": "<workspace>\\output\\verification\\public_acceptance_frozen\\integrated_acceptance.json",
-          "plan_id": "fbd9ce14-833f-4480-a86b-1a5dc3e2abca",
+          "report": "<workspace>\\output\\verification\\public_crossplatform_fixed\\design_packages\\5a5bfda0-3c22-416f-9240-49d8d4684f8d\\index.html",
+          "database": "<workspace>\\output\\verification\\public_crossplatform_fixed\\integrated_03cd8af7.sqlite3",
+          "workflow_file": "<workspace>\\output\\verification\\public_crossplatform_fixed\\integrated_acceptance.json",
+          "plan_id": "7bc85db6-7fe9-4c80-89f0-4fa3a33f8bac",
           "first_computed": 14,
           "second_reused": 14,
           "changed_computed": 11,
           "changed_reused": 3,
           "package": {
-            "calculations": "<workspace>\\output\\verification\\public_acceptance_frozen\\design_packages\\777629a6-a54f-4a3b-8966-afd1de620685\\calculations.html",
-            "definition": "<workspace>\\output\\verification\\public_acceptance_frozen\\design_packages\\777629a6-a54f-4a3b-8966-afd1de620685\\definition.json",
-            "directory": "<workspace>\\output\\verification\\public_acceptance_frozen\\design_packages\\777629a6-a54f-4a3b-8966-afd1de620685",
-            "inputs": "<workspace>\\output\\verification\\public_acceptance_frozen\\design_packages\\777629a6-a54f-4a3b-8966-afd1de620685\\inputs.json",
-            "manifest": "<workspace>\\output\\verification\\public_acceptance_frozen\\design_packages\\777629a6-a54f-4a3b-8966-afd1de620685\\manifest.json",
-            "manifest_sha256": "49013e509a07c14d4c8a8584f8307bd97a604b53344fc9dc9be97a5b2cdf4559",
-            "overview": "<workspace>\\output\\verification\\public_acceptance_frozen\\design_packages\\777629a6-a54f-4a3b-8966-afd1de620685\\index.html",
-            "results": "<workspace>\\output\\verification\\public_acceptance_frozen\\design_packages\\777629a6-a54f-4a3b-8966-afd1de620685\\results.json"
+            "calculations": "<workspace>\\output\\verification\\public_crossplatform_fixed\\design_packages\\5a5bfda0-3c22-416f-9240-49d8d4684f8d\\calculations.html",
+            "definition": "<workspace>\\output\\verification\\public_crossplatform_fixed\\design_packages\\5a5bfda0-3c22-416f-9240-49d8d4684f8d\\definition.json",
+            "directory": "<workspace>\\output\\verification\\public_crossplatform_fixed\\design_packages\\5a5bfda0-3c22-416f-9240-49d8d4684f8d",
+            "inputs": "<workspace>\\output\\verification\\public_crossplatform_fixed\\design_packages\\5a5bfda0-3c22-416f-9240-49d8d4684f8d\\inputs.json",
+            "manifest": "<workspace>\\output\\verification\\public_crossplatform_fixed\\design_packages\\5a5bfda0-3c22-416f-9240-49d8d4684f8d\\manifest.json",
+            "manifest_sha256": "5db4a036323fe61dfeca1f207e0c6ebab0d018382420a00b0be3a2c825441097",
+            "overview": "<workspace>\\output\\verification\\public_crossplatform_fixed\\design_packages\\5a5bfda0-3c22-416f-9240-49d8d4684f8d\\index.html",
+            "results": "<workspace>\\output\\verification\\public_crossplatform_fixed\\design_packages\\5a5bfda0-3c22-416f-9240-49d8d4684f8d\\results.json"
           },
           "software_version": "0.11.0"
         }
@@ -2619,7 +2619,7 @@
       "test": "tests.test_design_system.DesignExtremeTests.test_129_steps_rejected",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.343307899980573,
+      "seconds": 0.05430419999174774,
       "evidence": [],
       "error": null
     },
@@ -2627,7 +2627,7 @@
       "test": "tests.test_design_system.DesignExtremeTests.test_bad_output_path_marks_plan_incomplete",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.3952385000011418,
+      "seconds": 0.07261309999739751,
       "evidence": [],
       "error": null
     },
@@ -2635,7 +2635,7 @@
       "test": "tests.test_design_system.DesignExtremeTests.test_comparison_overflow_is_structured_error",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.4895185000204947,
+      "seconds": 0.08970650000264868,
       "evidence": [],
       "error": null
     },
@@ -2643,7 +2643,7 @@
       "test": "tests.test_design_system.DesignExtremeTests.test_constraint_failure_is_not_reported_as_clear",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.25278979999711737,
+      "seconds": 0.07327260001329705,
       "evidence": [],
       "error": null
     },
@@ -2651,7 +2651,7 @@
       "test": "tests.test_design_system.DesignExtremeTests.test_deep_reference_chain_rejected",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.1283877000096254,
+      "seconds": 0.054743000015150756,
       "evidence": [],
       "error": null
     },
@@ -2659,7 +2659,7 @@
       "test": "tests.test_design_system.DesignExtremeTests.test_money_units_not_silently_compared",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.24748319998616353,
+      "seconds": 0.0961607999925036,
       "evidence": [],
       "error": null
     },
@@ -2667,7 +2667,7 @@
       "test": "tests.test_design_system.DesignExtremeTests.test_scenario_limit_checked_before_execution",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.3178794999839738,
+      "seconds": 0.06185370002640411,
       "evidence": [],
       "error": null
     },
@@ -2675,7 +2675,7 @@
       "test": "tests.test_design_system.DesignExtremeTests.test_zero_baseline_percentage_is_null",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.4880787000001874,
+      "seconds": 0.09117390000028536,
       "evidence": [
         {
           "label": "value",
@@ -2691,7 +2691,7 @@
       "test": "tests.test_design_system.DesignFormulaTests.test_double_flow_changes_power_and_comparison",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.4822859999840148,
+      "seconds": 0.08498299997881986,
       "evidence": [
         {
           "label": "value",
@@ -2714,7 +2714,7 @@
       "test": "tests.test_design_system.DesignFormulaTests.test_equivalent_unit_override_reuses_same_calculations",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.316272600000957,
+      "seconds": 0.08996230000047944,
       "evidence": [],
       "error": null
     },
@@ -2722,7 +2722,7 @@
       "test": "tests.test_design_system.DesignFormulaTests.test_integrated_known_power_energy_and_volume",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.25930989999324083,
+      "seconds": 0.06445450001046993,
       "evidence": [
         {
           "label": "value",
@@ -2752,7 +2752,7 @@
       "test": "tests.test_design_system.DesignFormulaTests.test_two_parameter_dependency_resolves_in_order",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.34876409999560565,
+      "seconds": 0.07497499999590218,
       "evidence": [
         {
           "label": "value",
@@ -2768,7 +2768,7 @@
       "test": "tests.test_design_system.DesignInputTests.test_blueprint_failure_rolls_back_every_resource",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.4501735999947414,
+      "seconds": 0.09885089998715557,
       "evidence": [],
       "error": null
     },
@@ -2776,7 +2776,7 @@
       "test": "tests.test_design_system.DesignInputTests.test_case_owner_is_immutable",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.3706180999870412,
+      "seconds": 0.06124090001685545,
       "evidence": [],
       "error": null
     },
@@ -2784,7 +2784,7 @@
       "test": "tests.test_design_system.DesignInputTests.test_foreign_parent_run_rejected",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.2644418000127189,
+      "seconds": 0.08312200001091696,
       "evidence": [],
       "error": null
     },
@@ -2792,7 +2792,7 @@
       "test": "tests.test_design_system.DesignInputTests.test_missing_step_selector_rejected",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.12818920001154765,
+      "seconds": 0.05355069998768158,
       "evidence": [],
       "error": null
     },
@@ -2800,7 +2800,7 @@
       "test": "tests.test_design_system.DesignInputTests.test_other_case_equipment_tag_rejected",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.20976359999622218,
+      "seconds": 0.07223160000285134,
       "evidence": [],
       "error": null
     },
@@ -2808,7 +2808,7 @@
       "test": "tests.test_design_system.DesignInputTests.test_parameter_cannot_reference_calculation",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.2721478999883402,
+      "seconds": 0.0556368000106886,
       "evidence": [],
       "error": null
     },
@@ -2816,7 +2816,7 @@
       "test": "tests.test_design_system.DesignInputTests.test_parameter_cycle_rejected",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.43209260000730865,
+      "seconds": 0.05982110000331886,
       "evidence": [],
       "error": null
     },
@@ -2824,7 +2824,7 @@
       "test": "tests.test_design_system.DesignInputTests.test_parameter_lower_bound_rejected",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.45033690001582727,
+      "seconds": 0.060869599983561784,
       "evidence": [],
       "error": null
     },
@@ -2832,7 +2832,7 @@
       "test": "tests.test_design_system.DesignInputTests.test_stale_plan_revision_rejected",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.510519999981625,
+      "seconds": 0.0629956999910064,
       "evidence": [],
       "error": null
     },
@@ -2840,7 +2840,7 @@
       "test": "tests.test_design_system.DesignInputTests.test_unknown_method_input_rejected_at_save",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.3464006000140216,
+      "seconds": 0.0622051999962423,
       "evidence": [],
       "error": null
     },
@@ -2848,7 +2848,7 @@
       "test": "tests.test_design_system.DesignInputTests.test_unknown_parameter_rejected",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.39695389999542385,
+      "seconds": 0.06467170000541955,
       "evidence": [],
       "error": null
     },
@@ -2856,7 +2856,7 @@
       "test": "tests.test_design_system.DesignInputTests.test_wrong_comparison_selection_rejected",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.7001232999900822,
+      "seconds": 0.08876250000321306,
       "evidence": [],
       "error": null
     },
@@ -2864,7 +2864,7 @@
       "test": "tests.test_design_system.DesignInputTests.test_wrong_parameter_dimension_rejected",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.24727520000305958,
+      "seconds": 0.0566017999954056,
       "evidence": [],
       "error": null
     },
@@ -2872,7 +2872,7 @@
       "test": "tests.test_design_system.DesignIntegrationTests.test_case_snapshot_is_fixed_during_execution",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.369689399987692,
+      "seconds": 0.10109639997244813,
       "evidence": [
         {
           "label": "value",
@@ -2895,7 +2895,7 @@
       "test": "tests.test_design_system.DesignIntegrationTests.test_change_recalculates_only_affected_branch",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.5085168000077829,
+      "seconds": 0.088374200015096,
       "evidence": [
         {
           "label": "value",
@@ -2911,7 +2911,7 @@
       "test": "tests.test_design_system.DesignIntegrationTests.test_corrupted_cached_result_is_recomputed",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.5080556999891996,
+      "seconds": 0.09112990001449361,
       "evidence": [
         {
           "label": "value",
@@ -2927,7 +2927,7 @@
       "test": "tests.test_design_system.DesignIntegrationTests.test_failed_branch_is_resumable",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.32473869997193106,
+      "seconds": 0.0942866999830585,
       "evidence": [],
       "error": null
     },
@@ -2935,7 +2935,7 @@
       "test": "tests.test_design_system.DesignIntegrationTests.test_force_executes_every_step",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.43394260000786744,
+      "seconds": 0.08034660000703298,
       "evidence": [],
       "error": null
     },
@@ -2943,7 +2943,7 @@
       "test": "tests.test_design_system.DesignIntegrationTests.test_invalid_scenario_does_not_discard_valid_ones",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.8601345999923069,
+      "seconds": 0.08873760001733899,
       "evidence": [],
       "error": null
     },
@@ -2951,7 +2951,7 @@
       "test": "tests.test_design_system.DesignIntegrationTests.test_scenario_batch_keeps_one_data_snapshot",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.36620779999066144,
+      "seconds": 0.11845159999211319,
       "evidence": [
         {
           "label": "value",
@@ -2974,7 +2974,7 @@
       "test": "tests.test_design_system.DesignIntegrationTests.test_second_run_does_not_call_calculators",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.2180711999826599,
+      "seconds": 0.08692260002135299,
       "evidence": [],
       "error": null
     },
@@ -2982,7 +2982,7 @@
       "test": "tests.test_design_system.DesignIntegrationTests.test_typed_stream_binding_rejects_mass_volume_mismatch",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 1.0976799000054598,
+      "seconds": 0.0609831000037957,
       "evidence": [],
       "error": null
     },
@@ -2990,7 +2990,7 @@
       "test": "tests.test_design_system.DesignRegressionTests.test_existing_case_schema_migrates_without_losing_project",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.2346116999979131,
+      "seconds": 0.12605610000900924,
       "evidence": [],
       "error": null
     },
@@ -2998,7 +2998,7 @@
       "test": "tests.test_design_system.DesignRegressionTests.test_package_idempotence_and_file_integrity",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.5260213000001386,
+      "seconds": 0.2513983999961056,
       "evidence": [],
       "error": null
     },
@@ -3006,7 +3006,7 @@
       "test": "tests.test_design_system.DesignRegressionTests.test_package_manifest_changes_are_detected",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 1.247540599986678,
+      "seconds": 0.15255559998331591,
       "evidence": [],
       "error": null
     },
@@ -3014,7 +3014,7 @@
       "test": "tests.test_design_system.DesignRegressionTests.test_plan_revision_audit_and_rename_reuse",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.21487190001062118,
+      "seconds": 0.09127460001036525,
       "evidence": [],
       "error": null
     },
@@ -3022,7 +3022,7 @@
       "test": "tests.test_design_system.DesignRegressionTests.test_reports_keep_case_header_from_execution_snapshot",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.3446240999910515,
+      "seconds": 0.12519020002218895,
       "evidence": [],
       "error": null
     },
@@ -3030,7 +3030,7 @@
       "test": "tests.test_design_system.DesignRegressionTests.test_transactions_are_thread_local_and_read_snapshot_isolated",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.14733310000156052,
+      "seconds": 0.07401579999714158,
       "evidence": [],
       "error": null
     },
@@ -3038,7 +3038,7 @@
       "test": "tests.test_dwsim.DwsimEndToEndTests.test_http_snapshot_to_calculation_and_report",
       "phase": "전체 계산 실행",
       "status": "passed",
-      "seconds": 0.7731971999746747,
+      "seconds": 0.6917786999838427,
       "evidence": [
         {
           "label": "value",
@@ -3054,7 +3054,7 @@
       "test": "tests.test_dwsim.DwsimExtremeTests.test_snapshot_output_limit",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.6035252999863587,
+      "seconds": 0.06190299999434501,
       "evidence": [],
       "error": null
     },
@@ -3062,7 +3062,7 @@
       "test": "tests.test_dwsim.DwsimExtremeTests.test_timeout_terminates_worker_and_returns_clear_error",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.40795320001780055,
+      "seconds": 0.04946149999159388,
       "evidence": [],
       "error": null
     },
@@ -3070,7 +3070,7 @@
       "test": "tests.test_dwsim.DwsimFormulaTests.test_quantity_units_and_provenance_reach_existing_calculator",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.21247430000221357,
+      "seconds": 0.08352390001527965,
       "evidence": [
         {
           "label": "5 kg/s * 4200 J/(kg K) * 20 K",
@@ -3086,7 +3086,7 @@
       "test": "tests.test_dwsim.DwsimInputTests.test_cross_case_handoff_and_overlapping_inputs_rejected",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.1210127999947872,
+      "seconds": 0.07806229998823255,
       "evidence": [],
       "error": null
     },
@@ -3094,7 +3094,7 @@
       "test": "tests.test_dwsim.DwsimInputTests.test_duplicate_job_outputs_and_unknown_input_rejected",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.08012759999837726,
+      "seconds": 0.0492429000150878,
       "evidence": [],
       "error": null
     },
@@ -3102,7 +3102,7 @@
       "test": "tests.test_dwsim.DwsimInputTests.test_failed_and_nonfinite_snapshots_rejected_without_writes",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.08394240000052378,
+      "seconds": 0.04978390000178479,
       "evidence": [],
       "error": null
     },
@@ -3110,7 +3110,7 @@
       "test": "tests.test_dwsim.DwsimInputTests.test_modified_snapshot_hash_rejected",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.1431305999867618,
+      "seconds": 0.06801859999541193,
       "evidence": [],
       "error": null
     },
@@ -3118,7 +3118,7 @@
       "test": "tests.test_dwsim.DwsimIntegrationTests.test_dwsim_reference_can_feed_integrated_plan_and_reuse",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.29492129999562167,
+      "seconds": 0.09431769998627715,
       "evidence": [],
       "error": null
     },
@@ -3126,7 +3126,7 @@
       "test": "tests.test_dwsim.DwsimRegressionTests.test_worker_contract_not_engine_accuracy",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.126229899993632,
+      "seconds": 0.05338699999265373,
       "evidence": [],
       "error": null
     },
@@ -3134,7 +3134,7 @@
       "test": "tests.test_dwsim_process.ProcessEndToEndTests.test_http_complete_process_and_flow_ui_asset",
       "phase": "전체 계산 실행",
       "status": "passed",
-      "seconds": 1.9475208999938332,
+      "seconds": 0.8123760999878868,
       "evidence": [],
       "error": null
     },
@@ -3142,7 +3142,7 @@
       "test": "tests.test_dwsim_process.ProcessExtremeTests.test_native_solved_flag_cannot_hide_mass_or_heat_imbalance",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.16503490001196042,
+      "seconds": 0.09859109998797067,
       "evidence": [],
       "error": null
     },
@@ -3150,7 +3150,7 @@
       "test": "tests.test_dwsim_process.ProcessExtremeTests.test_nonfinite_coordinates_and_overflow_heat_rejected",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.12572089998866431,
+      "seconds": 0.07371349999448285,
       "evidence": [],
       "error": null
     },
@@ -3158,7 +3158,7 @@
       "test": "tests.test_dwsim_process.ProcessFormulaTests.test_global_mass_and_component_balances_have_independent_references",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.1154975000245031,
+      "seconds": 0.058736100007081404,
       "evidence": [
         {
           "label": "value",
@@ -3181,7 +3181,7 @@
       "test": "tests.test_dwsim_process.ProcessFormulaTests.test_hot_water_and_mechanical_work_are_in_global_heat_boundary",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.11746410001069307,
+      "seconds": 0.05757940001785755,
       "evidence": [
         {
           "label": "value",
@@ -3197,7 +3197,7 @@
       "test": "tests.test_dwsim_process.ProcessInputTests.test_capture_flag_must_be_boolean",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.22139920000336133,
+      "seconds": 0.05738099999143742,
       "evidence": [],
       "error": null
     },
@@ -3205,7 +3205,7 @@
       "test": "tests.test_dwsim_process.ProcessInputTests.test_disconnected_flow_and_wrong_heat_exchanger_ports_rejected",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.2329324999882374,
+      "seconds": 0.05654829999548383,
       "evidence": [],
       "error": null
     },
@@ -3213,7 +3213,7 @@
       "test": "tests.test_dwsim_process.ProcessInputTests.test_malformed_or_duplicate_graph_cannot_enter_snapshot_db",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.24340269999811426,
+      "seconds": 0.059879699983866885,
       "evidence": [],
       "error": null
     },
@@ -3221,7 +3221,7 @@
       "test": "tests.test_dwsim_process.ProcessInputTests.test_missing_units_and_incompatible_process_conditions",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.20606490000500344,
+      "seconds": 0.05976380000356585,
       "evidence": [],
       "error": null
     },
@@ -3229,7 +3229,7 @@
       "test": "tests.test_dwsim_process.ProcessIntegrationTests.test_all_units_and_streams_are_same_native_graph",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.7791262000100687,
+      "seconds": 0.1828754000016488,
       "evidence": [],
       "error": null
     },
@@ -3237,7 +3237,7 @@
       "test": "tests.test_dwsim_process.ProcessIntegrationTests.test_failed_scenario_and_valid_process_results_remain_distinct",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.6366926000046078,
+      "seconds": 0.15782359999138862,
       "evidence": [],
       "error": null
     },
@@ -3245,7 +3245,7 @@
       "test": "tests.test_dwsim_process.ProcessIntegrationTests.test_uncalculated_intermediate_unit_blocks_handoff",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.3909583000058774,
+      "seconds": 0.09718080001766793,
       "evidence": [],
       "error": null
     },
@@ -3253,7 +3253,7 @@
       "test": "tests.test_dwsim_process.ProcessRegressionTests.test_process_reference_keeps_topology_and_version_after_input_edits",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.39897360000759363,
+      "seconds": 0.12893889998667873,
       "evidence": [],
       "error": null
     },
@@ -3261,7 +3261,7 @@
       "test": "tests.test_dwsim_process.ProcessRegressionTests.test_report_contains_ports_stream_states_and_balance_audit",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.3931258000084199,
+      "seconds": 0.14776339998934418,
       "evidence": [],
       "error": null
     },
@@ -3269,7 +3269,7 @@
       "test": "tests.test_dwsim_workbench.WorkbenchEndToEndTests.test_async_http_run_poll_report_history_and_plan",
       "phase": "전체 계산 실행",
       "status": "passed",
-      "seconds": 1.2698481999977957,
+      "seconds": 0.7636593999923207,
       "evidence": [],
       "error": null
     },
@@ -3277,7 +3277,7 @@
       "test": "tests.test_dwsim_workbench.WorkbenchExtremeTests.test_comparison_overflow_does_not_crash_job",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.15139799998723902,
+      "seconds": 0.06312169999000616,
       "evidence": [],
       "error": null
     },
@@ -3285,7 +3285,7 @@
       "test": "tests.test_dwsim_workbench.WorkbenchExtremeTests.test_native_failure_keeps_other_results_and_no_false_comparison",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.3417399000027217,
+      "seconds": 0.09617010000511073,
       "evidence": [],
       "error": null
     },
@@ -3293,7 +3293,7 @@
       "test": "tests.test_dwsim_workbench.WorkbenchExtremeTests.test_overflow_values_and_queue_capacity",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.26557049999246374,
+      "seconds": 0.0802069999917876,
       "evidence": [],
       "error": null
     },
@@ -3301,7 +3301,7 @@
       "test": "tests.test_dwsim_workbench.WorkbenchFormulaTests.test_comparison_converts_units_and_handles_zero_baseline",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.18678540000109933,
+      "seconds": 0.04506150001543574,
       "evidence": [
         {
           "label": "value",
@@ -3331,7 +3331,7 @@
       "test": "tests.test_dwsim_workbench.WorkbenchFormulaTests.test_distillation_duty_signs_and_fraction_are_explicit",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.15912490000482649,
+      "seconds": 0.04401539999525994,
       "evidence": [
         {
           "label": "value",
@@ -3347,7 +3347,7 @@
       "test": "tests.test_dwsim_workbench.WorkbenchFormulaTests.test_pressure_and_temperature_units_normalize",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.1496548000141047,
+      "seconds": 0.04678279999643564,
       "evidence": [
         {
           "label": "value",
@@ -3377,7 +3377,7 @@
       "test": "tests.test_dwsim_workbench.WorkbenchInputTests.test_invalid_scenario_is_recorded_and_valid_branches_continue",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.3811802999989595,
+      "seconds": 0.11343459997442551,
       "evidence": [],
       "error": null
     },
@@ -3385,7 +3385,7 @@
       "test": "tests.test_dwsim_workbench.WorkbenchInputTests.test_missing_units_wrong_dimensions_and_unknown_controls_rejected",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.10856890000286512,
+      "seconds": 0.061737899988656864,
       "evidence": [],
       "error": null
     },
@@ -3393,7 +3393,7 @@
       "test": "tests.test_dwsim_workbench.WorkbenchInputTests.test_scenario_limits_names_and_unknown_preset",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.11743909999495372,
+      "seconds": 0.06066719998489134,
       "evidence": [],
       "error": null
     },
@@ -3401,7 +3401,7 @@
       "test": "tests.test_dwsim_workbench.WorkbenchIntegrationTests.test_changed_native_model_is_rejected_before_saving_reference",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.142807999975048,
+      "seconds": 0.0778989999962505,
       "evidence": [],
       "error": null
     },
@@ -3409,7 +3409,7 @@
       "test": "tests.test_dwsim_workbench.WorkbenchIntegrationTests.test_engine_version_changes_cannot_mix_comparisons",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.40392690000589937,
+      "seconds": 0.10012670001015067,
       "evidence": [],
       "error": null
     },
@@ -3417,7 +3417,7 @@
       "test": "tests.test_dwsim_workbench.WorkbenchIntegrationTests.test_four_equipment_handoffs_create_reusable_plans",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 1.7595113999850582,
+      "seconds": 0.5639794000016991,
       "evidence": [],
       "error": null
     },
@@ -3425,7 +3425,7 @@
       "test": "tests.test_dwsim_workbench.WorkbenchRegressionTests.test_report_escapes_scenario_and_preserves_case_snapshot",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.5887279000016861,
+      "seconds": 0.12699719998636283,
       "evidence": [],
       "error": null
     },
@@ -3433,7 +3433,7 @@
       "test": "tests.test_dwsim_workbench.WorkbenchRegressionTests.test_restart_marks_incomplete_job_and_preserves_completed_results",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.33678519999375567,
+      "seconds": 0.1077151000208687,
       "evidence": [],
       "error": null
     },
@@ -3441,7 +3441,7 @@
       "test": "tests.test_e2e.EndToEndTests.test_cli_full_workflow_and_readback",
       "phase": "전체 계산 실행",
       "status": "passed",
-      "seconds": 1.7918013000162318,
+      "seconds": 0.9894768999947701,
       "evidence": [],
       "error": null
     },
@@ -3449,7 +3449,7 @@
       "test": "tests.test_e2e.EndToEndTests.test_full_workflow_database_and_report",
       "phase": "전체 계산 실행",
       "status": "passed",
-      "seconds": 1.7403621000121348,
+      "seconds": 0.2945917000179179,
       "evidence": [
         {
           "label": "value",
@@ -3486,12 +3486,12 @@
       "test": "tests.test_e2e.EndToEndTests.test_persistent_acceptance_artifacts",
       "phase": "전체 계산 실행",
       "status": "passed",
-      "seconds": 1.6718117999844253,
+      "seconds": 0.34813840000424534,
       "evidence": [
         {
-          "workflow_id": "4697bfc3-1224-4081-8cc1-021bdc6fd3a8",
-          "database": "<workspace>\\output\\verification\\public_acceptance_frozen\\acceptance_d6acba33.sqlite3",
-          "report": "<workspace>\\output\\verification\\public_acceptance_frozen\\calculation_4697bfc3.html",
+          "workflow_id": "d3ee6979-e9bc-4619-b818-6b9327f9acc6",
+          "database": "<workspace>\\output\\verification\\public_crossplatform_fixed\\acceptance_33806c02.sqlite3",
+          "report": "<workspace>\\output\\verification\\public_crossplatform_fixed\\calculation_d3ee6979.html",
           "outputs": {
             "pipe": {
               "darcy_friction_factor": 0.019501922294520514,
@@ -3582,7 +3582,7 @@
       "test": "tests.test_e2e.EndToEndTests.test_real_http_api_roundtrip",
       "phase": "전체 계산 실행",
       "status": "passed",
-      "seconds": 0.9241605999995954,
+      "seconds": 0.6105619000154547,
       "evidence": [
         {
           "label": "value",
@@ -3598,7 +3598,7 @@
       "test": "tests.test_extreme.ExtremeValueTests.test_capex_underflow_is_error",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.00040240000816993415,
+      "seconds": 0.00036540001747198403,
       "evidence": [],
       "error": null
     },
@@ -3606,7 +3606,7 @@
       "test": "tests.test_extreme.ExtremeValueTests.test_cost_intermediate_ratio_underflow",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.0004921999934595078,
+      "seconds": 0.0005871000175829977,
       "evidence": [
         {
           "label": "value",
@@ -3622,7 +3622,7 @@
       "test": "tests.test_extreme.ExtremeValueTests.test_gravity_head_does_not_create_negative_motor_power",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.00038869999116286635,
+      "seconds": 0.0003650000144261867,
       "evidence": [
         {
           "label": "value",
@@ -3638,7 +3638,7 @@
       "test": "tests.test_extreme.ExtremeValueTests.test_integer_does_not_round",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.00035930000012740493,
+      "seconds": 0.00012089998926967382,
       "evidence": [],
       "error": null
     },
@@ -3646,7 +3646,7 @@
       "test": "tests.test_extreme.ExtremeValueTests.test_intermediate_underflow_recovered",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.0002727000101003796,
+      "seconds": 0.0001115999766625464,
       "evidence": [
         {
           "label": "value",
@@ -3662,7 +3662,7 @@
       "test": "tests.test_extreme.ExtremeValueTests.test_laminar_upper_boundary",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.0003589999978430569,
+      "seconds": 0.00014799999189563096,
       "evidence": [],
       "error": null
     },
@@ -3670,7 +3670,7 @@
       "test": "tests.test_extreme.ExtremeValueTests.test_large_lmtd_avoids_average_overflow",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.00036509998608380556,
+      "seconds": 0.00013459997717291117,
       "evidence": [
         {
           "label": "value",
@@ -3693,7 +3693,7 @@
       "test": "tests.test_extreme.ExtremeValueTests.test_large_tank_geometry_remains_finite",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.00028150001890026033,
+      "seconds": 9.310001041740179e-05,
       "evidence": [
         {
           "label": "value",
@@ -3709,7 +3709,7 @@
       "test": "tests.test_extreme.ExtremeValueTests.test_negative_available_npsh_is_flagged",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.00044319999869912863,
+      "seconds": 0.00011980000999756157,
       "evidence": [],
       "error": null
     },
@@ -3717,7 +3717,7 @@
       "test": "tests.test_extreme.ExtremeValueTests.test_no_duty_exact_zero",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.00025339997955597937,
+      "seconds": 8.090000483207405e-05,
       "evidence": [
         {
           "label": "value",
@@ -3733,7 +3733,7 @@
       "test": "tests.test_extreme.ExtremeValueTests.test_nonfinite_input",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.0002142000012099743,
+      "seconds": 7.000000914558768e-05,
       "evidence": [],
       "error": null
     },
@@ -3741,7 +3741,7 @@
       "test": "tests.test_extreme.ExtremeValueTests.test_nonzero_underflow_is_error",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.00021719999494962394,
+      "seconds": 5.329999839887023e-05,
       "evidence": [],
       "error": null
     },
@@ -3749,7 +3749,7 @@
       "test": "tests.test_extreme.ExtremeValueTests.test_opex_underflow_is_error",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.00023629999486729503,
+      "seconds": 7.56000226829201e-05,
       "evidence": [],
       "error": null
     },
@@ -3757,7 +3757,7 @@
       "test": "tests.test_extreme.ExtremeValueTests.test_result_overflow_is_error",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.00016840000171214342,
+      "seconds": 0.00012879999121651053,
       "evidence": [],
       "error": null
     },
@@ -3765,7 +3765,7 @@
       "test": "tests.test_extreme.ExtremeValueTests.test_split_underflow_is_error",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.0002069000038318336,
+      "seconds": 6.079999729990959e-05,
       "evidence": [],
       "error": null
     },
@@ -3773,7 +3773,7 @@
       "test": "tests.test_extreme.ExtremeValueTests.test_tiny_pipe_does_not_silently_become_zero",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.0006579999753739685,
+      "seconds": 0.00011930000619031489,
       "evidence": [],
       "error": null
     },
@@ -3781,7 +3781,7 @@
       "test": "tests.test_extreme.ExtremeValueTests.test_tiny_reactant_shortage_not_clamped_away",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.0003496999852359295,
+      "seconds": 7.249999907799065e-05,
       "evidence": [],
       "error": null
     },
@@ -3789,7 +3789,7 @@
       "test": "tests.test_extreme.ExtremeValueTests.test_tiny_representable_duty",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.0002812999882735312,
+      "seconds": 6.580000626854599e-05,
       "evidence": [
         {
           "label": "value",
@@ -3805,7 +3805,7 @@
       "test": "tests.test_extreme.ExtremeValueTests.test_trace_component_underflow_is_error",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.00016700002015568316,
+      "seconds": 3.539997851476073e-05,
       "evidence": [],
       "error": null
     },
@@ -3813,7 +3813,7 @@
       "test": "tests.test_extreme.ExtremeValueTests.test_transition_boundary_rejected",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.0003942999755963683,
+      "seconds": 8.899997919797897e-05,
       "evidence": [],
       "error": null
     },
@@ -3821,7 +3821,7 @@
       "test": "tests.test_extreme.ExtremeValueTests.test_turbulent_boundary_accepted",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.0003771000192500651,
+      "seconds": 9.710001177154481e-05,
       "evidence": [],
       "error": null
     },
@@ -3829,7 +3829,7 @@
       "test": "tests.test_extreme.ExtremeValueTests.test_unit_conversion_underflow_is_error",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.0001708999916445464,
+      "seconds": 4.3100008042529225e-05,
       "evidence": [],
       "error": null
     },
@@ -3837,7 +3837,7 @@
       "test": "tests.test_extreme.ExtremeValueTests.test_unrepresentable_cost_is_error",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.00023269999655894935,
+      "seconds": 5.549998604692519e-05,
       "evidence": [],
       "error": null
     },
@@ -3845,7 +3845,7 @@
       "test": "tests.test_extreme.ExtremeValueTests.test_utility_underflow_is_error",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.00013950001448392868,
+      "seconds": 3.0499999411404133e-05,
       "evidence": [],
       "error": null
     },
@@ -3853,7 +3853,7 @@
       "test": "tests.test_formula.FormulaTests.test_capex_bases",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0003561000048648566,
+      "seconds": 8.449997403658926e-05,
       "evidence": [
         {
           "label": "value",
@@ -3897,7 +3897,7 @@
       "test": "tests.test_formula.FormulaTests.test_colebrook_independent_root",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0005551000067498535,
+      "seconds": 0.00010820000898092985,
       "evidence": [
         {
           "label": "value",
@@ -3913,7 +3913,7 @@
       "test": "tests.test_formula.FormulaTests.test_cooling_sign",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0002747999969869852,
+      "seconds": 5.950001650489867e-05,
       "evidence": [
         {
           "label": "value",
@@ -3936,7 +3936,7 @@
       "test": "tests.test_formula.FormulaTests.test_cost_corrections",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.00036979999276809394,
+      "seconds": 8.110000635497272e-05,
       "evidence": [
         {
           "label": "value",
@@ -3952,7 +3952,7 @@
       "test": "tests.test_formula.FormulaTests.test_cost_square_root",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.00030079999123699963,
+      "seconds": 6.340001709759235e-05,
       "evidence": [
         {
           "label": "value",
@@ -3968,7 +3968,7 @@
       "test": "tests.test_formula.FormulaTests.test_exchanger_equal_end_differences",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.000371000001905486,
+      "seconds": 6.009999196976423e-05,
       "evidence": [
         {
           "label": "value",
@@ -3991,7 +3991,7 @@
       "test": "tests.test_formula.FormulaTests.test_exchanger_unequal_end_differences",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.00029689999064430594,
+      "seconds": 5.9999991208314896e-05,
       "evidence": [
         {
           "label": "value",
@@ -4007,7 +4007,7 @@
       "test": "tests.test_formula.FormulaTests.test_freezing_temperature",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.00019720001728273928,
+      "seconds": 4.320000880397856e-05,
       "evidence": [
         {
           "label": "value",
@@ -4023,7 +4023,7 @@
       "test": "tests.test_formula.FormulaTests.test_gauge_absolute",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.00018859998090192676,
+      "seconds": 3.9700011257082224e-05,
       "evidence": [
         {
           "label": "value",
@@ -4039,7 +4039,7 @@
       "test": "tests.test_formula.FormulaTests.test_latent_heat",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.00025409998488612473,
+      "seconds": 6.150000263005495e-05,
       "evidence": [
         {
           "label": "value",
@@ -4055,7 +4055,7 @@
       "test": "tests.test_formula.FormulaTests.test_length_definition",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0001832999987527728,
+      "seconds": 3.899997682310641e-05,
       "evidence": [
         {
           "label": "value",
@@ -4071,7 +4071,7 @@
       "test": "tests.test_formula.FormulaTests.test_mixture",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0002668000233825296,
+      "seconds": 6.140000186860561e-05,
       "evidence": [
         {
           "label": "value",
@@ -4108,7 +4108,7 @@
       "test": "tests.test_formula.FormulaTests.test_npsh",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0004039000195916742,
+      "seconds": 8.53999808896333e-05,
       "evidence": [
         {
           "label": "value",
@@ -4131,7 +4131,7 @@
       "test": "tests.test_formula.FormulaTests.test_opex",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.00030380001408047974,
+      "seconds": 7.079998613335192e-05,
       "evidence": [
         {
           "label": "value",
@@ -4154,7 +4154,7 @@
       "test": "tests.test_formula.FormulaTests.test_pipe_hagen_poiseuille",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0003149000112898648,
+      "seconds": 7.070001447573304e-05,
       "evidence": [
         {
           "label": "value",
@@ -4191,7 +4191,7 @@
       "test": "tests.test_formula.FormulaTests.test_pipe_minor_losses",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0003173000004608184,
+      "seconds": 7.119998917914927e-05,
       "evidence": [
         {
           "label": "value",
@@ -4214,7 +4214,7 @@
       "test": "tests.test_formula.FormulaTests.test_pump_ten_metre_head",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0002899000246543437,
+      "seconds": 6.660001236014068e-05,
       "evidence": [
         {
           "label": "value",
@@ -4251,7 +4251,7 @@
       "test": "tests.test_formula.FormulaTests.test_sensible_heat",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0002581000153440982,
+      "seconds": 4.7999987145885825e-05,
       "evidence": [
         {
           "label": "value",
@@ -4267,7 +4267,7 @@
       "test": "tests.test_formula.FormulaTests.test_split",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0002610000083222985,
+      "seconds": 5.840000812895596e-05,
       "evidence": [
         {
           "label": "value",
@@ -4290,7 +4290,7 @@
       "test": "tests.test_formula.FormulaTests.test_stoichiometric_conversion",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.000441400014096871,
+      "seconds": 9.349998435936868e-05,
       "evidence": [
         {
           "label": "H2",
@@ -4327,7 +4327,7 @@
       "test": "tests.test_formula.FormulaTests.test_tank_geometry",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.00024140000459738076,
+      "seconds": 5.5500015150755644e-05,
       "evidence": [
         {
           "label": "value",
@@ -4350,7 +4350,7 @@
       "test": "tests.test_formula.FormulaTests.test_tank_residence",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0002634999982547015,
+      "seconds": 5.840000812895596e-05,
       "evidence": [
         {
           "label": "value",
@@ -4366,7 +4366,7 @@
       "test": "tests.test_formula.FormulaTests.test_utility_quantities",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0002632999967318028,
+      "seconds": 6.359998951666057e-05,
       "evidence": [
         {
           "label": "value",
@@ -4403,7 +4403,7 @@
       "test": "tests.test_input.InputValidationTests.test_bool_number",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0001714999962132424,
+      "seconds": 3.500000457279384e-05,
       "evidence": [
         {
           "method": "hydraulics.pipe",
@@ -4420,7 +4420,7 @@
       "test": "tests.test_input.InputValidationTests.test_both_flow_bases",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.00013079997734166682,
+      "seconds": 2.500001573935151e-05,
       "evidence": [
         {
           "method": "hydraulics.pipe",
@@ -4437,7 +4437,7 @@
       "test": "tests.test_input.InputValidationTests.test_compact_date_format",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.00015619999612681568,
+      "seconds": 3.0199997127056122e-05,
       "evidence": [
         {
           "method": "cost.equipment",
@@ -4454,7 +4454,7 @@
       "test": "tests.test_input.InputValidationTests.test_cooling_without_water_data",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.00012509999214671552,
+      "seconds": 2.5600020308047533e-05,
       "evidence": [
         {
           "method": "utilities.demand",
@@ -4471,7 +4471,7 @@
       "test": "tests.test_input.InputValidationTests.test_currency_without_fx",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.00016770002548582852,
+      "seconds": 3.229998401366174e-05,
       "evidence": [
         {
           "method": "cost.equipment",
@@ -4488,7 +4488,7 @@
       "test": "tests.test_input.InputValidationTests.test_date_without_index",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.00015269999857991934,
+      "seconds": 2.9199989512562752e-05,
       "evidence": [
         {
           "method": "cost.equipment",
@@ -4505,7 +4505,7 @@
       "test": "tests.test_input.InputValidationTests.test_efficiency_above_one",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0001272000081371516,
+      "seconds": 2.5899993488565087e-05,
       "evidence": [
         {
           "method": "pump.size",
@@ -4522,7 +4522,7 @@
       "test": "tests.test_input.InputValidationTests.test_fractional_tank_count",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.00011650001397356391,
+      "seconds": 2.5599991204217076e-05,
       "evidence": [
         {
           "method": "tank.size",
@@ -4539,7 +4539,7 @@
       "test": "tests.test_input.InputValidationTests.test_gauge_for_pressure_loss",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.00012260000221431255,
+      "seconds": 2.440001117065549e-05,
       "evidence": [
         {
           "method": "pump.size",
@@ -4556,7 +4556,7 @@
       "test": "tests.test_input.InputValidationTests.test_incompatible_tank_inputs",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.00012360000982880592,
+      "seconds": 1.759998849593103e-05,
       "evidence": [
         {
           "method": "tank.size",
@@ -4573,7 +4573,7 @@
       "test": "tests.test_input.InputValidationTests.test_insufficient_reactant",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0005529999907594174,
+      "seconds": 5.0799979362636805e-05,
       "evidence": [
         {
           "method": "balance.reaction",
@@ -4590,7 +4590,15 @@
       "test": "tests.test_input.InputValidationTests.test_json_duplicate_key",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0006634999881498516,
+      "seconds": 3.8700003642588854e-05,
+      "evidence": [],
+      "error": null
+    },
+    {
+      "test": "tests.test_input.InputValidationTests.test_json_explicit_depth_bound_ignores_quoted_escaped_brackets",
+      "phase": "입력 검사",
+      "status": "passed",
+      "seconds": 0.0003323000273667276,
       "evidence": [],
       "error": null
     },
@@ -4598,7 +4606,7 @@
       "test": "tests.test_input.InputValidationTests.test_json_float_overflow",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0008694999851286411,
+      "seconds": 2.5800021830946207e-05,
       "evidence": [],
       "error": null
     },
@@ -4606,7 +4614,7 @@
       "test": "tests.test_input.InputValidationTests.test_json_nan",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.000531300000147894,
+      "seconds": 2.2799998987466097e-05,
       "evidence": [],
       "error": null
     },
@@ -4614,7 +4622,7 @@
       "test": "tests.test_input.InputValidationTests.test_latent_fraction_without_heat",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0005531000206246972,
+      "seconds": 9.790001786313951e-05,
       "evidence": [
         {
           "method": "thermal.duty",
@@ -4631,7 +4639,7 @@
       "test": "tests.test_input.InputValidationTests.test_mass_fractions_not_unity",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0004178999806754291,
+      "seconds": 2.8000009479001164e-05,
       "evidence": [
         {
           "method": "balance.mix",
@@ -4650,7 +4658,7 @@
       "test": "tests.test_input.InputValidationTests.test_missing_gauge_reference",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0004158999945502728,
+      "seconds": 2.47000134550035e-05,
       "evidence": [
         {
           "method": "pump.size",
@@ -4667,7 +4675,7 @@
       "test": "tests.test_input.InputValidationTests.test_missing_required",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0008843000105116516,
+      "seconds": 1.8999999156221747e-05,
       "evidence": [
         {
           "method": "hydraulics.pipe",
@@ -4684,7 +4692,7 @@
       "test": "tests.test_input.InputValidationTests.test_missing_unit_in_quantity",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.000645300024189055,
+      "seconds": 2.5299988919869065e-05,
       "evidence": [
         {
           "method": "hydraulics.pipe",
@@ -4703,7 +4711,7 @@
       "test": "tests.test_input.InputValidationTests.test_missing_value_in_quantity",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.00013979998766444623,
+      "seconds": 2.2099993657320738e-05,
       "evidence": [
         {
           "method": "hydraulics.pipe",
@@ -4722,7 +4730,7 @@
       "test": "tests.test_input.InputValidationTests.test_negative_absolute_temperature",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.00015959999291226268,
+      "seconds": 2.509998739697039e-05,
       "evidence": [
         {
           "method": "thermal.duty",
@@ -4739,7 +4747,7 @@
       "test": "tests.test_input.InputValidationTests.test_negative_flow",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.00011779999476857483,
+      "seconds": 2.1800020476803184e-05,
       "evidence": [
         {
           "method": "hydraulics.pipe",
@@ -4756,7 +4764,7 @@
       "test": "tests.test_input.InputValidationTests.test_negative_viscosity",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.00010609999299049377,
+      "seconds": 1.8499995348975062e-05,
       "evidence": [
         {
           "method": "hydraulics.pipe",
@@ -4773,7 +4781,7 @@
       "test": "tests.test_input.InputValidationTests.test_npsh_without_vapor",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.00022839999292045832,
+      "seconds": 4.279997665435076e-05,
       "evidence": [
         {
           "method": "pump.size",
@@ -4790,7 +4798,7 @@
       "test": "tests.test_input.InputValidationTests.test_out_of_capacity_range",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0002057999954558909,
+      "seconds": 3.8799975300207734e-05,
       "evidence": [
         {
           "method": "cost.equipment",
@@ -4807,7 +4815,7 @@
       "test": "tests.test_input.InputValidationTests.test_roughness_exceeds_diameter_laminar",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0001841000048443675,
+      "seconds": 2.889998722821474e-05,
       "evidence": [
         {
           "method": "hydraulics.pipe",
@@ -4824,7 +4832,7 @@
       "test": "tests.test_input.InputValidationTests.test_split_fractions_not_unity",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.00015669999993406236,
+      "seconds": 2.9600021662190557e-05,
       "evidence": [
         {
           "method": "balance.split",
@@ -4843,7 +4851,7 @@
       "test": "tests.test_input.InputValidationTests.test_string_number",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.00010599999222904444,
+      "seconds": 1.930000144056976e-05,
       "evidence": [
         {
           "method": "hydraulics.pipe",
@@ -4860,7 +4868,7 @@
       "test": "tests.test_input.InputValidationTests.test_temperature_cross",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.00013470000703819096,
+      "seconds": 2.5699991965666413e-05,
       "evidence": [
         {
           "method": "thermal.exchanger",
@@ -4877,7 +4885,7 @@
       "test": "tests.test_input.InputValidationTests.test_unbalanced_reaction",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.00020760000916197896,
+      "seconds": 3.9300008211284876e-05,
       "evidence": [
         {
           "method": "balance.reaction",
@@ -4896,7 +4904,7 @@
       "test": "tests.test_input.InputValidationTests.test_unknown_input",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0005684999923687428,
+      "seconds": 4.4500018702819943e-05,
       "evidence": [
         {
           "method": "hydraulics.pipe",
@@ -4917,7 +4925,7 @@
       "test": "tests.test_input.InputValidationTests.test_wrong_dimension",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.00044010000419802964,
+      "seconds": 2.269999822601676e-05,
       "evidence": [
         {
           "method": "hydraulics.pipe",
@@ -4934,7 +4942,7 @@
       "test": "tests.test_input.InputValidationTests.test_zero_diameter",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0003355999942868948,
+      "seconds": 2.1500018192455173e-05,
       "evidence": [
         {
           "method": "hydraulics.pipe",
@@ -4951,7 +4959,7 @@
       "test": "tests.test_input.InputValidationTests.test_zero_efficiency",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0003687000134959817,
+      "seconds": 2.340000355616212e-05,
       "evidence": [
         {
           "method": "pump.size",
@@ -4968,7 +4976,7 @@
       "test": "tests.test_input.InputValidationTests.test_zero_u",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.000905699998838827,
+      "seconds": 2.169999061152339e-05,
       "evidence": [
         {
           "method": "thermal.exchanger",
@@ -4985,7 +4993,7 @@
       "test": "tests.test_input.InputValidationTests.test_zero_working_fraction",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.00043819998973049223,
+      "seconds": 1.9499973859637976e-05,
       "evidence": [
         {
           "method": "tank.size",
@@ -5002,7 +5010,7 @@
       "test": "tests.test_integration.IntegrationTests.test_cross_case_connection_rejected",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.4454925000027288,
+      "seconds": 0.09263349999673665,
       "evidence": [],
       "error": null
     },
@@ -5010,7 +5018,7 @@
       "test": "tests.test_integration.IntegrationTests.test_cross_currency_reference_rejected",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.6077997999964282,
+      "seconds": 0.10125079998397268,
       "evidence": [],
       "error": null
     },
@@ -5018,7 +5026,7 @@
       "test": "tests.test_integration.IntegrationTests.test_cycle_rejected_before_execution",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.24552950001088902,
+      "seconds": 0.04858890001196414,
       "evidence": [],
       "error": null
     },
@@ -5026,7 +5034,7 @@
       "test": "tests.test_integration.IntegrationTests.test_failed_step_blocks_only_dependents",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.40318609998212196,
+      "seconds": 0.13425879998249002,
       "evidence": [],
       "error": null
     },
@@ -5034,7 +5042,7 @@
       "test": "tests.test_integration.IntegrationTests.test_missing_reference_is_recorded_failure",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.28085029998328537,
+      "seconds": 0.06532269998569973,
       "evidence": [],
       "error": null
     },
@@ -5042,7 +5050,7 @@
       "test": "tests.test_integration.IntegrationTests.test_nested_reference_preserves_dimension",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.5337168000114616,
+      "seconds": 0.0984415999846533,
       "evidence": [],
       "error": null
     },
@@ -5050,7 +5058,7 @@
       "test": "tests.test_integration.IntegrationTests.test_non_si_volume_flow_reference",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.5282957000017632,
+      "seconds": 0.09837089999928139,
       "evidence": [
         {
           "label": "value",
@@ -5066,7 +5074,7 @@
       "test": "tests.test_integration.IntegrationTests.test_percent_reference_preserves_scale",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.5149614000110887,
+      "seconds": 0.11212969999178313,
       "evidence": [
         {
           "label": "value",
@@ -5082,7 +5090,7 @@
       "test": "tests.test_integration.IntegrationTests.test_property_snapshot_and_normalization",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.41908479999983683,
+      "seconds": 0.07829279999714345,
       "evidence": [
         {
           "label": "value",
@@ -5098,7 +5106,7 @@
       "test": "tests.test_integration.IntegrationTests.test_reference_revision_snapshot_is_immutable",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.2941651000001002,
+      "seconds": 0.07548959998530336,
       "evidence": [
         {
           "label": "value",
@@ -5114,7 +5122,7 @@
       "test": "tests.test_integration.IntegrationTests.test_source_run_ids_preserved",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.5303003000153694,
+      "seconds": 0.09563369999523275,
       "evidence": [],
       "error": null
     },
@@ -5122,7 +5130,7 @@
       "test": "tests.test_integration.IntegrationTests.test_wrong_dimension_between_modules_rejected",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.38014570000814274,
+      "seconds": 0.09434879999025725,
       "evidence": [],
       "error": null
     },
@@ -5130,7 +5138,7 @@
       "test": "tests.test_refinement.RefinementEndToEndTests.test_http_fixed_process_to_risk_comparison_and_report",
       "phase": "전체 계산 실행",
       "status": "passed",
-      "seconds": 1.8623306000081357,
+      "seconds": 0.7773818999994546,
       "evidence": [],
       "error": null
     },
@@ -5138,7 +5146,7 @@
       "test": "tests.test_refinement.RefinementExtremeTests.test_high_ntu_small_ntu_and_fouling_limits",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.003136000013910234,
+      "seconds": 0.0011405000113882124,
       "evidence": [
         {
           "label": "value",
@@ -5161,7 +5169,7 @@
       "test": "tests.test_refinement.RefinementExtremeTests.test_singular_perfect_correlation_and_seed_repeatability",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.12929480001912452,
+      "seconds": 0.02374279999639839,
       "evidence": [
         {
           "label": "value",
@@ -5310,7 +5318,7 @@
       "test": "tests.test_refinement.RefinementExtremeTests.test_temperature_validity_and_step_budget_reject_unresolved_reactor",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.005235500022536144,
+      "seconds": 0.0012672999873757362,
       "evidence": [],
       "error": null
     },
@@ -5318,7 +5326,7 @@
       "test": "tests.test_refinement.RefinementExtremeTests.test_workflow_step_boundary_preserves_finite_limit",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.008489100000588223,
+      "seconds": 0.0009214000019710511,
       "evidence": [],
       "error": null
     },
@@ -5326,7 +5334,7 @@
       "test": "tests.test_refinement.RefinementFormulaTests.test_cooling_only_exponential_solution_and_refinement",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.01264249999076128,
+      "seconds": 0.001588000013725832,
       "evidence": [
         {
           "label": "value",
@@ -5342,7 +5350,7 @@
       "test": "tests.test_refinement.RefinementFormulaTests.test_correlated_risk_matches_evaluated_sample_and_mean",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.07564840000122786,
+      "seconds": 0.02266280000912957,
       "evidence": [
         {
           "label": "value",
@@ -5372,7 +5380,7 @@
       "test": "tests.test_refinement.RefinementFormulaTests.test_nonisothermal_adiabatic_first_order_analytic_solution",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.004574099992169067,
+      "seconds": 0.0010380999883636832,
       "evidence": [
         {
           "label": "value",
@@ -5416,7 +5424,7 @@
       "test": "tests.test_refinement.RefinementFormulaTests.test_ntu_equal_capacity_hand_solution",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0014120000123512,
+      "seconds": 0.00017740001203492284,
       "evidence": [
         {
           "label": "value",
@@ -5481,7 +5489,7 @@
       "test": "tests.test_refinement.RefinementFormulaTests.test_pure_latent_matching_and_cross_pinch",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.001870100008090958,
+      "seconds": 0.00026309999520890415,
       "evidence": [
         {
           "label": "value",
@@ -5532,7 +5540,7 @@
       "test": "tests.test_refinement.RefinementInputTests.test_correlation_symmetry_psd_and_forbidden_paths",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.009050499997101724,
+      "seconds": 0.0009257000056095421,
       "evidence": [],
       "error": null
     },
@@ -5540,7 +5548,7 @@
       "test": "tests.test_refinement.RefinementInputTests.test_discontinuous_segments_and_wrong_units_rejected",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0011744999792426825,
+      "seconds": 0.0001204000145662576,
       "evidence": [],
       "error": null
     },
@@ -5548,7 +5556,7 @@
       "test": "tests.test_refinement.RefinementInputTests.test_optimization_missing_paths_and_limits",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0008591999940108508,
+      "seconds": 9.899999713525176e-05,
       "evidence": [],
       "error": null
     },
@@ -5556,7 +5564,7 @@
       "test": "tests.test_refinement.RefinementIntegrationTests.test_multivariable_constraints_exclude_high_duty_candidate",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.2915505999990273,
+      "seconds": 0.04921040000044741,
       "evidence": [
         {
           "label": "value",
@@ -5572,7 +5580,7 @@
       "test": "tests.test_refinement.RefinementIntegrationTests.test_risk_scenarios_preserve_common_draws_and_reuse",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 1.41333750000922,
+      "seconds": 0.4568894000258297,
       "evidence": [],
       "error": null
     },
@@ -5580,7 +5588,7 @@
       "test": "tests.test_refinement.RefinementRegressionTests.test_old_sensible_pinch_target_is_preserved",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.0008202000171877444,
+      "seconds": 0.0003708000003825873,
       "evidence": [
         {
           "label": "value",
@@ -5610,7 +5618,7 @@
       "test": "tests.test_refinement.RefinementRegressionTests.test_registered_samples_and_input_immutability",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.2306704000220634,
+      "seconds": 0.04358999998657964,
       "evidence": [],
       "error": null
     },
@@ -5618,7 +5626,7 @@
       "test": "tests.test_regression.RegressionTests.test_all_registered_methods_remain_available",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.24355579999973997,
+      "seconds": 0.049742800008971244,
       "evidence": [],
       "error": null
     },
@@ -5626,7 +5634,7 @@
       "test": "tests.test_regression.RegressionTests.test_bare_si_and_explicit_units_agree",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.2444365999836009,
+      "seconds": 0.043876799987629056,
       "evidence": [
         {
           "label": "value",
@@ -5642,7 +5650,7 @@
       "test": "tests.test_regression.RegressionTests.test_calculation_does_not_mutate_input",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.21269799998844974,
+      "seconds": 0.044059300009394065,
       "evidence": [],
       "error": null
     },
@@ -5650,7 +5658,7 @@
       "test": "tests.test_regression.RegressionTests.test_original_example_inputs",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.7182561999943573,
+      "seconds": 0.1447737000125926,
       "evidence": [],
       "error": null
     },
@@ -5658,7 +5666,7 @@
       "test": "tests.test_regression.RegressionTests.test_reinitialization_keeps_runs_and_data",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.3521811999962665,
+      "seconds": 0.07146520001697354,
       "evidence": [],
       "error": null
     },
@@ -5666,7 +5674,7 @@
       "test": "tests.test_regression.RegressionTests.test_reports_escape_and_refuse_overwrite",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.2897384999960195,
+      "seconds": 0.07649690000107512,
       "evidence": [],
       "error": null
     },
@@ -5674,7 +5682,7 @@
       "test": "tests.test_regression.RegressionTests.test_run_case_snapshot_survives_case_revision",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.3896930000046268,
+      "seconds": 0.07026409998070449,
       "evidence": [],
       "error": null
     },
@@ -5682,7 +5690,7 @@
       "test": "tests.test_regression.RegressionTests.test_stale_revision_rejected",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.31452980000176467,
+      "seconds": 0.059082599997054785,
       "evidence": [],
       "error": null
     },
@@ -5690,7 +5698,7 @@
       "test": "tests.test_sdk.SDKEndToEndTests.test_all_method_samples_run_over_http_and_are_queryable",
       "phase": "전체 계산 실행",
       "status": "passed",
-      "seconds": 11.505283999984385,
+      "seconds": 3.852768600016134,
       "evidence": [],
       "error": null
     },
@@ -5698,7 +5706,7 @@
       "test": "tests.test_sdk.SDKFormulaTests.test_public_calculate_hand_computed_unit_conversion",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0008065000001806766,
+      "seconds": 0.0001264000020455569,
       "evidence": [
         {
           "label": "value",
@@ -5714,7 +5722,7 @@
       "test": "tests.test_sdk.SDKInputTests.test_missing_method_module_and_invalid_input_raise",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.005239399994025007,
+      "seconds": 0.0008298000029753894,
       "evidence": [],
       "error": null
     },
@@ -5722,7 +5730,7 @@
       "test": "tests.test_sdk.SDKIntegrationTests.test_explicit_persistence_and_plan_reuse",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.7017296000267379,
+      "seconds": 0.2774085999990348,
       "evidence": [],
       "error": null
     },
@@ -5730,7 +5738,7 @@
       "test": "tests.test_sdk.SDKRegressionTests.test_catalog_contracts_and_examples_are_independent",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 1.7889127999951597,
+      "seconds": 0.3219117999833543,
       "evidence": [],
       "error": null
     },
@@ -5738,7 +5746,7 @@
       "test": "tests.test_sdk.SDKRegressionTests.test_cli_discovery_does_not_create_database",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.820357899996452,
+      "seconds": 0.3701831000216771,
       "evidence": [],
       "error": null
     },
@@ -5746,7 +5754,7 @@
       "test": "tests.test_sdk.SDKRegressionTests.test_discoverable_input_output_contracts_match_executed_examples",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 1.5765347999986261,
+      "seconds": 0.31888100001378916,
       "evidence": [],
       "error": null
     },
@@ -5754,7 +5762,7 @@
       "test": "tests.test_stage2.Stage2EndToEndTests.test_persistent_acceptance_artifacts",
       "phase": "전체 계산 실행",
       "status": "passed",
-      "seconds": 3.2005604000005405,
+      "seconds": 0.8146880000131205,
       "evidence": [
         {
           "label": "value",
@@ -5771,11 +5779,11 @@
           "abs_tol": 1e-12
         },
         {
-          "workflow_id": "ae2b1646-29f5-458c-b5d5-d89537072faa",
+          "workflow_id": "3db6c1d8-02d2-4245-ab2a-649eb7e71cd4",
           "step_count": 27,
-          "database": "<workspace>\\output\\verification\\public_acceptance_frozen\\stage2_84512f14.sqlite3",
-          "report": "<workspace>\\output\\verification\\public_acceptance_frozen\\stage2_calculation_ae2b1646.html",
-          "workflow_file": "<workspace>\\output\\verification\\public_acceptance_frozen\\stage2_acceptance_workflow.json",
+          "database": "<workspace>\\output\\verification\\public_crossplatform_fixed\\stage2_1e8f53df.sqlite3",
+          "report": "<workspace>\\output\\verification\\public_crossplatform_fixed\\stage2_calculation_3db6c1d8.html",
+          "workflow_file": "<workspace>\\output\\verification\\public_crossplatform_fixed\\stage2_acceptance_workflow.json",
           "outputs": {
             "phase_flash": {
               "component_balance_residuals": {
@@ -5915,7 +5923,7 @@
       "test": "tests.test_stage2.Stage2EndToEndTests.test_stage2_cli_workflow",
       "phase": "전체 계산 실행",
       "status": "passed",
-      "seconds": 2.1109441999869887,
+      "seconds": 1.3039148999960162,
       "evidence": [
         {
           "label": "value",
@@ -5931,7 +5939,7 @@
       "test": "tests.test_stage2.Stage2EndToEndTests.test_stage2_http_workflow_and_report",
       "phase": "전체 계산 실행",
       "status": "passed",
-      "seconds": 4.045505799993407,
+      "seconds": 1.143148500006646,
       "evidence": [],
       "error": null
     },
@@ -5939,7 +5947,7 @@
       "test": "tests.test_stage2.Stage2ExtremeTests.test_column_flood_fraction_one_rejected",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.00041760000749491155,
+      "seconds": 0.00012699997751042247,
       "evidence": [],
       "error": null
     },
@@ -5947,7 +5955,7 @@
       "test": "tests.test_stage2.Stage2ExtremeTests.test_compressor_overflow_rejected",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.0002975000243168324,
+      "seconds": 8.019999950192869e-05,
       "evidence": [],
       "error": null
     },
@@ -5955,7 +5963,7 @@
       "test": "tests.test_stage2.Stage2ExtremeTests.test_compressor_tiny_positive_pressure_rise_is_not_lost",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.0005540999991353601,
+      "seconds": 0.00012510002125054598,
       "evidence": [],
       "error": null
     },
@@ -5963,7 +5971,7 @@
       "test": "tests.test_stage2.Stage2ExtremeTests.test_control_percent_limits",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.0006730999739374965,
+      "seconds": 0.00015839998377487063,
       "evidence": [
         {
           "label": "value",
@@ -5979,7 +5987,7 @@
       "test": "tests.test_stage2.Stage2ExtremeTests.test_cyclone_tail_must_not_silently_underflow",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.0002997000119648874,
+      "seconds": 0.00012589999823831022,
       "evidence": [],
       "error": null
     },
@@ -5987,7 +5995,7 @@
       "test": "tests.test_stage2.Stage2ExtremeTests.test_dryer_trace_moisture_is_not_lost",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.000440800009528175,
+      "seconds": 0.00013580001541413367,
       "evidence": [
         {
           "label": "value",
@@ -6003,7 +6011,7 @@
       "test": "tests.test_stage2.Stage2ExtremeTests.test_filter_medium_only",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.00035009998828172684,
+      "seconds": 7.780001033097506e-05,
       "evidence": [
         {
           "label": "value",
@@ -6019,7 +6027,7 @@
       "test": "tests.test_stage2.Stage2ExtremeTests.test_flash_extreme_k_must_balance_or_reject",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.002069899986963719,
+      "seconds": 0.0003662999952211976,
       "evidence": [
         {
           "label": "value",
@@ -6042,7 +6050,7 @@
       "test": "tests.test_stage2.Stage2ExtremeTests.test_flash_unity_k_is_indeterminate",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.0003625999961514026,
+      "seconds": 7.2900002123788e-05,
       "evidence": [],
       "error": null
     },
@@ -6050,7 +6058,7 @@
       "test": "tests.test_stage2.Stage2ExtremeTests.test_grinding_near_equal_sizes_has_positive_work",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.0003552999987732619,
+      "seconds": 8.080000407062471e-05,
       "evidence": [],
       "error": null
     },
@@ -6058,7 +6066,7 @@
       "test": "tests.test_stage2.Stage2ExtremeTests.test_kremser_unrepresentable_tail_is_error",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.00035909999860450625,
+      "seconds": 5.4800009820610285e-05,
       "evidence": [],
       "error": null
     },
@@ -6066,7 +6074,7 @@
       "test": "tests.test_stage2.Stage2ExtremeTests.test_material_zero_rate_and_allowance",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.00047030000132508576,
+      "seconds": 0.00010469998233020306,
       "evidence": [],
       "error": null
     },
@@ -6074,7 +6082,7 @@
       "test": "tests.test_stage2.Stage2ExtremeTests.test_mixer_overflow_rejected",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.0002547999902162701,
+      "seconds": 5.3800002206116915e-05,
       "evidence": [],
       "error": null
     },
@@ -6082,7 +6090,7 @@
       "test": "tests.test_stage2.Stage2ExtremeTests.test_multiple_irr_roots_not_arbitrarily_selected",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.0006227999983821064,
+      "seconds": 0.00013440000475384295,
       "evidence": [],
       "error": null
     },
@@ -6090,7 +6098,7 @@
       "test": "tests.test_stage2.Stage2ExtremeTests.test_near_minimum_reflux_is_bounded",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.0004037999897263944,
+      "seconds": 4.569999873638153e-05,
       "evidence": [],
       "error": null
     },
@@ -6098,7 +6106,7 @@
       "test": "tests.test_stage2.Stage2ExtremeTests.test_ntu_tiny_outlet_remains_finite",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.00028330000350251794,
+      "seconds": 6.189997657202184e-05,
       "evidence": [],
       "error": null
     },
@@ -6106,7 +6114,7 @@
       "test": "tests.test_stage2.Stage2ExtremeTests.test_pure_screen_product_has_no_false_composition",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.00030479999259114265,
+      "seconds": 5.9699988923966885e-05,
       "evidence": [
         {
           "label": "value",
@@ -6122,7 +6130,7 @@
       "test": "tests.test_stage2.Stage2ExtremeTests.test_screen_trace_product_is_not_lost",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.0003056999994441867,
+      "seconds": 5.7900004321709275e-05,
       "evidence": [
         {
           "label": "value",
@@ -6138,7 +6146,7 @@
       "test": "tests.test_stage2.Stage2ExtremeTests.test_stokes_underflow_is_error",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.00025099999038502574,
+      "seconds": 3.929997910745442e-05,
       "evidence": [],
       "error": null
     },
@@ -6146,7 +6154,7 @@
       "test": "tests.test_stage2.Stage2ExtremeTests.test_storage_overflow_is_error",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.0002429000160191208,
+      "seconds": 4.579999949783087e-05,
       "evidence": [],
       "error": null
     },
@@ -6154,7 +6162,7 @@
       "test": "tests.test_stage2.Stage2ExtremeTests.test_valve_choked_boundary_rejected",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.00020569999469444156,
+      "seconds": 4.129999433644116e-05,
       "evidence": [],
       "error": null
     },
@@ -6162,7 +6170,7 @@
       "test": "tests.test_stage2.Stage2ExtremeTests.test_valve_near_zero_drop_still_positive",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.00037220001104287803,
+      "seconds": 7.040001219138503e-05,
       "evidence": [],
       "error": null
     },
@@ -6170,7 +6178,7 @@
       "test": "tests.test_stage2.Stage2ExtremeTests.test_zero_complete_batches_reports_unmet_target",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.0005418999935500324,
+      "seconds": 8.040000102482736e-05,
       "evidence": [
         {
           "label": "value",
@@ -6186,7 +6194,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_absorption",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.00045659998431801796,
+      "seconds": 7.9699995694682e-05,
       "evidence": [
         {
           "method": "separation.stages",
@@ -6228,7 +6236,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_amortized_interest",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0018847000028472394,
+      "seconds": 0.0003299999807495624,
       "evidence": [
         {
           "method": "economics.project",
@@ -6305,7 +6313,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_batch",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0005175000114832073,
+      "seconds": 8.990001515485346e-05,
       "evidence": [
         {
           "method": "batch.capacity",
@@ -6362,7 +6370,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_blower",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.00029689999064430594,
+      "seconds": 5.2799994591623545e-05,
       "evidence": [
         {
           "method": "gas.blower",
@@ -6394,7 +6402,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_centrifuge",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.00041470001451671124,
+      "seconds": 7.069998537190259e-05,
       "evidence": [
         {
           "method": "solids.centrifuge",
@@ -6423,7 +6431,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_column",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0006471000087913126,
+      "seconds": 7.790001109242439e-05,
       "evidence": [
         {
           "method": "column.hydraulics",
@@ -6482,7 +6490,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_compressor",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.001947399985510856,
+      "seconds": 7.070001447573304e-05,
       "evidence": [
         {
           "method": "gas.compressor",
@@ -6520,7 +6528,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_controls",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.00067710000439547,
+      "seconds": 0.00012359998072497547,
       "evidence": [
         {
           "method": "controls.review",
@@ -6571,7 +6579,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_cyclone",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0004668000037781894,
+      "seconds": 8.159998105838895e-05,
       "evidence": [
         {
           "method": "solids.cyclone",
@@ -6609,7 +6617,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_distillation",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0005115999956615269,
+      "seconds": 0.0001036000030580908,
       "evidence": [
         {
           "method": "distillation.binary",
@@ -6672,7 +6680,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_dryer",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0007319000142160803,
+      "seconds": 8.3099992480129e-05,
       "evidence": [
         {
           "method": "solids.dryer",
@@ -6738,7 +6746,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_extraction",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.00042019999818876386,
+      "seconds": 6.53000024612993e-05,
       "evidence": [
         {
           "method": "separation.stages",
@@ -6766,7 +6774,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_filter_area",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.00048049999168142676,
+      "seconds": 6.900000153109431e-05,
       "evidence": [
         {
           "method": "solids.filter",
@@ -6803,7 +6811,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_filter_time",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0003792000061366707,
+      "seconds": 6.67999847792089e-05,
       "evidence": [
         {
           "method": "solids.filter",
@@ -6840,7 +6848,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_flash",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.001367799995932728,
+      "seconds": 0.00011210000957362354,
       "evidence": [
         {
           "method": "phase.flash",
@@ -6901,7 +6909,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_grind",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0005807999987155199,
+      "seconds": 8.019999950192869e-05,
       "evidence": [
         {
           "method": "solids.grind",
@@ -6942,7 +6950,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_handling",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.00042180001037195325,
+      "seconds": 7.670000195503235e-05,
       "evidence": [
         {
           "method": "solids.handling",
@@ -6989,7 +6997,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_intercooled",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.00041370000690221786,
+      "seconds": 8.100000559352338e-05,
       "evidence": [
         {
           "method": "gas.compressor",
@@ -7027,7 +7035,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_liquid_flash",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0006186999962665141,
+      "seconds": 9.099999442696571e-05,
       "evidence": [
         {
           "method": "phase.flash",
@@ -7060,7 +7068,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_materials",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0006185999955050647,
+      "seconds": 0.0001173000200651586,
       "evidence": [
         {
           "method": "materials.select",
@@ -7116,7 +7124,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_mixer",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0011590000067371875,
+      "seconds": 7.770000956952572e-05,
       "evidence": [
         {
           "method": "mixing.power",
@@ -7160,7 +7168,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_mixer_laminar",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0011515000078361481,
+      "seconds": 7.670000195503235e-05,
       "evidence": [
         {
           "method": "mixing.power",
@@ -7190,7 +7198,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_negative_irr",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.003164399997331202,
+      "seconds": 0.00024240001221187413,
       "evidence": [
         {
           "method": "economics.project",
@@ -7237,7 +7245,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_nonintercooled",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0005243000050541013,
+      "seconds": 8.259998867288232e-05,
       "evidence": [
         {
           "method": "gas.compressor",
@@ -7275,7 +7283,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_packed_height",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0003281999961473048,
+      "seconds": 6.280001252889633e-05,
       "evidence": [
         {
           "method": "separation.packed_height",
@@ -7309,7 +7317,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_phase_change",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0003718000079970807,
+      "seconds": 7.840001489967108e-05,
       "evidence": [
         {
           "method": "thermal.phase_change",
@@ -7355,7 +7363,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_project",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.001133699988713488,
+      "seconds": 0.0002334000018890947,
       "evidence": [
         {
           "method": "economics.project",
@@ -7416,7 +7424,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_project_tax_depreciation_debt",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0029697999998461455,
+      "seconds": 0.0003043999895453453,
       "evidence": [
         {
           "method": "economics.project",
@@ -7493,7 +7501,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_screen",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0004167000006418675,
+      "seconds": 7.349997758865356e-05,
       "evidence": [
         {
           "method": "solids.screen",
@@ -7539,7 +7547,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_sensitivity",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.16006049999850802,
+      "seconds": 0.02196610000100918,
       "evidence": [
         {
           "method": "economics.sensitivity",
@@ -7600,7 +7608,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_settling",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0025267000019084662,
+      "seconds": 0.0001348000077996403,
       "evidence": [
         {
           "method": "solids.settling",
@@ -7634,7 +7642,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_stripping",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.001716900005703792,
+      "seconds": 0.00010979999206028879,
       "evidence": [
         {
           "method": "separation.stages",
@@ -7662,7 +7670,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_unity_factor",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0016752000083215535,
+      "seconds": 9.119999594986439e-05,
       "evidence": [
         {
           "method": "separation.stages",
@@ -7690,7 +7698,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_valve",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0014637999993283302,
+      "seconds": 0.00011359999189153314,
       "evidence": [
         {
           "method": "valve.liquid",
@@ -7718,7 +7726,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_valve_cv_definition",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.002220599999418482,
+      "seconds": 0.00010960001964122057,
       "evidence": [
         {
           "method": "valve.liquid",
@@ -7746,7 +7754,7 @@
       "test": "tests.test_stage2.Stage2FormulaTests.test_vapor_flash",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.001573200017446652,
+      "seconds": 0.00014739998732693493,
       "evidence": [
         {
           "method": "phase.flash",
@@ -7779,7 +7787,7 @@
       "test": "tests.test_stage2.Stage2InputTests.test_batch_capacity",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0011109999904874712,
+      "seconds": 8.860000525601208e-05,
       "evidence": [
         {
           "method": "batch.capacity",
@@ -7796,7 +7804,7 @@
       "test": "tests.test_stage2.Stage2InputTests.test_column_hydraulics",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0007108999998308718,
+      "seconds": 5.530001362785697e-05,
       "evidence": [
         {
           "method": "column.hydraulics",
@@ -7813,7 +7821,7 @@
       "test": "tests.test_stage2.Stage2InputTests.test_controls_review",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0021735999907832593,
+      "seconds": 0.00010539998766034842,
       "evidence": [
         {
           "method": "controls.review",
@@ -7830,7 +7838,7 @@
       "test": "tests.test_stage2.Stage2InputTests.test_distillation_binary",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.00032209997880272567,
+      "seconds": 5.479998071677983e-05,
       "evidence": [
         {
           "method": "distillation.binary",
@@ -7847,7 +7855,7 @@
       "test": "tests.test_stage2.Stage2InputTests.test_economics_project",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.00035459999344311655,
+      "seconds": 5.8900011936202645e-05,
       "evidence": [
         {
           "method": "economics.project",
@@ -7864,7 +7872,7 @@
       "test": "tests.test_stage2.Stage2InputTests.test_economics_sensitivity",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0010713000083342195,
+      "seconds": 0.00032530000316910446,
       "evidence": [
         {
           "method": "economics.sensitivity",
@@ -7881,7 +7889,7 @@
       "test": "tests.test_stage2.Stage2InputTests.test_gas_blower",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0006253999890759587,
+      "seconds": 5.269999383017421e-05,
       "evidence": [
         {
           "method": "gas.blower",
@@ -7898,7 +7906,7 @@
       "test": "tests.test_stage2.Stage2InputTests.test_gas_compressor",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0005379000212997198,
+      "seconds": 5.830000736750662e-05,
       "evidence": [
         {
           "method": "gas.compressor",
@@ -7915,7 +7923,7 @@
       "test": "tests.test_stage2.Stage2InputTests.test_materials_select",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0009401999996043742,
+      "seconds": 0.00010390000534243882,
       "evidence": [
         {
           "method": "materials.select",
@@ -7932,7 +7940,7 @@
       "test": "tests.test_stage2.Stage2InputTests.test_mixing_power",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0005622000026050955,
+      "seconds": 6.290001329034567e-05,
       "evidence": [
         {
           "method": "mixing.power",
@@ -7949,7 +7957,7 @@
       "test": "tests.test_stage2.Stage2InputTests.test_phase_flash",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0006041000015102327,
+      "seconds": 6.199997733347118e-05,
       "evidence": [
         {
           "method": "phase.flash",
@@ -7966,7 +7974,7 @@
       "test": "tests.test_stage2.Stage2InputTests.test_separation_packed_height",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0008454000053461641,
+      "seconds": 4.569999873638153e-05,
       "evidence": [
         {
           "method": "separation.packed_height",
@@ -7983,7 +7991,7 @@
       "test": "tests.test_stage2.Stage2InputTests.test_separation_stages",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0013385999773163348,
+      "seconds": 4.770001396536827e-05,
       "evidence": [
         {
           "method": "separation.stages",
@@ -8000,7 +8008,7 @@
       "test": "tests.test_stage2.Stage2InputTests.test_solids_centrifuge",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.000385499995900318,
+      "seconds": 5.8900011936202645e-05,
       "evidence": [
         {
           "method": "solids.centrifuge",
@@ -8017,7 +8025,7 @@
       "test": "tests.test_stage2.Stage2InputTests.test_solids_cyclone",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0005867000145372003,
+      "seconds": 4.919999628327787e-05,
       "evidence": [
         {
           "method": "solids.cyclone",
@@ -8034,7 +8042,7 @@
       "test": "tests.test_stage2.Stage2InputTests.test_solids_dryer",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.00020879998919554055,
+      "seconds": 4.320000880397856e-05,
       "evidence": [
         {
           "method": "solids.dryer",
@@ -8051,7 +8059,7 @@
       "test": "tests.test_stage2.Stage2InputTests.test_solids_filter",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0002355000178795308,
+      "seconds": 5.560001591220498e-05,
       "evidence": [
         {
           "method": "solids.filter",
@@ -8068,7 +8076,7 @@
       "test": "tests.test_stage2.Stage2InputTests.test_solids_grind",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0011286999797448516,
+      "seconds": 0.00012429998605512083,
       "evidence": [
         {
           "method": "solids.grind",
@@ -8085,7 +8093,7 @@
       "test": "tests.test_stage2.Stage2InputTests.test_solids_handling",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0006506000063382089,
+      "seconds": 4.270000499673188e-05,
       "evidence": [
         {
           "method": "solids.handling",
@@ -8102,7 +8110,7 @@
       "test": "tests.test_stage2.Stage2InputTests.test_solids_screen",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.00016760002472437918,
+      "seconds": 3.6600016755983233e-05,
       "evidence": [
         {
           "method": "solids.screen",
@@ -8119,7 +8127,7 @@
       "test": "tests.test_stage2.Stage2InputTests.test_solids_settling",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.00020340000628493726,
+      "seconds": 4.789998638443649e-05,
       "evidence": [
         {
           "method": "solids.settling",
@@ -8136,7 +8144,7 @@
       "test": "tests.test_stage2.Stage2InputTests.test_thermal_phase_change",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.00020619999850168824,
+      "seconds": 6.25999819021672e-05,
       "evidence": [
         {
           "method": "thermal.phase_change",
@@ -8153,7 +8161,7 @@
       "test": "tests.test_stage2.Stage2InputTests.test_valve_liquid",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.00021860000560991466,
+      "seconds": 5.7199998991563916e-05,
       "evidence": [
         {
           "method": "valve.liquid",
@@ -8170,7 +8178,7 @@
       "test": "tests.test_stage2.Stage2IntegrationTests.test_capex_currency_and_annual_cost_to_economics",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.47565879998728633,
+      "seconds": 0.0945198999834247,
       "evidence": [
         {
           "label": "value",
@@ -8186,7 +8194,7 @@
       "test": "tests.test_stage2.Stage2IntegrationTests.test_flash_to_condenser_moles_to_mass",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.39146710000932217,
+      "seconds": 0.1028752000129316,
       "evidence": [
         {
           "label": "value",
@@ -8202,7 +8210,7 @@
       "test": "tests.test_stage2.Stage2IntegrationTests.test_gas_power_to_utility_unit_chain",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.2385872000013478,
+      "seconds": 0.09291169999050908,
       "evidence": [
         {
           "label": "value",
@@ -8218,7 +8226,7 @@
       "test": "tests.test_stage2.Stage2IntegrationTests.test_k_dataset_reference_revision_preserved",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.2195637000259012,
+      "seconds": 0.0662523000210058,
       "evidence": [],
       "error": null
     },
@@ -8226,7 +8234,7 @@
       "test": "tests.test_stage2.Stage2IntegrationTests.test_phase_failure_blocks_downstream_only",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.6264489000022877,
+      "seconds": 0.10718979997909628,
       "evidence": [],
       "error": null
     },
@@ -8234,7 +8242,7 @@
       "test": "tests.test_stage2.Stage2RegressionTests.test_all_new_functions_preserve_inputs",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.5042926000023726,
+      "seconds": 0.139702499989653,
       "evidence": [],
       "error": null
     },
@@ -8242,7 +8250,7 @@
       "test": "tests.test_stage2.Stage2RegressionTests.test_all_phase2_catalog_families_have_methods",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.2794018999848049,
+      "seconds": 0.0483888000017032,
       "evidence": [],
       "error": null
     },
@@ -8250,7 +8258,7 @@
       "test": "tests.test_stage2.Stage2RegressionTests.test_new_metadata_and_db_reinitialization",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.3411171000043396,
+      "seconds": 0.07235239999135956,
       "evidence": [],
       "error": null
     },
@@ -8258,7 +8266,7 @@
       "test": "tests.test_stage3.Stage3EndToEndTests.test_http_native_study_to_assessment_plan_report",
       "phase": "전체 계산 실행",
       "status": "passed",
-      "seconds": 1.711026300006779,
+      "seconds": 0.7442530000116676,
       "evidence": [],
       "error": null
     },
@@ -8266,7 +8274,7 @@
       "test": "tests.test_stage3.Stage3ExtremeTests.test_optimizer_and_uncertainty_bounds_and_determinism",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.7637999000144191,
+      "seconds": 0.1297787000075914,
       "evidence": [
         {
           "label": "value",
@@ -8282,7 +8290,7 @@
       "test": "tests.test_stage3.Stage3ExtremeTests.test_overflow_underflow_and_nonfinite_inputs_rejected",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.0015321999962907284,
+      "seconds": 0.0002877000079024583,
       "evidence": [],
       "error": null
     },
@@ -8290,7 +8298,7 @@
       "test": "tests.test_stage3.Stage3ExtremeTests.test_sale_quality_failure_zeroes_revenue_without_hiding_mass",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.002946299995528534,
+      "seconds": 0.0013478999899234623,
       "evidence": [
         {
           "label": "value",
@@ -8306,7 +8314,7 @@
       "test": "tests.test_stage3.Stage3ExtremeTests.test_zero_production_does_not_divide_by_zero",
       "phase": "극단적인 값 확인",
       "status": "passed",
-      "seconds": 0.0049405999889131635,
+      "seconds": 0.0011721999908331782,
       "evidence": [
         {
           "label": "value",
@@ -8322,7 +8330,7 @@
       "test": "tests.test_stage3.Stage3FormulaTests.test_environment_water_pollutants_and_treatment_conserve_loads",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.003716000006534159,
+      "seconds": 0.0005419999943114817,
       "evidence": [
         {
           "label": "value",
@@ -8422,7 +8430,7 @@
       "test": "tests.test_stage3.Stage3FormulaTests.test_interpolation_curve_utility_layout_and_scores",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.004020499996840954,
+      "seconds": 0.0008000000088941306,
       "evidence": [
         {
           "label": "value",
@@ -8494,7 +8502,7 @@
       "test": "tests.test_stage3.Stage3FormulaTests.test_liquid_relief_has_bernoulli_area",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0005775000026915222,
+      "seconds": 0.00010320000001229346,
       "evidence": [
         {
           "label": "value",
@@ -8510,7 +8518,7 @@
       "test": "tests.test_stage3.Stage3FormulaTests.test_pinch_problem_table_has_independent_targets",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0014313999854493886,
+      "seconds": 0.0002545999886933714,
       "evidence": [
         {
           "label": "value",
@@ -8561,7 +8569,7 @@
       "test": "tests.test_stage3.Stage3FormulaTests.test_process_cashflows_and_inventory_independent_references",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.009678100002929568,
+      "seconds": 0.0018709999858401716,
       "evidence": [
         {
           "label": "value",
@@ -8598,7 +8606,7 @@
       "test": "tests.test_stage3.Stage3FormulaTests.test_reactor_residence_heat_and_recycle_balances",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0015956000133883208,
+      "seconds": 0.0002750999992713332,
       "evidence": [
         {
           "label": "value",
@@ -8656,7 +8664,7 @@
       "test": "tests.test_stage3.Stage3FormulaTests.test_separation_equilibrium_and_capacity_hand_values",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0013648000021930784,
+      "seconds": 0.00024590000975877047,
       "evidence": [
         {
           "label": "value",
@@ -8721,7 +8729,7 @@
       "test": "tests.test_stage3.Stage3FormulaTests.test_vessel_relief_and_gravity_physical_relations",
       "phase": "계산식 확인",
       "status": "passed",
-      "seconds": 0.0009557000012136996,
+      "seconds": 0.00018060000729747117,
       "evidence": [
         {
           "label": "value",
@@ -8737,7 +8745,7 @@
       "test": "tests.test_stage3.Stage3InputTests.test_assessment_factor_currency_and_quality_basis_validated",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.007345300022279844,
+      "seconds": 0.0012506000057328492,
       "evidence": [],
       "error": null
     },
@@ -8745,7 +8753,7 @@
       "test": "tests.test_stage3.Stage3InputTests.test_dimension_missing_fields_and_inconsistent_disposition_rejected",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0011847999994643033,
+      "seconds": 0.00020939999376423657,
       "evidence": [],
       "error": null
     },
@@ -8753,7 +8761,7 @@
       "test": "tests.test_stage3.Stage3InputTests.test_hazard_closure_unknown_nodes_and_duplicates_rejected",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0007773000106681138,
+      "seconds": 0.0001317000132985413,
       "evidence": [],
       "error": null
     },
@@ -8761,7 +8769,7 @@
       "test": "tests.test_stage3.Stage3InputTests.test_invalid_kinetics_curve_and_distribution_rejected",
       "phase": "입력 검사",
       "status": "passed",
-      "seconds": 0.0006170999840833247,
+      "seconds": 0.00011289998656138778,
       "evidence": [],
       "error": null
     },
@@ -8769,7 +8777,7 @@
       "test": "tests.test_stage3.Stage3IntegrationTests.test_baseline_and_six_variants_fit_existing_output_limit",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 2.533760899998015,
+      "seconds": 0.6799413000117056,
       "evidence": [],
       "error": null
     },
@@ -8777,7 +8785,7 @@
       "test": "tests.test_stage3.Stage3IntegrationTests.test_cross_case_or_modified_snapshot_cannot_feed_assessment",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.673374399979366,
+      "seconds": 0.21172029999434017,
       "evidence": [],
       "error": null
     },
@@ -8785,7 +8793,7 @@
       "test": "tests.test_stage3.Stage3IntegrationTests.test_native_references_assessments_database_and_reuse",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 1.0106285000219941,
+      "seconds": 0.27349960000719875,
       "evidence": [],
       "error": null
     },
@@ -8793,7 +8801,7 @@
       "test": "tests.test_stage3.Stage3IntegrationTests.test_price_change_recomputes_but_old_basis_and_report_remain",
       "phase": "모듈 연결 확인",
       "status": "passed",
-      "seconds": 0.8630156999861356,
+      "seconds": 0.261551600007806,
       "evidence": [],
       "error": null
     },
@@ -8801,7 +8809,7 @@
       "test": "tests.test_stage3.Stage3RegressionTests.test_all_44_catalog_families_have_initial_implementation_and_samples",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.11528060000273399,
+      "seconds": 0.05422799999359995,
       "evidence": [],
       "error": null
     },
@@ -8809,7 +8817,7 @@
       "test": "tests.test_stage3.Stage3RegressionTests.test_new_calculations_do_not_mutate_inputs",
       "phase": "기존 기능 재확인",
       "status": "passed",
-      "seconds": 0.5986803999985568,
+      "seconds": 0.11854350002249703,
       "evidence": [],
       "error": null
     }

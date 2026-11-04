@@ -17,6 +17,16 @@ class InputValidationTests(VerificationCase):
         with self.assertRaises(DesignError):
             loads('{"a":1e999}')
 
+    def test_json_explicit_depth_bound_ignores_quoted_escaped_brackets(self):
+        import json
+        from plantdesign.jsonio import MAX_JSON_DEPTH
+        self.assertIsInstance(loads('['*MAX_JSON_DEPTH+'0'+']'*MAX_JSON_DEPTH),list)
+        with self.assertRaises(DesignError):
+            loads('['*(MAX_JSON_DEPTH+1)+'0'+']'*(MAX_JSON_DEPTH+1))
+        text='[{'*1000+'\\"'+']}'*1000
+        self.assertEqual(loads(json.dumps({'text':text})),{'text':text})
+        self.assertEqual(loads(json.dumps({'text':text}).encode('utf-8')),{'text':text})
+
 
 CASES = [
     ("missing_unit_in_quantity", "hydraulics.pipe", changed(PIPE, internal_diameter={"value": 100})),

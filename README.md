@@ -156,7 +156,7 @@ plantdesign --db data/example.sqlite3 serve --host 127.0.0.1 --port 8765
 | `POST /api/plan-runs/{id}/package` | `{output_root?}` create a report package |
 | `GET /api/plan-runs/{id}/package-download` | Download a previously created, hash-checked ZIP |
 
-POST/PATCH require `Content-Type: application/json`. The body limit is 1 MiB. Truncated bodies, duplicate keys, nonfinite JSON numbers and malformed JSON are rejected. Successful calculations return 201; failed or partially completed executions return 422 with their recorded status. Other request errors return a JSON `error`. The local server has no user authentication or authorization layer and is intended for the documented localhost use case. HTML reports are generated outputs, not an application UI.
+POST/PATCH require `Content-Type: application/json`. The body limit is 1 MiB and JSON container nesting is limited to 128 levels. Truncated bodies, duplicate keys, nonfinite JSON numbers and malformed JSON are rejected. Successful calculations return 201; failed or partially completed executions return 422 with their recorded status. Other request errors return a JSON `error`. The local server has no user authentication or authorization layer and is intended for the documented localhost use case. HTML reports are generated outputs, not an application UI.
 
 ## Optional DWSIM connection
 

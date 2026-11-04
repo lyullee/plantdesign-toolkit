@@ -104,3 +104,7 @@ Public test results must be freshly generated after these metadata/docs/contract
 ## Resume checklist
 
 Start with docs/REPRODUCIBILITY.md, inspect the current version/commit and last public verification report, run the pure/HTTP suite on a fresh DB, then reproduce the affected analytic/native checks before changing models. Keep the earlier failed evidence when fixing a regression. Do not use the presence of a source-family mapping or a passing software suite to erase a remaining physical/data requirement.
+
+### First public CI: platform-independent JSON depth correction
+
+The initial public CI passed Windows/Python 3.11 and 3.12, Ubuntu/Python 3.11 and the distribution job, but Ubuntu/Python 3.12 accepted a 5000-level JSON specimen instead of raising the expected recursion error. The defect was reliance on interpreter recursion behavior. A preparse, string/escape-aware 128-container limit was added, with acceptance/rejection at the exact boundary and quoted-bracket/UTF-8-byte coverage. The failed run remains visible as GitHub Actions run 41856856300. A new full CI run is required before issuing the release; no numerical engineering equation was changed by this protocol correction.
