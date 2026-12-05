@@ -17,6 +17,15 @@ PlantDesign Toolkit is a research-alpha collection of **67 explicit calculation 
 | License | GPL-3.0-only; retain upstream notices for bundled DWSIM-derived models |
 | Status | Research alpha / preliminary design, with bounded software and balance verification |
 
+<!-- readme-navigation:start -->
+**On this page**
+
+- **Scope** · [All 67 calculation methods at a glance](#all-67-calculation-methods-at-a-glance) · [Complete module input and output reference](#complete-module-input-and-output-reference)
+- **Getting started** · [Start with a single calculation](#start-with-a-single-calculation)
+- **Evidence and limitations** · [Verification, history and resuming work](#verification-history-and-resuming-work) · [Copyright, attribution and scope](#copyright-attribution-and-scope)
+- **License and citation** · [Contributing and citation](#contributing-and-citation)
+<!-- readme-navigation:end -->
+
 ## Start with a single calculation
 
 Requires Python 3.11 or later. The ordinary calculators have no third-party runtime dependency. DWSIM execution is optional and requires a separately installed engine and compatible Python.NET environment.
